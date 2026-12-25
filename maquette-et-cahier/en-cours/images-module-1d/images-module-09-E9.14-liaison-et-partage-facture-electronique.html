@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Liaison et partage</title>
-<meta name="description" content="PILIQI · partie 9 · image proposée de l’écran « Liaison et partage », à accepter par l’éditeur.">
+<title>Mon expert-comptable · factures électroniques · PILIQI</title>
+<meta name="description" content="PILIQI · « Mon expert-comptable » · factures électroniques."/>
 <style id="maquette">
 /* Piliqi · démonstration Espace cabinet. Même famille visuelle que la page des maquettes :
    papier vert pâle, encre vert profond ; l'espace des sociétés prend un accent indigo. */
@@ -4081,266 +4081,237 @@ body[data-sp="soc"] .ajout::before{color:#fff}
 </style>
 <style id="module-9">
 /* ==================================================================
-   PILIQI · module 6 · ce que les feuilles de la maquette, module-2.css et module-3.css n’ont pas
-   Ventes, paiements, avoirs, caisse sécurisée et clôtures.
-   Feuille écrite à la main, chargée après les feuilles de la maquette (app.css à app6.css, app-m1.css), module-2.css et module-3.css.
+   PILIQI · module 13 · cabinets, équipe du cabinet et lien avec le client
+   Ce que les feuilles de la maquette, module-1, module-2, module-3 et module-2d n'ont pas :
+   tableaux qui deviennent des fiches au téléphone, tuiles, onglets, piles d'avatars, rôles du dossier, liste « À faire »,
+   écritures de la comptabilité d'un dossier, ajouts aux écrans de la société.
+   Feuille écrite à la main, chargée après module-2d.css (pages du cabinet) ou après module-3.css (pages de la société).
    ================================================================== */
-/* ------------------------------------------------------------------ 2. écrans nouveaux : enveloppe sans boîte */
-.nouveau-ecran{display:contents}
 
-/* ------------------------------------------------------------------ 3. fiches et fenêtres de formulaire */
-.grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.grille-champs>.champ{min-width:0}
-@media (max-width:640px){.grille-champs{grid-template-columns:1fr}}
-.phrase-grise{margin:12px 0 0;font-size:14px;line-height:22px;color:var(--tx2)}
-select.champ__saisie--liste{appearance:auto}
-.grille-champs{align-items:start}
+/* ------------------------------------------------------------------ 1. coque : le menu garde sa hauteur entière */
+@media (min-width:901px){#side{height:auto!important;max-height:none!important;overflow:visible!important}}
 
-/* ------------------------------------------------------------------ 6. ajouts aux formulaires de la maquette actuelle */
-.ajout .req{color:var(--m1-dan-texte)}
-.cx-sb .ajout::before,.cx-help .ajout::before,.db-todo .ajout::before{top:-11px;left:auto;right:10px}
-.cx-help li.ajout{outline-offset:3px;margin:28px 0 8px}
-.cx-help li.ajout::before{top:-24px;left:0;right:auto}
-.db-todo>li.ajout{outline-offset:-2px}
-.cx-sub.ajout{margin-top:24px}
-.cx-sub.ajout::before{top:-21px;left:0;right:auto}
-
-/* ------------------------------------------------------------------ 7. colonne ajoutée, listes de choix, fenêtre de la maquette actuelle figée */
-.ajout-col{outline:2px dashed var(--m1-accent-trait);outline-offset:-3px}
-th.ajout-col{position:relative}
-th.ajout-col::before{content:attr(data-etiquette);display:block;width:max-content;margin:0 0 4px;padding:0 8px;border-radius:999px;background:var(--m1-accent-trait);color:#fff;font:700 11px/16px Inter,system-ui,sans-serif}
-:root[data-theme="dark"] th.ajout-col::before{color:#0b1120}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) th.ajout-col::before{color:#0b1120}}
-.liste-choix{margin:-4px 0 0;padding:6px;list-style:none;border:1px solid var(--ln);border-radius:12px;background:var(--sf);box-shadow:var(--m1-ombre-menu)}
-.liste-choix li{padding:9px 12px;border-radius:8px;font-size:15px;line-height:22px;color:var(--tx)}
-.liste-choix li[aria-selected="true"]{background:var(--m1-act-fond);font-weight:600}
-.suggestions{margin:4px 0 0;padding:6px;list-style:none;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
-.suggestions li{padding:8px 12px;font-size:15px;line-height:22px;color:var(--tx)}
-.suggestions__groupe{font-size:12px!important;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--tx2)!important}
-.modal-fige{position:absolute;inset:0;z-index:70}
-.modal-fige .ov{position:absolute;min-height:100%}
-body:has(.modal-fige) #app{position:relative}
-.champ-groupe{margin:0;padding:0;border:0;display:grid;gap:8px}
-.choix-ligne{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media (max-width:640px){.choix-ligne{grid-template-columns:1fr}}
-.ajout sup,.ajout .er,.correction sup,.correction .er{color:var(--m1-dan-texte)}
-body .ajout .fi-fld>.lb sup,body .ajout .lb sup,body .ajout .fi-fld .er,body .correction .lb sup{color:var(--m1-dan-texte)}
-.ajout.ajout--pleine{grid-column:1/-1}
-.ajout.ajout--pleine>.cx-f+.cx-f{margin-top:12px}
-.fi-hd .correction::after,.acts.correction::after{left:0;right:auto}
-@media (min-width:700px){.fi-hd .correction::after,.acts.correction::after{left:auto;right:0}}
-.cx-sb .ajout,.cx-sb .correction{padding-top:8px}
-/* Boutons d'une fiche, à 390 px : l'étiquette ne touche ni le texte au-dessus ni le bouton voisin, le menu « ⋯ » reste dans l'écran */
-@media (max-width:700px){
-.cx-hero .acts:has(.ajout){margin-top:26px;row-gap:28px}
-.cx-hero .acts .menu-gestes__liste{right:auto;left:0}
+/* ------------------------------------------------------------------ 2. tableaux qui deviennent des fiches */
+.tab13{display:grid;border-radius:16px;background:var(--sf);box-shadow:var(--m1-ombre);overflow:hidden;min-width:0}
+.tab13__tete,.tab13__ligne{display:grid;grid-template-columns:var(--cols);gap:6px 14px;align-items:center;padding:13px 18px;min-width:0}
+.tab13__tete{padding-top:10px;padding-bottom:10px;background:var(--m1-fond-doux);border-bottom:1px solid var(--m1-trait);font:600 12px/16px var(--f-b);color:var(--tx2)}
+.tab13__ligne{border-top:1px solid var(--m1-trait);font-size:13.5px;line-height:19px;color:var(--tx)}
+.tab13__tete+.tab13__ligne{border-top:0}
+.tab13__ligne>*{min-width:0}
+.tab13__ligne--grise{background:var(--m1-fond-doux);color:var(--tx2)}
+.tab13__ligne--ouverte{background:var(--m1-fond-doux)}
+.tab13__nom{display:flex;align-items:center;gap:10px;min-width:0}
+.tab13__nom b{font-weight:650;font-size:14px;display:block}
+.tab13__nom small,.petit13{display:block;font-size:12.5px;line-height:17px;color:var(--tx2);font-weight:400}
+.tab13__droite{display:flex;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap}
+.tab13__detail{grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 14px;border-radius:12px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ring)}
+.tab13__detail h4{margin:0 0 4px;font-size:12px;font-weight:600;color:var(--tx2)}
+.tab13__detail p{margin:0;font-size:13.5px;line-height:19px}
+@media (max-width:760px){
+  .tab13__tete{display:none}
+  .tab13__ligne{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:14px 16px}
+  .tab13__ligne>[data-l]::before{content:attr(data-l) " : ";color:var(--tx2);font-weight:500}
+  .tab13__ligne>[data-l].tab13__droite::before{content:none}
+  .tab13__droite{justify-content:flex-start}
+  .tab13__detail{grid-template-columns:minmax(0,1fr);width:100%}
 }
-.correction.correction--bloc{display:block;margin-top:24px}
-/* Trois cases voisines corrigées d'une même ligne, à 390 px : une seule étiquette, sur la première */
-@media (max-width:700px){
-td.correction{padding-top:22px}
-.correction--suite::after{display:none}
-}
-.correction.correction--bloc{padding-top:4px}
-/* Fenêtre posée sur une page très longue, à 390 px : la page derrière est coupée, l'image reste sous la limite du WebP (16 383 px) */
-@media (max-width:700px){
-body:has(.modal-fige) #app{max-height:3600px;overflow:hidden}
-}
-.suggestions.ajout{margin-top:26px}
+.code13{display:inline-grid;place-items:center;min-width:42px;height:22px;padding:0 7px;border-radius:7px;background:var(--m1-fond-gris);color:var(--tx);font:700 12px/1 var(--f-b);font-variant-numeric:tabular-nums;flex:none}
+.pile13{display:inline-flex;align-items:center;min-width:0}
+.av13{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;flex:none;font:700 10.5px/1 var(--f-b);letter-spacing:.02em;background:var(--m1-accent-fond);color:var(--m1-accent-texte);box-shadow:0 0 0 2px var(--sf)}
+.pile13 .av13+.av13{margin-left:-7px}
+.av13--sig{background:var(--m1-role-proprietaire-fond);color:var(--m1-role-proprietaire)}
+.av13--chef{background:var(--m1-role-responsable-fond);color:var(--m1-role-responsable)}
+.av13--vide{background:var(--m1-fond-gris);color:var(--tx2);box-shadow:inset 0 0 0 1px var(--ring2)}
+.avatar--moyen{width:36px;height:36px;font-size:12.5px}
+.lien-discret{color:var(--m1-accent-texte);font-weight:600;text-decoration:none}
 
-/* ------------------------------------------------------------------ 5. mise en page des écrans nouveaux : pile, chiffres, aperçus, liens */
-.pile-m5{display:grid;gap:20px;min-width:0}
-.pile-m5>*{min-width:0}
-.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
-.chiffre{display:grid;gap:2px;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2);min-width:0}
-.chiffre__libelle{font-size:13px;line-height:18px;color:var(--tx2)}
-.chiffre__valeur{font-size:24px;line-height:30px;font-weight:700;color:var(--tx);font-variant-numeric:tabular-nums}
-.chiffre__detail{font-size:13px;line-height:18px;color:var(--tx2)}
-.chiffre--attention{background:var(--m1-att-fond);box-shadow:none}
-.chiffre--attention .chiffre__valeur,.chiffre--attention .chiffre__libelle,.chiffre--attention .chiffre__detail{color:var(--m1-att-texte)}
-.chiffre--ok{background:var(--m1-ok-fond);box-shadow:none}
-.chiffre--ok .chiffre__valeur,.chiffre--ok .chiffre__libelle,.chiffre--ok .chiffre__detail{color:var(--m1-ok-texte)}
-.chiffre--danger{background:var(--m1-dan-fond);box-shadow:none}
-.chiffre--danger .chiffre__valeur,.chiffre--danger .chiffre__libelle,.chiffre--danger .chiffre__detail{color:var(--m1-dan-texte)}
-.lien-action{font-size:15px;line-height:22px;font-weight:600;color:var(--m1-act-texte,var(--ac-t));text-decoration:underline;text-underline-offset:3px}
-.apercu{overflow-x:auto;border:1px solid var(--ln);border-radius:12px}
-.apercu__table{width:100%;border-collapse:collapse;font-size:14px;line-height:21px}
-.apercu__table th{padding:9px 12px;text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);background:var(--sf2)}
-.apercu__table td{padding:10px 12px;border-top:1px solid var(--ln);color:var(--tx);vertical-align:top}
-.apercu__etat{display:block}
-.apercu__raison{display:block;margin-top:4px;color:var(--tx2)}
-.apercu__ligne--danger td{background:var(--m1-dan-fond)}
-.apercu__ligne--attente td{background:var(--m1-att-fond)}
-.apercu__table td.num,.apercu__table th.num{text-align:right;font-variant-numeric:tabular-nums}
+/* ------------------------------------------------------------------ 3. rôles du dossier */
+.role13{display:inline-flex;align-items:center;min-height:22px;padding:1px 9px;border-radius:7px;font:600 12px/18px var(--f-b);white-space:nowrap}
+.role13--sig{background:var(--m1-role-proprietaire-fond);color:var(--m1-role-proprietaire)}
+.role13--chef{background:var(--m1-role-responsable-fond);color:var(--m1-role-responsable)}
+.role13--compta{background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+.role13--assist{background:var(--m1-role-vendeur-fond);color:var(--m1-role-vendeur)}
+.role13--lecture{background:var(--m1-role-observateur-fond);color:var(--m1-role-observateur)}
+.role13--vide{background:var(--m1-fond-gris);color:var(--tx2)}
+.roles13{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+
+/* ------------------------------------------------------------------ 4. listes « À faire », fils d'activité, échéances */
+.liste13{display:grid;margin:0;padding:0;list-style:none}
+.liste13>li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--m1-trait);min-width:0}
+.liste13>li:first-child{border-top:0;padding-top:2px}
+.liste13>li:last-child{padding-bottom:0}
+.liste13__texte{display:grid;gap:2px;min-width:0;font-size:14px;line-height:20px;color:var(--tx)}
+.liste13__texte small{font-size:12.5px;line-height:17px;color:var(--tx2)}
+.liste13__gestes{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.liste13 .bouton{min-height:32px;padding:5px 12px;font-size:13px}
+.liste13__icone{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;flex:none;background:var(--m1-fond-gris);color:var(--tx2)}
+.liste13__icone .i{width:17px;height:17px}
+.liste13__icone--danger{background:var(--m1-dan-fond);color:var(--m1-dan-texte)}
+.liste13__icone--attention{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.liste13__icone--info{background:var(--m1-inf-fond);color:var(--m1-inf-texte)}
+.liste13__icone--ok{background:var(--m1-ok-fond);color:var(--m1-ok-texte)}
+@media (max-width:640px){.liste13>li{grid-template-columns:auto minmax(0,1fr)}.liste13__gestes{grid-column:1 / -1;justify-content:flex-start;padding-left:44px}}
+.echeance13{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--m1-trait)}
+.echeance13:first-of-type{border-top:0;padding-top:2px}
+.echeance13__date{display:grid;place-items:center;height:44px;border-radius:11px;background:var(--m1-fond-gris);font:700 16px/1 var(--f-b);color:var(--tx)}
+.echeance13__date small{display:block;font:600 10.5px/1 var(--f-b);color:var(--tx2);text-transform:uppercase;margin-top:2px}
+.echeance13__texte{display:grid;gap:1px;min-width:0;font-size:14px;line-height:19px}
+.echeance13__texte small{font-size:12.5px;color:var(--tx2)}
+.echeance13__fin{text-align:right;font-size:12.5px;color:var(--tx2);font-variant-numeric:tabular-nums}
+.echeance13__fin b{display:block;font-size:14px;color:var(--tx)}
+.fil13{display:grid;margin:0;padding:0;list-style:none}
+.fil13>li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start;padding:11px 0;border-top:1px solid var(--m1-trait);font-size:13.5px;line-height:19px}
+.fil13>li:first-child{border-top:0;padding-top:2px}
+.fil13 small{display:block;color:var(--tx2);font-size:12.5px;line-height:17px}
+.fil13__quand{font-size:12.5px;color:var(--tx2);white-space:nowrap;font-variant-numeric:tabular-nums}
+@media (max-width:640px){.fil13>li{grid-template-columns:auto minmax(0,1fr)}.fil13__quand{grid-column:2}}
+.deux13{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+@media (max-width:900px){.deux13{grid-template-columns:minmax(0,1fr)}}
+.pile-cartes13{display:grid;gap:20px;min-width:0}
+.etapes-repliees{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:space-between}
+.etapes-repliees__texte{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;color:var(--tx)}
+.etapes-repliees__texte .i{width:20px;height:20px;color:var(--m1-ok-texte)}
+
+/* ------------------------------------------------------------------ 5. fiche d'un membre, d'un dossier, d'un client */
+.fiche13{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 16px;align-items:center}
+.fiche13__noms{display:grid;gap:3px;min-width:0}
+.fiche13__noms h2{margin:0;font-size:20px;line-height:26px;letter-spacing:-.02em}
+.fiche13__ligne{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;color:var(--tx2)}
+.fiche13__ligne span{display:inline-flex;align-items:center;gap:5px}
+.fiche13__ligne .i{width:15px;height:15px}
+@media (max-width:640px){.fiche13{grid-template-columns:auto minmax(0,1fr)}.fiche13>.pastille{grid-column:1 / -1;justify-self:start}}
+.donnees13{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px;margin:0}
+.donnees13>div{display:grid;gap:2px;min-width:0}
+.donnees13 dt{font-size:12.5px;font-weight:600;color:var(--tx2)}
+.donnees13 dd{margin:0;font-size:14.5px;line-height:20px;color:var(--tx)}
+.donnees13 dd small{color:var(--tx2)}
+@media (max-width:640px){.donnees13{grid-template-columns:minmax(0,1fr)}}
+.case13{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:20px;color:var(--tx);min-width:0}
+.case13 input{margin-top:3px;width:17px;height:17px;flex:none;accent-color:var(--m1-bouton)}
+.case13 small{display:block;font-size:12.5px;line-height:17px;color:var(--tx2)}
+.cases13{display:grid;gap:10px}
+.cases13--deux{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:640px){.cases13--deux{grid-template-columns:minmax(0,1fr)}}
+.gestes13{display:flex;flex-wrap:wrap;gap:10px}
+.attribution13{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px 14px;align-items:center;padding:12px 0;border-top:1px solid var(--m1-trait)}
+.attribution13:first-of-type{border-top:0;padding-top:0}
+.attribution13__nom{display:grid;gap:2px;font-size:14px;font-weight:600;min-width:0}
+.attribution13__nom small{font-weight:400;font-size:12.5px;color:var(--tx2)}
+.liste-select13{display:grid;gap:0}
+@media (max-width:640px){.attribution13{grid-template-columns:minmax(0,1fr)}}
+.select13{display:flex;align-items:center;justify-content:space-between;gap:8px;height:40px;padding:0 12px;border-radius:10px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--m1-bord-etat);font:500 14px/20px var(--f-b);color:var(--tx);min-width:0}
+.select13 .i{width:16px;height:16px;color:var(--tx2);flex:none}
+.select13--grise{background:var(--m1-fond-doux);color:var(--tx2)}
+.motif13{display:block;font-size:12.5px;line-height:17px;color:var(--tx2);margin-top:3px}
+.option13{display:flex;align-items:center;gap:8px;min-height:36px;padding:6px 10px;border-radius:9px;font-size:14px;color:var(--tx)}
+.option13--grise{color:var(--tx2)}
+.option13 small{color:var(--tx2);font-size:12.5px}
+.menu-ouvert13{display:grid;gap:2px;padding:6px;border-radius:12px;background:var(--sf);box-shadow:var(--m1-ombre-menu);margin-top:6px}
+.menu-ouvert13 .option13--choisi{background:var(--m1-accent-fond);color:var(--m1-accent-texte);font-weight:600}
+
+/* ------------------------------------------------------------------ 6. comptabilité du dossier d'un client */
+.mois13{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.mois13>span{display:grid;gap:2px;place-items:center;padding:7px 2px;border-radius:9px;background:var(--m1-fond-gris);font:600 12px/14px var(--f-b);color:var(--tx)}
+.mois13>span small{font:500 10.5px/12px var(--f-b);color:var(--tx2)}
+.mois13>.mois13--fige{background:var(--m1-ok-fond);color:var(--m1-ok-texte)}
+.mois13>.mois13--fige small{color:var(--m1-ok-texte)}
+.mois13>.mois13--courant{box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+@media (max-width:640px){.mois13{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.journaux13{display:flex;flex-wrap:wrap;gap:6px}
+.ecriture13{display:grid;gap:0;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);overflow:hidden}
+.ecriture13__tete{display:grid;grid-template-columns:86px 74px minmax(0,1fr) auto auto;gap:6px 12px;align-items:center;padding:11px 14px;font-size:13.5px;line-height:19px;min-width:0}
+.ecriture13__tete>*{min-width:0}
+.ecriture13__qui{display:block;font-size:12.5px;color:var(--tx2)}
+.ecriture13__montant{font-weight:650;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ecriture13__lignes{display:grid;border-top:1px solid var(--m1-trait);background:var(--sf)}
+.ecriture13__lignes>div{display:grid;grid-template-columns:80px minmax(0,1fr) 96px 96px;gap:4px 12px;padding:7px 14px;font-size:13px;line-height:18px;font-variant-numeric:tabular-nums}
+.ecriture13__lignes>div+div{border-top:1px solid var(--m1-trait)}
+.ecriture13__lignes>div>:nth-child(3),.ecriture13__lignes>div>:nth-child(4){text-align:right}
+.liste-ecritures13{display:grid;gap:10px}
+@media (max-width:760px){
+  .ecriture13__tete{grid-template-columns:minmax(0,1fr) auto}
+  .ecriture13__tete>:nth-child(3){grid-column:1 / -1;grid-row:2}
+  .ecriture13__lignes>div{grid-template-columns:64px minmax(0,1fr) 78px 78px;padding:7px 10px;font-size:12px}
+}
+.geste-refuse13{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border-radius:10px;background:var(--m1-fond-gris);color:var(--tx2);font:600 13px/1 var(--f-b)}
+.geste-refuse13 .i{width:15px;height:15px}
+.roles-ici13{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:13.5px;color:var(--tx2)}
+.bloc-onglets13{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:2px}
+
+/* ------------------------------------------------------------------ 7. écrans de la société : ajouts (liseré en tirets, le reste de l'écran garde son aspect) */
+.ajout .cab13-liste{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.cab13-liste li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;background:var(--bg-soft,rgba(120,120,140,.07));min-width:0}
+.cab13-liste li>div{min-width:0;display:grid;gap:1px}
+.cab13-liste li small{font-size:12.5px;line-height:17px;color:var(--tx2)}
+.cab13-liste .av13{width:34px;height:34px;font-size:12px}
+.cab13-p{margin:0;font-size:14px;line-height:21px}
+.cab13-note{margin:8px 0 0;font-size:13px;line-height:19px;color:var(--tx2)}
+.cab13-ligne{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0 0}
+.cab13-etat{display:inline-flex;align-items:center;gap:6px;min-height:22px;padding:1px 9px;border-radius:999px;font:600 12px/18px var(--f-b);background:rgba(120,120,140,.14);color:var(--tx)}
+.cab13-etat--ok{background:var(--m1-ok-fond);color:var(--m1-ok-texte)}
+.cab13-etat.info{background:var(--m1-inf-fond);color:var(--m1-inf-texte)}
+.cab13-etat--att{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.cab13-etat--dan{background:var(--m1-dan-fond);color:var(--m1-dan-texte)}
+.cab13-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:6px 12px;border:0;border-radius:9px;font:600 13px/18px var(--f-b);background:var(--sf);color:var(--tx);box-shadow:0 0 0 1px var(--ring2);cursor:pointer}
+.cab13-btn--p{background:var(--m1-bouton);color:#fff;box-shadow:none}
+.cab13-btn--d{color:var(--m1-dan-texte)}
+.cab13-code{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;margin:12px 0 0}
+.cab13-code label{display:grid;gap:5px;font-size:13px;font-weight:600}
+.cab13-code input{height:40px;width:180px;max-width:100%;padding:0 12px;border:0;border-radius:10px;font:700 16px/20px var(--f-b);letter-spacing:.2em;background:var(--sf);color:var(--tx);box-shadow:inset 0 0 0 1px var(--ring2)}
+.cab13-sous{margin:14px 0 6px;font-size:14px;font-weight:650}
+
+/* ------------------------------------------------------------------ 8. téléphone : pages plus serrées (une image de page ne dépasse pas 8 000 px de haut) */
 @media (max-width:640px){
-.apercu{overflow:visible;border:0}
-.apercu__table,.apercu__table tbody,.apercu__table tr,.apercu__table td{display:block}
-.apercu__table thead{display:none}
-.apercu__table tr{margin:0 0 10px;padding:6px 12px;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
-.apercu__table td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:6px 0;border:0;background:transparent;text-align:right}
-.apercu__table td::before{content:attr(data-l);flex:none;font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);text-align:left}
-.apercu__table td:first-child{display:block;text-align:left;padding-top:8px;font-weight:650}
-.apercu__table td:first-child::before{display:none}
-.apercu__table td.num{text-align:right}
-.apercu__ligne--danger{background:var(--m1-dan-fond)}.apercu__ligne--attente{background:var(--m1-att-fond)}.apercu__ligne--grise{background:var(--m1-fond-doux)}
+  .annotation{padding:12px 14px}
+  .annotation__liste{gap:3px}
+  .annotation__liste li,.annotation__liste{font-size:12px;line-height:16px}
+  .chiffres .chiffre{flex-direction:column;gap:8px;padding:12px 14px}
+  .chiffre__icone{width:32px;height:32px}
+  .liste13>li{padding:7px 0}
+  .liste13__gestes{padding-left:0}
+  .echeance13{padding:8px 0}
+  .fil13>li{padding:8px 0}
+  .tab13__ligne{padding:12px 14px;gap:5px}
 }
-.apercu__ligne--ok td{background:transparent}
-
-
-.apercu__ligne--grise td{color:var(--tx2)}
-
-.barre-boutons{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-
-/* Menu de l'établissement : en entier sur l'image, comme sur un écran assez haut (la maquette le fait défiler) */
-.shell>.side{height:auto;overflow:visible}
-
-.champ__saisie--petit{width:92px;min-height:40px;padding:6px 10px;text-align:right}
-.apercu__table .champ__saisie--petit{display:inline-block}
-.ligne-grise{color:var(--tx2)}
-.liste-resultats{display:grid;gap:8px}
-.mention b{font-weight:650}
-
-.sous-titre-fenetre{display:flex;align-items:center;gap:6px;margin:8px 0 0;font-size:15px;line-height:22px;font-weight:700;color:var(--tx)}
-.depot{display:grid;justify-items:center;gap:8px;padding:28px 18px;border:2px dashed var(--ln2);border-radius:14px;text-align:center;background:var(--sf2)}
-.depot .i{color:var(--tx3)}
-.depot__titre{margin:0;font-size:16px;line-height:24px;font-weight:700;color:var(--tx)}
-.depot__aide{margin:0 0 6px;font-size:14px;line-height:21px;color:var(--tx2)}
-
-.carte{grid-template-columns:minmax(0,1fr)}
-.carte>*{min-width:0}
-.fenetre__corps>*{min-width:0}
-
-/* ------------------------------------------------------------------ 8. achats à vérifier : paires de factures */
-.paire{display:grid;gap:12px;padding:14px 16px;border:1px solid var(--ln);border-radius:14px;background:var(--sf)}
-.paire__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;font-size:15px;line-height:22px;color:var(--tx)}
-.paire__meta{display:block;font-size:13.5px;line-height:20px;color:var(--tx2)}
-.paire__pieces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.paire__piece{display:grid;gap:2px;align-content:start;padding:10px 12px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2);min-width:0}
-.paire__actions{display:flex;justify-content:flex-end}
-@media (max-width:640px){.paire__pieces{grid-template-columns:minmax(0,1fr)}}
-.chiffre{align-content:start}
-
-/* Classe de la maquette actuelle (en-tête de l'« À faire » de la société) qui n'a aucune règle dans ses feuilles : déclarée vide, sans effet, pour le contrôle des classes. */
-.pg-sec-ic{}
-
-/* Liserés « Ajout » dans les lignes d'une liste : de l'air pour que l'étiquette ne couvre aucun texte */
-.cx-tb:has(.ajout){row-gap:34px;padding-top:30px}
-.cx-tiles:has(.ajout){row-gap:34px}
-.ajout--groupe{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:4px 8px}
-.lx-doc.ajout{margin-top:22px;padding:2px 6px 4px}
-
-/* Tableau de la fiche d'un produit à sept colonnes, à 390 px : une ligne devient une fiche, aucune colonne n'est coupée */
-@media (max-width:700px){
-.tab-m5 thead{display:none}
-.tab-m5,.tab-m5 tbody,.tab-m5 tr,.tab-m5 td{display:block}
-.tab-m5 tr{padding:10px 4px;border-top:1px solid var(--ln)}
-.tab-m5 td{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:4px 0;text-align:right;border:0;outline-offset:-2px}
-.tab-m5 td::before{content:attr(data-l);flex:none;font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);text-align:left}
+.role13{white-space:normal}
+.tab13__nom small .nombre-fixe{display:inline;white-space:nowrap}
+.c-h{background:#B45309}
+.c-i{background:#475569}
+@media (max-width:640px){
+  .filtres{flex-wrap:wrap;overflow:visible;margin:0;padding:0}
+  .select13{width:100%;min-width:0!important}
 }
+@media (max-width:760px){.tab13__ligne>[data-l="Dossier"]::before,.tab13__ligne>[data-l="Nom"]::before{content:none}}
+.tab13__ligne .pastille{white-space:normal}
+.gestes13 .bouton{white-space:normal;text-align:left}
 
-/* E5.6 · le texte orange « Retourné » de la maquette (wa600) passe à 4,5 contre le blanc avec wa700. */
-:root:not([data-theme="dark"]) span.pg-retour{color:var(--wa700)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) span.pg-retour{color:var(--wa400)}}
+/* ------------------------------------------------------------------ « Tel qu'il est » : fenêtre de la maquette actuelle dessinée ouverte, au-dessus de la page inerte */
+.pile-m{display:grid;position:relative;grid-template-columns:minmax(0,1fr)}
+.pile-m>*{grid-area:1/1;min-width:0}
+.pile-m__page{position:relative}
+.pile-m__voile{position:relative;z-index:70;display:flex;background:rgba(8,14,12,.5)}
+.modal-m{align-items:flex-start}
+.modal-m [hidden]{display:none!important}
+.modal-m>.ov{position:static;inset:auto;flex:1;overflow:visible;background:none;padding:48px 16px 56px;display:flex;justify-content:center;align-items:flex-start;min-width:0;max-width:100%}
+.modal-m .mod{max-height:none;width:100%}
+@media (prefers-color-scheme:dark){.pile-m__voile{background:rgba(0,0,0,.66)}}
+:root[data-theme="dark"] .pile-m__voile{background:rgba(0,0,0,.66)}
+@media (max-width:640px){.modal-m>.ov{padding:16px 10px 24px}}
+.mod,.mod .mb,.mod .stack{min-width:0;max-width:100%}
 
-/* E5.6 · le texte « Retourné » encadré sous le nom du produit : l'étiquette ne couvre pas le nom. */
-.ajout--retour{display:block;margin-top:24px}
-.lx-doc .cx-sub .ajout{margin-top:22px}
-
-/* E5.4 · le montant TTC d'une ligne ne se coupe pas, même quand une puce d'état est longue. */
-.lx-t td.r .lx-v{white-space:nowrap}
-@media (max-width:700px){.lx-clic .lx-v .ajout--inline{display:inline-block;margin-top:24px}}
-
-/* E5.5 · un champ de la saisie d'achat en erreur : le même liseré rouge que les fiches (cx-f). */
-.fi-fld .fi-in.bad{box-shadow:0 0 0 2px var(--da600)}
-
-/* E5.5 · un cadre « Ajout » en tête d'une section : de l'air avant les champs qui suivent. */
-.fi-sec .sb>.ajout:first-child{margin-bottom:28px}
-
-/* ------------------------------------------------------------------ 9. partie 6 : lectures, tickets, comptages */
-.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}
-.lecture{display:grid;gap:2px;min-width:0}
-.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}
-.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}
-.grand-montant{display:grid;gap:2px;justify-items:center;padding:18px 16px;border-radius:14px;background:var(--m1-ok-fond);color:var(--m1-ok-texte);text-align:center}
-.grand-montant__libelle{font-size:14px;line-height:20px;font-weight:600}
-.grand-montant__valeur{font-size:34px;line-height:42px;font-weight:700;font-variant-numeric:tabular-nums}
-.grand-montant__detail{font-size:14px;line-height:20px}
-.options-ticket{display:grid;gap:10px}
-.liste-lignes{display:grid;gap:8px;margin:0;padding:0;list-style:none}
-.liste-lignes li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:10px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--sf);font-size:15px;line-height:22px;color:var(--tx)}
-.liste-lignes li span:last-child{font-variant-numeric:tabular-nums;color:var(--tx2);text-align:right}
-.ticket80{width:302px;max-width:100%;margin:0 auto;padding:18px 14px 22px;background:#fff;color:#111;border:1px solid var(--ln2);border-radius:6px;box-shadow:0 8px 24px rgba(15,23,42,.14);font:13px/18px "Courier New",ui-monospace,monospace}
-.ticket80 *{color:#111}
-.ticket80__centre{text-align:center}
-.ticket80__duplicata{margin:6px 0;padding:3px 0;text-align:center;border:2px solid #111;font-weight:700;letter-spacing:.2em}
-.ticket80__ligne{display:flex;justify-content:space-between;gap:8px}
-.ticket80__ligne span:first-child{min-width:0}
-.ticket80__sep{margin:8px 0;border-top:1px dashed #111}
-.ticket80__barres{height:42px;margin:10px 0 2px;background:repeating-linear-gradient(90deg,#111 0 2px,#fff 2px 4px,#111 4px 5px,#fff 5px 8px,#111 8px 11px,#fff 11px 13px)}
-.ticket80__petit{font-size:11px;line-height:15px}
-.page-apercu{display:grid;justify-items:center;gap:14px;padding:12px 0 24px}
-.etat-caisse{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
-.reglage-moyen{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--sf);color:var(--tx)}
-.reglage-moyen__nom{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;line-height:22px}
-.reglage-moyen__detail{display:block;font-weight:400;font-size:13.5px;line-height:20px;color:var(--tx2)}
-.signature-bloc{display:grid;gap:6px;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2);word-break:break-all;font:13px/20px ui-monospace,monospace;color:var(--tx)}
-.onglets-p6{display:flex;flex-wrap:wrap;gap:8px}
-.onglet-p6{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--ln);background:var(--sf);font-size:15px;font-weight:600;color:var(--tx)}
-.onglet-p6[aria-current="true"]{background:var(--m1-act-fond);border-color:var(--m1-accent-trait);color:var(--m1-act-texte,var(--ac-t))}
-.alerte-pleine{margin:0}
-.interrupteur:disabled{opacity:.55}
-.pg-total+.pg-part{margin-top:24px}
-
-/* pastille « danger » dans une zone ajoutée : texte plus sombre pour un contraste AA */
-.ajout .fi-badge.danger,.ajout-col .fi-badge.danger,.cx-tag.ajout-badge{color:var(--m1-dan-texte)}
-.ajout .fi-badge.warning,.ajout-col .fi-badge.warning{color:var(--m1-att-texte)}
-:root[data-theme="dark"] .ajout .fi-badge.danger{color:var(--da400)}
-
-/* pastille ajoutée à côté d'une pastille existante d'une cellule : sous elle, l'étiquette ne la masque pas */
-.lx-v:has(>.ajout--inline){display:flex;flex-direction:column;align-items:flex-start;gap:26px}
-
-/* ligne ajoutée d'un tableau : traits pointillés au-dessus et au-dessous, pastille « Ajout » dans la première cellule */
-table tr.ajout-ligne>td{border-top:2px dashed var(--m1-accent-trait);border-bottom:2px dashed var(--m1-accent-trait)}
-table tr.ajout-ligne>td:first-child{position:relative;padding-top:26px}
-table tr.ajout-ligne>td:first-child::before{content:"Ajout";position:absolute;top:4px;left:8px;padding:0 8px;border-radius:999px;background:var(--m1-accent-trait);color:#fff;font:700 11px/16px Inter,system-ui,sans-serif}
-:root[data-theme="dark"] tr.ajout-ligne>td:first-child::before{color:#0b1120}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) tr.ajout-ligne>td:first-child::before{color:#0b1120}}
-
-/* lien de tableau de l'espace de la société ajouté : texte plus sombre pour un contraste AA */
-.ajout .card .fi-lk,.card .ajout .fi-lk{color:var(--m1-accent-texte)}
-
-/* ------------------------------------------------------------------ partie 8 : contradictions, menu d'une activité */
-.marque--contradiction{color:var(--m1-dan-texte)}
-.ajout--menu{margin:28px 6px 6px;padding:2px 0 6px}
-.ajout--menu .ng{margin-top:6px}
-.apercu__cell{display:block;min-width:0;text-align:inherit;white-space:normal}
-@media (max-width:640px){.apercu__table td .apercu__cell{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}}
-.saisie-pct{width:92px;height:36px;text-align:right;display:inline-block}
-.pct-cell{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
-.pct-cell b{font-weight:600}
-.mention-ligne{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 12px;padding:6px 0}
-.mention-texte{margin:0;flex:1 1 260px;min-width:0;font:500 14px/20px var(--f-b);color:var(--tx)}
-.apercu__table tr.ligne-sel td{background:var(--m1-act-fond)}
-.ligne-annulee{text-decoration:line-through;color:var(--tx2)}
-.addition{border:1px dashed var(--m1-bord-etat);border-radius:12px;padding:16px;background:var(--sf)}
-.addition__titre{margin:0 0 8px;font:700 15px/20px var(--f-b);text-align:center;text-transform:uppercase;letter-spacing:.04em}
-.liste-limites{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.limite{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 12px}
-.limite__texte{flex:1 1 280px;min-width:0;font:500 14px/20px var(--f-b);color:var(--tx)}
-
-/* partie 9 : adresses SIREN_SIRET longues, à la ligne sur un téléphone */
-.nombre-fixe{overflow-wrap:anywhere}
-.lecture__valeur .nombre-fixe,.apercu__table .nombre-fixe{white-space:normal;word-break:break-all}
-.cx-tile .ajout-col{outline-offset:3px;padding:0 3px;width:max-content;max-width:100%}
-.lien-action{font-size:13px;font-weight:600}
-@media (max-width:720px){table tr.ajout-ligne>td{border-top:0;border-bottom:0}table tr.ajout-ligne{outline:2px dashed var(--m1-accent-trait);outline-offset:-3px}}
+/* contraste du code d'un dossier dans le menu (4,39 -> plus de 4,5) */
+body[data-sp="cab"] .ni .nd{color:var(--tx2)}
+@media (max-width:760px){.tab13__ligne{padding:10px 12px;gap:4px}}
+.fi-sec .ajout,.card .ajout{margin-top:14px;margin-bottom:14px}
+.card .ajout .ticks,.fi-sec .ajout .ticks{margin:0}
 
 </style>
-<style>:root body :is(.ajout,.ajout-col,.correction,tr.ajout-ligne,.p01-aj,.p21-col,.p24-ligne-aj,tr.p23-aj,.p23-ajl,.p01-aj-select,.fi-ta.corrige),:root body :is([style*="outline:2px dashed"],[style*="outline: 2px dashed"],[style*="outline:2px dotted"],[style*="outline: 2px dotted"]){outline:none!important}:root body .ajout[style*="margin:20px 0 8px"]{margin:0!important}:root body .ajout[style*="margin:30px 6px 12px"]{margin:0 6px!important}:root body .ajout[style="margin-top:34px"]{margin-top:0!important}:root body tr.p23-aj>td:first-child::before,:root body :is(.ajout,.ajout-col,.p01-aj)::before,:root body th.ajout-col::before,:root body table tr.ajout-ligne>td:first-child::before,:root body :is(.correction,li.ajout)::after{content:none!important;display:none!important}:root body table tr.ajout-ligne>td{border-top-style:none!important;border-bottom:1px solid var(--ring2,var(--ring,rgba(15,23,42,.1)))!important}</style></head><body data-sp="soc"><div id="app"><header class="top">
+<style>:root body :is(.ajout,.ajout-col,.correction,tr.ajout-ligne,.p01-aj,.p21-col,.p24-ligne-aj,tr.p23-aj,.p23-ajl,.p01-aj-select,.fi-ta.corrige),:root body :is([style*="outline:2px dashed"],[style*="outline: 2px dashed"],[style*="outline:2px dotted"],[style*="outline: 2px dotted"]){outline:none!important}:root body .ajout[style*="margin:20px 0 8px"]{margin:0!important}:root body .ajout[style*="margin:30px 6px 12px"]{margin:0 6px!important}:root body .ajout[style="margin-top:34px"]{margin-top:0!important}:root body tr.p23-aj>td:first-child::before,:root body :is(.ajout,.ajout-col,.p01-aj)::before,:root body th.ajout-col::before,:root body table tr.ajout-ligne>td:first-child::before,:root body :is(.correction,li.ajout)::after{content:none!important;display:none!important}:root body table tr.ajout-ligne>td{border-top-style:none!important;border-bottom:1px solid var(--ring2,var(--ring,rgba(15,23,42,.1)))!important}</style></head><body data-sp="soc"><aside class="annotation" aria-label="Annotation de maquette"><p class="annotation__titre"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"/></svg>Annotation de maquette · ne se code pas</p><ul class="annotation__liste"><li>Le partage « Factures électroniques » se règle sur « Mon expert-comptable » (ecrans.md l. 105).</li><li>Établissements et partages se règlent sur la même page, la banque avec tous les établissements seulement (cabinets.md l. 62).</li><li>Le cabinet lié : son identité, sa vérification et le signataire, jamais son équipe (isolation-cabinets.md l. 51).</li><li>Double authentification obligatoire dès la première connexion (connexion-et-securite.md l. 34).</li></ul></aside><div id="app"><header class="top">
 <button aria-label="Ouvrir le menu" class="ib ham" data-a="nav"><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
 <div class="brand"><span aria-hidden="true" class="logo">P</span><span class="bn">PILIQI</span><span class="bctx">Administration de la société</span></div>
 <button class="srch" data-a="palette"><svg aria-hidden="true" class="i" height="16" viewbox="0 0 24 24" width="16"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><span>Rechercher</span><kbd>Ctrl K</kbd></button>
 <span class="sp"></span>
 <button aria-label="Notifications" class="ib bell" data-a="notifs"><svg aria-hidden="true" class="i" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0"></path></svg><span class="badge">1</span></button>
 <button aria-label="Menu du compte" class="who" data-a="umenu"><span class="av av-soc" title="S. Haddad · Propriétaire · SAS Mobile Express">SH</span><span class="who-t"><b>S. Haddad</b><small>Propriétaire · SAS Mobile Express</small></span><svg aria-hidden="true" class="i" height="14" viewbox="0 0 24 24" width="14"><path d="m6 9 6 6 6-6"></path></svg></button>
-</header><div class="shell"><nav aria-label="Menu principal" class="side" id="side"><button class="fi-ten" data-a="go" data-r='{"v":"acc"}'><span class="tav">MO</span><span style="min-width:0"><b>MOBILE EXPRESS</b><small>SIREN 005 569 900</small></span></button><button class="ni" data-a="go" data-r='{"v":"acc"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"></path></svg><span class="nl">Tableau de bord</span></button><button class="ni on" data-a="go" type="button"><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0"></path></svg><span class="nl">Mon expert-comptable</span></button><button class="ni" data-a="go" type="button"><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M4 5.5h16v10.5H9l-5 4z"></path></svg><span class="nl">Échanges</span></button><button class="ni" data-a="go" data-r='{"v":"soc","t":"roles"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z"></path></svg><span class="nl">Comptes</span></button><button class="ni" data-a="go" data-r='{"v":"s","t":"verif"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"></path></svg><span class="nl">Vérification</span></button><button class="ni" data-a="go" data-r='{"v":"soc","t":"id"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M15 9h3.75M15 12h3.75M15 15h3.75M4.5 19.5h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Zm6-10.125a1.875 1.875 0 1 1-3.75 0 1.875 1.875 0 0 1 3.75 0Zm1.294 6.336a6.721 6.721 0 0 1-3.17.789 6.721 6.721 0 0 1-3.168-.789 3.376 3.376 0 0 1 6.338 0Z"></path></svg><span class="nl">Identité</span></button><button class="ni" data-a="go" data-r='{"v":"soc","t":"etabs"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M13.5 21v-7.5a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349M3.75 21V9.349m0 0a3.001 3.001 0 0 0 3.75-.615A2.993 2.993 0 0 0 9.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 0 0 2.25 1.016c.896 0 1.7-.393 2.25-1.015a3.001 3.001 0 0 0 3.75.614m-16.5 0a3.004 3.004 0 0 1-.621-4.72l1.189-1.19A1.5 1.5 0 0 1 5.378 3h13.243a1.5 1.5 0 0 1 1.06.44l1.19 1.189a3 3 0 0 1-.621 4.72M6.75 18h3.75a.75.75 0 0 0 .75-.75V13.5a.75.75 0 0 0-.75-.75H6.75a.75.75 0 0 0-.75.75v3.75c0 .414.336.75.75.75Z"></path></svg><span class="nl">Établissements</span></button><button class="ni" data-a="go" data-r='{"v":"s","t":"fisc"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z"></path></svg><span class="nl">Paramètres fiscaux</span></button><button class="ni" data-a="go" data-r='{"v":"s","t":"caisses"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z"></path></svg><span class="nl">Les caisses</span></button><button class="ni" data-a="go" data-r='{"v":"fin","t":"charges"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="m9 14.25 6-6m4.5-3.493V21.75l-3.75-1.5-3.75 1.5-3.75-1.5-3.75 1.5V4.757c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0c1.1.128 1.907 1.077 1.907 2.185ZM9.75 9h.008v.008H9.75V9Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm4.125 4.5h.008v.008h-.008V13.5Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"></path></svg><span class="nl">Charges</span></button><button class="ni" data-a="go" data-r='{"v":"fin","t":"tva"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z"></path></svg><span class="nl">TVA</span></button><button class="ni" data-a="go" data-r='{"v":"s","t":"dl"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"></path></svg><span class="nl">Télécharger les documents</span></button><button class="ni" data-a="go" data-r='{"v":"soc","t":"audit"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25ZM6.75 12h.008v.008H6.75V12Zm0 3h.008v.008H6.75V15Zm0 3h.008v.008H6.75V18Z"></path></svg><span class="nl">Journal d’audit</span></button></nav><div class="scrim" data-a="navclose"></div><main class="main" id="main"><div class="eyebrow"><svg aria-hidden="true" class="i" height="14" viewbox="0 0 24 24" width="14"><rect height="12.5" rx="2" width="17" x="3.5" y="7"></rect><path d="M9 7V5h6v2M3.5 12.5h17"></path></svg> Mon cabinet · Cabinet Exemple</div><header class="ph"><div class="pht"><h1>Liaison et partage</h1><p class="sub">Vous décidez de ce que le cabinet voit. Chaque changement s’applique immédiatement.</p></div></header><div class="co ok"><svg aria-hidden="true" class="i" height="20" viewbox="0 0 24 24" width="20"><path d="m5 12.5 4.5 4.5L19 7"></path></svg><div class="cot"><b>Espace relié au Cabinet Exemple depuis le 06/01/2027</b><p>Dossier n° 0641 · expert-comptable : Paul R. · cheffe de mission : Claire D.</p></div></div><div class="grid g2w"><section class="card"><div class="ch"><h3>Ce que vous partagez</h3></div><ul class="shl"><li><label class="tog"><input checked="" data-c="shtog" data-k="banque" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Compte bancaire, en lecture seule</span></label><div><b>Compte bancaire, en lecture seule</b><p>Les opérations de votre compte professionnel, chaque jour. Aucun paiement possible.</p></div><span class="chip ok s">Partagé</span></li><li><label class="tog"><input checked="" data-c="shtog" data-k="pieces" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Justificatifs déposés</span></label><div><b>Justificatifs déposés</b><p>Les photos et PDF que vous déposez : tickets, factures papier, notes de frais.</p></div><span class="chip ok s">Partagé</span></li><li><label class="tog"><input checked="" data-c="shtog" data-k="fact" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Factures électroniques</span></label><div><b>Factures électroniques</b><p>Vos factures reçues et émises par la plateforme agréée.</p></div><span class="chip ok s">Partagé</span></li><li><label class="tog"><input checked="" data-c="shtog" data-k="jur" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Juridique</span></label><div><b>Juridique</b><p>Associés et dividendes : associés, décisions déposées, distributions.</p></div><span class="chip ok s">Partagé</span></li><div class="ajout ajout--sans-marge"><li><label class="tog"><input checked="" data-c="shtog" data-k="fact" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Factures électroniques</span></label><div><b>Statuts des factures émises</b><p>Déposée, rejetée, refusée par le client, approuvée ou encaissée : l’état de chaque facture que vous émettez.</p></div><span class="chip ok s">Partagé</span></li></div><div class="ajout ajout--sans-marge"><li><label class="tog"><input checked="" data-c="shtog" data-k="fact" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Factures électroniques</span></label><div><b>Périodes d’e-reporting</b><p>Les périodes transmises à la plateforme, leurs totaux et leurs états.</p></div><span class="chip ok s">Partagé</span></li></div></ul></section><div class="col"><section class="card"><div class="ch"><h3>Ce que le cabinet peut faire</h3></div><ul class="ticks"><li>Voir ce que vous partagez, et rien d’autre.</li><li>Vous envoyer des demandes, des messages et des documents.</li><li>Préparer vos déclarations : la TVA n’est déposée qu’après votre accord.</li></ul><ul class="ticks no"><li>Faire un paiement ou un virement.</li><li>Modifier vos factures émises.</li></ul></section><section class="card"><div class="ch"><h3>Historique</h3></div><p class="muted small">Espace relié le 06/01/2027. Aucun changement depuis.</p></section></div></div></main></div></div></body></html>
+</header><div class="shell"><nav aria-label="Menu principal" class="side" id="side"><button class="fi-ten" data-a="go" data-r='{"v":"acc"}'><span class="tav">MO</span><span style="min-width:0"><b>MOBILE EXPRESS</b><small>SIREN 005 569 900</small></span></button><button class="ni" data-a="go" data-r='{"v":"acc"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"></path></svg><span class="nl">Tableau de bord</span></button><button class="ni on" data-a="go" type="button"><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0"></path></svg><span class="nl">Mon expert-comptable</span></button><button class="ni" data-a="go" type="button"><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M4 5.5h16v10.5H9l-5 4z"></path></svg><span class="nl">Échanges</span></button><button class="ni" data-a="go" data-r='{"v":"soc","t":"roles"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z"></path></svg><span class="nl">Comptes</span></button><button class="ni" data-a="go" data-r='{"v":"s","t":"verif"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"></path></svg><span class="nl">Vérification</span></button><button class="ni" data-a="go" data-r='{"v":"soc","t":"id"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M15 9h3.75M15 12h3.75M15 15h3.75M4.5 19.5h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Zm6-10.125a1.875 1.875 0 1 1-3.75 0 1.875 1.875 0 0 1 3.75 0Zm1.294 6.336a6.721 6.721 0 0 1-3.17.789 6.721 6.721 0 0 1-3.168-.789 3.376 3.376 0 0 1 6.338 0Z"></path></svg><span class="nl">Identité</span></button><button class="ni" data-a="go" data-r='{"v":"soc","t":"etabs"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M13.5 21v-7.5a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349M3.75 21V9.349m0 0a3.001 3.001 0 0 0 3.75-.615A2.993 2.993 0 0 0 9.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 0 0 2.25 1.016c.896 0 1.7-.393 2.25-1.015a3.001 3.001 0 0 0 3.75.614m-16.5 0a3.004 3.004 0 0 1-.621-4.72l1.189-1.19A1.5 1.5 0 0 1 5.378 3h13.243a1.5 1.5 0 0 1 1.06.44l1.19 1.189a3 3 0 0 1-.621 4.72M6.75 18h3.75a.75.75 0 0 0 .75-.75V13.5a.75.75 0 0 0-.75-.75H6.75a.75.75 0 0 0-.75.75v3.75c0 .414.336.75.75.75Z"></path></svg><span class="nl">Établissements</span></button><button class="ni" data-a="go" data-r='{"v":"s","t":"fisc"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z"></path></svg><span class="nl">Paramètres fiscaux</span></button><button class="ni" data-a="go" data-r='{"v":"s","t":"caisses"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z"></path></svg><span class="nl">Les caisses</span></button><button class="ni" data-a="go" data-r='{"v":"fin","t":"charges"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="m9 14.25 6-6m4.5-3.493V21.75l-3.75-1.5-3.75 1.5-3.75-1.5-3.75 1.5V4.757c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0c1.1.128 1.907 1.077 1.907 2.185ZM9.75 9h.008v.008H9.75V9Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm4.125 4.5h.008v.008h-.008V13.5Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z"></path></svg><span class="nl">Charges</span></button><button class="ni" data-a="go" data-r='{"v":"fin","t":"tva"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z"></path></svg><span class="nl">TVA</span></button><button class="ni" data-a="go" data-r='{"v":"s","t":"dl"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"></path></svg><span class="nl">Télécharger les documents</span></button><button class="ni" data-a="go" data-r='{"v":"soc","t":"audit"}'><svg aria-hidden="true" class="i" height="18" viewbox="0 0 24 24" width="18"><path d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25ZM6.75 12h.008v.008H6.75V12Zm0 3h.008v.008H6.75V15Zm0 3h.008v.008H6.75V18Z"></path></svg><span class="nl">Journal d’audit</span></button></nav><div class="scrim" data-a="navclose"></div><main class="main" id="main"><header class="fi-hd"><div class="tt"><h1>Mon expert-comptable</h1></div></header><div class="fi-stack"><section class="fi-sec"><div class="sh2"><div class="tt"><h3><svg aria-hidden="true" class="i" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0"></path></svg> Votre cabinet : Cabinet Exemple</h3></div></div><div class="sb"><p>SIREN 009900119 · Lyon · inscrit à l’Ordre sous le n° 14-0042871</p><span class="ajout"><span class="cab13-etat cab13-etat--ok">Vérifiée le 29/12/2026 par l’éditeur, sur l’annuaire de l’Ordre</span></span><p>Lié depuis le 06/01/2027.</p><p class="cab13-sous" style="margin-top:14px">Signataire : Paul R.</p><p>Expert-comptable inscrit au tableau de l’Ordre, qualité vérifiée · n° d’inscription 14-0051930 · conseil régional Auvergne-Rhône-Alpes.</p><div class="pg-mt"><form class="fi-form" data-f="cabauth" id="f-cabauth" novalidate=""><fieldset class="fi-fld full" style="border:0;padding:0;margin:0"><legend class="lb" style="font-size:14px;font-weight:500;line-height:24px;margin-bottom:8px">Établissements que voit votre cabinet<sup style="color:var(--da600)">*</sup></legend><div class="fi-rad"><label><input checked="" data-c="cabportee" name="portee" type="radio" value="tous"/><span>Tous les établissements, présents et futurs</span></label><label><input data-c="cabportee" name="portee" type="radio" value="selection"/><span>Seulement les établissements cochés ci-dessous</span></label></div></fieldset>
+<fieldset class="fi-fld full" style="border:0;padding:0;margin:0"><legend class="lb" style="font-size:14px;font-weight:500;line-height:24px;margin-bottom:8px">Consulter</legend><div class="fi-cbl" style="--cols:2"><label class="fi-chk n"><input checked="" name="cons" type="checkbox" value="Factures : voir toutes celles de l’établissement"/><span>Factures : voir toutes celles de l’établissement</span></label><label class="fi-chk n"><input checked="" name="cons" type="checkbox" value="Paiements : voir"/><span>Paiements : voir</span></label><label class="fi-chk n"><input checked="" name="cons" type="checkbox" value="Avoirs : voir"/><span>Avoirs : voir</span></label><label class="fi-chk n"><input checked="" name="cons" type="checkbox" value="Clôtures de caisse : voir toutes celles de l’établissement"/><span>Clôtures de caisse : voir toutes celles de l’établissement</span></label><label class="fi-chk n"><input checked="" name="cons" type="checkbox" value="Factures d’achat : voir"/><span>Factures d’achat : voir</span></label><label class="fi-chk n"><input checked="" name="cons" type="checkbox" value="Avoirs fournisseur : voir"/><span>Avoirs fournisseur : voir</span></label><label class="fi-chk n"><input checked="" name="cons" type="checkbox" value="Charges : voir, ajouter, saisir et valider"/><span>Charges : voir, ajouter, saisir et valider</span></label></div></fieldset><fieldset class="fi-fld full" style="border:0;padding:0;margin:0"><legend class="lb" style="font-size:14px;font-weight:500;line-height:24px;margin-bottom:8px">Téléchargement des documents par période</legend><div class="fi-cbl" style="--cols:1"><label class="fi-chk n"><input name="dl" type="checkbox" value="Documents : télécharger les documents par période (ZIP ou CSV)"/><span>Documents : télécharger les documents par période (ZIP ou CSV)</span></label></div></fieldset><span class="hp">Jamais accordé par défaut : vous seul le cochez. Votre cabinet n’y reçoit que les documents que ses autres autorisations lui laissent voir.</span><p class="pg-mt">Votre cabinet ne voit que les pièces comptables de vos établissements : jamais vos clients, vos fournisseurs ni vos produits, ni la vente, la caisse, les comptes ou les réglages de la société.</p></form><p class="cab13-sous" style="margin:18px 0 4px">Ce que vous partagez</p><ul class="shl"><li><label class="tog"><input checked="" data-k="banque" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Compte bancaire, en lecture seule</span></label><div><b>Compte bancaire, en lecture seule</b><p>Les opérations de votre compte professionnel, chaque jour. Aucun paiement possible. Ne s’offre qu’avec « Tous les établissements, présents et futurs ».</p></div><span class="chip ok s">Partagé</span></li><li><label class="tog"><input checked="" data-k="pieces" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Justificatifs déposés</span></label><div><b>Justificatifs déposés</b><p>Les photos et PDF que vous déposez : tickets, factures papier, notes de frais.</p></div><span class="chip ok s">Partagé</span></li><li><label class="tog"><input checked="" data-k="fact" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Factures électroniques</span></label><div><b>Factures électroniques</b><p>Vos factures reçues et émises par la plateforme agréée.</p></div><span class="chip ok s">Partagé</span></li><li><label class="tog"><input checked="" data-k="paie" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Paie</span></label><div><b>Paie</b><p>Les variables du mois et les documents du personnel.</p></div><span class="chip ok s">Partagé</span></li><li><label class="tog"><input checked="" data-k="jur" type="checkbox"/><span aria-hidden="true" class="sw"></span><span class="sr">Juridique</span></label><div><b>Juridique</b><p>Associés et dividendes : associés, décisions déposées, distributions.</p></div><span class="chip ok s">Partagé</span></li></ul></div><div class="pg-btns pg-mt"><button class="fi-btn" form="f-cabauth" type="submit">Enregistrer</button><button class="fi-btn danger" data-a="cabfin" type="button"><svg aria-hidden="true" class="i" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="20"><path d="M13.181 8.68a4.503 4.503 0 0 1 1.903 6.405m-9.768-2.782L3.56 14.06a4.5 4.5 0 0 0 6.364 6.365l3.129-3.129m5.614-5.615 1.757-1.757a4.5 4.5 0 0 0-6.364-6.365l-4.5 4.5c-.258.26-.479.541-.661.84m1.903 6.405a4.495 4.495 0 0 1-1.242-.88 4.483 4.483 0 0 1-1.062-1.683m6.587 2.345 5.907 5.907m-5.907-5.907L8.898 8.898M2.991 2.99 8.898 8.9"></path></svg>Mettre fin au lien</button></div><p class="cab13-note" style="margin-top:12px">La double authentification est obligatoire pour chaque personne, dès sa première connexion. Chaque geste ci-dessus demande votre code de double authentification.</p></div></section><section class="fi-sec"><div class="sh2"><div class="tt"><h3><svg aria-hidden="true" class="i" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M15 9h3.75M15 12h3.75M15 15h3.75M4.5 19.5h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Zm6-10.125a1.875 1.875 0 1 1-3.75 0 1.875 1.875 0 0 1 3.75 0Zm1.294 6.336a6.721 6.721 0 0 1-3.17.789 6.721 6.721 0 0 1-3.168-.789 3.376 3.376 0 0 1 6.338 0Z"></path></svg> Déclarer votre expert-comptable</h3></div></div><div class="sb"><p>Votre expert-comptable n’a pas encore d’espace PILIQI ? Déclarez-le par le SIREN de son cabinet : PILIQI crée le compte de votre comptable, qui crée ceux des membres de son cabinet ; votre comptable choisit son mot de passe par un lien valable 7 jours envoyé à son adresse professionnelle. Le jour où son cabinet ouvre son espace et est vérifié, il est relié à votre société avec les mêmes autorisations, et ces comptes se ferment.</p><div class="pg-mt"><button class="fi-btn" data-a="cabdecl" type="button">Déclarer un autre expert-comptable</button></div></div></section><section class="fi-sec"><div class="sh2"><div class="tt"><h3><svg aria-hidden="true" class="i" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"></path></svg> Désigner votre cabinet</h3><p>Cherchez un cabinet d’expertise comptable vérifié par son SIREN ou par son nom.</p></div></div><div class="sb"><span class="fi-in pg-recherche"><input aria-label="SIREN ou nom du cabinet" data-c="cabq" placeholder="SIREN ou nom du cabinet" type="search" value=""/></span><p class="pg-mt6">Votre expert-comptable n’est pas encore sur PILIQI ?</p><div class="pg-mt"><button class="fi-btn gray" data-a="cabinv" type="button">L’inviter à créer son espace</button></div></div></section></div></main></div></div></body></html>

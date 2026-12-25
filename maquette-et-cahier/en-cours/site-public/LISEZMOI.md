@@ -14,7 +14,6 @@ Pages HTML complètes, styles dans la page, polices et images servies par le sit
 | Abonnements, avec le calcul du prix | `SP8-abonnements.html` |
 | Commencer | `SP9-commencer.html` |
 | Aide et contact | `SP10-aide-et-contact.html` |
-| Démonstration | `SP11-demonstration.html` |
 | Avec votre comptable | `SP13-avec-votre-comptable.html` |
 | Aide, recherche sans réponse, page introuvable | `SP14-aide.html`, `SP14-aide-recherche-sans-reponse.html`, `SP14-aide-page-introuvable.html` |
 | Aide : émettre les factures répétées | `SP15-aide-emettre-les-factures-repetees.html` |

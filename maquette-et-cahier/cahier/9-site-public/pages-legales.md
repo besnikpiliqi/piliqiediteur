@@ -315,4 +315,4 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
   - `postes_reconnus` est posé par `Cookie::forever` (`app/Domain/Tenancy/Services/PostesReconnus.php`), soit 5 ans : une durée bornée, par exemple 13 mois renouvelés à chaque connexion, se dit mieux sur la page ;
   - les noms en `__Host-` sont ceux de la production (`config/session.php`) ;
   - l'écran accepté dit « Rester connecté », la règle « Se souvenir de moi » (`comptes-et-equipe.md`) : c'est la même case, et la page reprend le mot de l'écran ;
-  - la démonstration pose ses propres témoins, `__Host-piliqi-demo` (l'accès à une copie, jusqu'à sa fin, `app/Domain/Demonstration/Visites/TemoinsDesVisites.php`) et `__Host-piliqi-demo-session` : ce sont aussi des témoins d'authentification, sans mesure d'audience ; ils se listent sur la page « Cookies et traceurs » depuis le module de la démonstration, hors module 2.
+  - la démonstration, réservée aux sociétés inscrites, ne pose aucun témoin (`demonstration.md`).

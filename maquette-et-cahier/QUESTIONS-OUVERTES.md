@@ -4,7 +4,7 @@ Aucune réponse n'est obligatoire : ce qui s'applique est dans les règles (`.cl
 
 ## 1. Page « Vos avis sur PILIQI »
 
-https://claude.ai/artifact/3RyWVBgHGrwfFJKzStQzTX : quatorze questions en mots simples, avec un exemple chiffré, deux ou trois choix numérotés et une remarque ; le choix 1 est toujours le conseil de Claude. Réponses dans ses collections `choix` (champ `n`) et `remarques` (champ `t`), ou dans la conversation (« B1 : 2 », « 1 partout »).
+https://claude.ai/artifact/3RyWVBgHGrwfFJKzStQzTX : quinze questions en mots simples, avec un exemple chiffré, deux ou trois choix numérotés et une remarque ; le choix 1 est toujours le conseil de Claude. Réponses dans ses collections `choix` (champ `n`) et `remarques` (champ `t`), ou dans la conversation (« B1 : 2 », « 1 partout »).
 
 | N° | Ce qu'elle demande | Ce qui s'applique en attendant | Règle |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@ https://claude.ai/artifact/3RyWVBgHGrwfFJKzStQzTX : quatorze questions en mots s
 | D2 | L'annulation, par deux opérateurs, d'une cession enregistrée par erreur (Q25.10) | La cession est définitive (2) ; écran marqué « Question ouverte » | ADM14, ADM30 |
 | E1 | La plateforme agréée des factures d'abonnement de l'éditeur (Q24.5) | Le code de l'abonnement attend l'accord écrit | ABO19, OUT28 |
 | E2 | Un outil extérieur qui surveille seulement que PILIQI répond (Q25.7) | Aucun outil extérieur (2) | OUT29, ADM14 |
+| F1 | Six petites fenêtres : ajouter, changer de rôle ou retirer un membre d'un foyer fiscal (N18.7), réintégrer ou réactiver un compte (E21.2), retirer une clé de sécurité (N26.21) | Elles n'entrent pas dans la maquette avant l'accord | MIS46, CEQ75, CEQ86, ADM25 |
 
 ## 2. Petits points, hors de la page
 

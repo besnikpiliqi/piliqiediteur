@@ -353,3 +353,6 @@ Les mêmes lignes sur chaque page de Cabinet Exemple au 03/12/2027 :
 - Demande reçue : Dr A. K., médecin, SIREN 003 344 553, le 01/12/2027, expire le 08/12/2027.
 - Invitations envoyées : SARL Boulangerie des Quais, SIREN 004 981 270, « Envoyée » le 28/11/2027 ; SARL Fleurs du Parc, SIREN 006 482 194, « En attente » depuis le 15/11/2027 ; Garage Dubois, SIREN 003 506 474, « Non activée », envoyée le 29/11/2027 ; Atelier du Port, SIREN 004 021 184, « Refusée » le 27/11/2027 ; Atelier Berthier, SIREN 001 929 116, « Close », envoyée le 12/11/2027 ; Garage Lemoine, SIREN 005 273 412, « Expirée » le 20/11/2027.
 - Demande de rattachement envoyée : SIREN 009 245 630, le 30/11/2027, sans aucun nom avant la naissance du lien.
+- Dossier 0719 (Boulangerie des Quais), né de l'invitation acceptée le 03/12/2027 : identification du client faite le 22/11/2027 et enregistrée le 03/12/2027 ; bilan d'ouverture au 31/12/2026 équilibré à 102 563,55 €. Les pages de sa mise en place montrent neuf dossiers au menu, celles des équipes huit, sans lui.
+- Dossier 0388 (Dr A. K.), lié le 03/12/2027 à 08:10 : 312 recettes classées sur 312, 184 dépenses classées sur 188 (`R16.4-recettes-et-depenses`).
+- Dossier 0731 (Café Rivoli, lien terminé) : « Comptes annuels 2026 » et « Attestation de présentation 2026 » remis le 05/03/2027.

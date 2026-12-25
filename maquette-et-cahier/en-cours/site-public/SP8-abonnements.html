@@ -143,7 +143,7 @@ a{color:var(--lien)}a:focus-visible,summary:focus-visible{outline:3px solid var(
 @media (prefers-reduced-motion:no-preference){.scene .ecran,.ticket,.tel{animation:monte .7s cubic-bezier(.2,.8,.2,1) both}.ticket{animation-delay:.12s}.tel{animation-delay:.2s}@keyframes monte{from{translate:0 34px}}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 sup{font-size:.62em;line-height:0;vertical-align:.5em}
-
+.assistance{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(30px,5vw,76px);align-items:center}.assistance .fil{margin:0;padding:clamp(22px,3vw,40px);border-radius:28px;background:#4f46e5}.assistance .compris{list-style:none;padding:0;margin:24px 0;display:grid;gap:11px}.assistance .compris li{display:flex;gap:11px;color:var(--encre);font-weight:540}.assistance .compris svg{flex:none;width:21px;height:21px;margin-top:3px;color:var(--lien)}.assistance .fleche{color:var(--lien)}@media (min-width:1001px){.assistance{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}.assistance .fil{order:-1}}
 /* Pages intérieures : à la suite des styles de l'accueil */
 .haut.page{padding-bottom:clamp(56px,6vw,88px);background:var(--bleu)}.haut.page::before{right:-460px;top:-640px}
 .haut.page h1{font-size:clamp(37px,5.4vw,62px);max-width:18ch}.haut.page .cadre>p,.haut.page .mots>p{margin-top:20px;font-size:clamp(17px,1.5vw,19.5px);max-width:56ch;text-wrap:pretty;color:#fff}
@@ -192,14 +192,14 @@ sup{font-size:.62em;line-height:0;vertical-align:.5em}
 @property --an-centimes{syntax:"<integer>";inherits:true;initial-value:0}
 .calc{--tva:0;--cha:0;--dev:0;--com:0;--cpt:0;--chi:0;--tre:0;--sto:0;--etab:0;--membres:0;--fact:0;--part:100;
 --fonct:calc(13 + var(--tva) + var(--cha) + var(--dev) + var(--com) + var(--cpt) + var(--chi) + var(--tre) + var(--sto));
---tout:calc((min(79,var(--fonct)) + var(--etab) + var(--membres) + var(--fact)) * var(--part));
+--brut:calc((min(79,var(--fonct)) + var(--etab) + var(--membres) + var(--fact)) * var(--part));--tout:round(var(--brut),1);
 --euros:calc(round(down,var(--tout) / 100,1));--centimes:calc(var(--tout) - 100 * round(down,var(--tout) / 100,1));
---an-euros:calc(round(down,var(--tout) * 12 / 100,1));--an-centimes:calc(var(--tout) * 12 - 100 * round(down,var(--tout) * 12 / 100,1));
+--an:round(var(--brut) * 12,1);--an-euros:calc(round(down,var(--an) / 100,1));--an-centimes:calc(var(--an) - 100 * round(down,var(--an) / 100,1));
 position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:var(--surface);color:var(--texte);border-radius:28px;box-shadow:var(--grande-ombre),0 0 0 1px rgb(30 27 75/.1);margin-top:clamp(34px,4.4vw,54px)}
 .calc:has(#f-tva:checked){--tva:8;--cha:8}.calc:has(#f-cha:checked){--cha:8}.calc:has(#f-dev:checked){--dev:8}.calc:has(#f-com:checked){--com:15;--cha:8}.calc:has(#f-cpt:checked){--cpt:15}.calc:has(#f-chi:checked){--chi:5}.calc:has(#f-tre:checked){--tre:5}.calc:has(#f-sto:checked){--sto:5}.calc:has(#p-an:checked){--part:85}
 .calc:has(#o-e [value="1"]:checked){--etab:20}.calc:has(#o-e [value="2"]:checked){--etab:40}.calc:has(#o-e [value="3"]:checked){--etab:60}.calc:has(#o-e [value="4"]:checked){--etab:80}.calc:has(#o-e [value="5"]:checked){--etab:100}
 .calc:has(#o-c [value="1"]:checked){--membres:5}.calc:has(#o-c [value="2"]:checked){--membres:10}.calc:has(#o-c [value="3"]:checked){--membres:15}.calc:has(#o-c [value="5"]:checked){--membres:25}.calc:has(#o-c [value="10"]:checked){--membres:50}
-.calc:has(#o-f [value="30"]:checked){--fact:6}.calc:has(#o-f [value="80"]:checked){--fact:16}.calc:has(#o-f [value="180"]:checked){--fact:36}.calc:has(#o-f [value="280"]:checked){--fact:56}.calc:has(#o-f [value="480"]:checked){--fact:96}
+.calc:has(#o-f [value="50"]:checked){--fact:2.5}.calc:has(#o-f [value="150"]:checked){--fact:7.5}.calc:has(#o-f [value="450"]:checked){--fact:22.5}.calc:has(#o-f [value="950"]:checked){--fact:47.5}.calc:has(#o-f [value="1950"]:checked){--fact:97.5}
 .choix{padding:clamp(22px,3vw,42px)}.choix h2{font-size:clamp(23px,2.2vw,28px);letter-spacing:-.015em}.choix fieldset{border:0;padding:0;margin:0;min-width:0}.choix legend{padding:0;color:var(--encre);font:740 20px/1.2 var(--titre);margin-bottom:13px}.choix>*+fieldset{margin-top:28px}
 .base{display:flex;justify-content:space-between;align-items:center;gap:18px;background:var(--bleu);color:#fff;border-radius:18px;padding:18px 20px}.base h2{color:#fff}.base p{font-size:15.5px;margin-top:4px;color:#eef0ff}.base strong{font:800 clamp(34px,3.6vw,46px)/1 var(--titre);letter-spacing:-.03em;white-space:nowrap}
 .cocher{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -217,7 +217,7 @@ position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1f
 .addition h2{color:#fff;font-size:clamp(23px,2.2vw,28px);letter-spacing:-.015em;margin-bottom:16px}.addition li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #3a3685;font-size:15.5px}.addition li em{font-style:normal;color:#fff;font-weight:620;white-space:nowrap;font-variant-numeric:tabular-nums}.addition li{display:none}.addition li.toujours{display:flex}
 .calc:has(#f-tva:checked) .a-tva,.calc:has(#f-tva:checked,#f-com:checked,#f-cha:checked) .a-cha,.calc:has(#f-dev:checked) .a-dev,.calc:has(#f-com:checked) .a-com,.calc:has(#f-cpt:checked) .a-cpt,.calc:has(#f-chi:checked) .a-chi,.calc:has(#f-tre:checked) .a-tre,.calc:has(#f-sto:checked) .a-sto,.calc:has(#f-tva:checked):has(#f-dev:checked):has(#f-com:checked):has(#f-cpt:checked):has(#f-chi:checked):has(#f-tre:checked):has(#f-sto:checked) .a-pla,.calc:not(:has(#o-e [value="0"]:checked)) .a-e,.calc:not(:has(#o-c [value="0"]:checked)) .a-c,.calc:not(:has(#o-f [value="0"]:checked)) .a-f,.calc:has(#p-an:checked) .a-an{display:flex}
 .addition .a-pla{color:var(--soleil)}.addition .a-pla em{color:var(--soleil)}
-.a-e em::before{counter-reset:x var(--etab);content:counter(x) ",00 €"}.a-c em::before{counter-reset:x var(--membres);content:counter(x) ",00 €"}.a-f em::before{counter-reset:x var(--fact);content:counter(x) ",00 €"}
+.a-e em::before{counter-reset:x var(--etab);content:counter(x) ",00 €"}.a-c em::before{counter-reset:x var(--membres);content:counter(x) ",00 €"}.a-f em::before{counter-reset:x round(down,var(--fact),1) y calc(100 * (var(--fact) - round(down,var(--fact),1)));content:counter(x) "," counter(y,decimal-leading-zero) " €"}
 .somme{margin-top:22px;color:#fff}.somme output{display:block;font:800 clamp(46px,5.6vw,72px)/.95 var(--titre);letter-spacing:-.04em;white-space:nowrap}.montant::before{counter-reset:e var(--euros) c var(--centimes);content:counter(e) "," counter(c,decimal-leading-zero) " €"}
 .annee::before{counter-reset:e var(--an-euros) c var(--an-centimes);content:counter(e) "," counter(c,decimal-leading-zero) " €"}
 .somme p{margin-top:9px;color:#d7d9fb;font-size:15.5px}.si-an{display:none}.calc:has(#p-an:checked) .si-an{display:block}.calc:has(#p-an:checked) .si-mois{display:none}
@@ -289,7 +289,7 @@ position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1f
 <p>Le forfait suffit pour vendre, encaisser, acheter et facturer. Chaque fonction s’ajoute à son prix, et l’ensemble ne dépasse jamais 79 € HT par mois.</p></div>
 <div class="calc" id="calcul">
 <div class="choix">
-<div class="base"><div><h2>Le forfait</h2><p>1 établissement, 1 compte en plus du vôtre, 20 factures par mois</p></div><strong>13 €</strong></div>
+<div class="base"><div><h2>Le forfait</h2><p>1 établissement, 1 compte en plus du vôtre, 50 factures par mois</p></div><strong>13 €</strong></div>
 <fieldset><legend>Les fonctions que vous ajoutez</legend><div class="cocher">
 <label><input type="checkbox" id="f-tva">TVA en temps réel <em>8 €</em><span>La TVA de chaque mois et la déclaration (CA3) préparée.</span></label>
 <label class="l-cha"><input type="checkbox" id="f-cha">Charges <em>8 €</em><span>Vos frais, leur pièce et leur TVA déductible.</span><span class="avec">Prise avec « TVA en temps réel » ou « Comptabilité ».</span></label>
@@ -303,7 +303,7 @@ position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1f
 <fieldset><legend>En plus, hors du plafond</legend><div class="regler">
 <label for="o-e">Autres établissements, 20 € chacun<select id="o-e"><option value="0" selected>Aucun</option><option value="1">1 de plus</option><option value="2">2 de plus</option><option value="3">3 de plus</option><option value="4">4 de plus</option><option value="5">5 de plus</option></select></label>
 <label for="o-c">Autres comptes, 5 € chacun<select id="o-c"><option value="0" selected>Aucun</option><option value="1">1 de plus</option><option value="2">2 de plus</option><option value="3">3 de plus</option><option value="5">5 de plus</option><option value="10">10 de plus</option></select></label>
-<label for="o-f">Factures par mois<select id="o-f"><option value="0" selected>20, comprises</option><option value="30">50 factures</option><option value="80">100 factures</option><option value="180">200 factures</option><option value="280">300 factures</option><option value="480">500 factures</option></select></label>
+<label for="o-f">Factures par mois<select id="o-f"><option value="0" selected>50, comprises</option><option value="50">100 factures</option><option value="150">200 factures</option><option value="450">500 factures</option><option value="950">1 000 factures</option><option value="1950">2 000 factures</option></select></label>
 </div></fieldset>
 <fieldset><legend>Vous payez</legend><div class="rythme"><label><input class="cache" type="radio" name="rythme" id="p-mois" checked>Chaque mois</label><label><input class="cache" type="radio" name="rythme" id="p-an">À l’année, 15 % de moins</label></div></fieldset>
 </div>
@@ -347,7 +347,7 @@ position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1f
 <div class="exemples">
 <div class="feuille"><h3>Une boutique</h3><p>Elle vend, encaisse et tient son stock.</p><div class="rang"><b>Forfait</b><em>13,00 €</em></div><div class="total"><span>Par mois</span><b>13,00 €</b></div></div>
 <div class="feuille"><h3>Un restaurant</h3><p>Il a deux vendeurs et déclare sa TVA.</p><div class="rang"><b>Forfait</b><em>13,00 €</em></div><div class="rang"><b>TVA en temps réel</b><em>8,00 €</em></div><div class="rang"><b>Charges</b><em>8,00 €</em></div><div class="rang"><b>1 compte de plus</b><em>5,00 €</em></div><div class="total"><span>Par mois</span><b>34,00 €</b></div></div>
-<div class="feuille"><h3>Trois établissements</h3><p>La société travaille avec son comptable.</p><div class="rang"><b>Forfait</b><em>13,00 €</em></div><div class="rang"><b>TVA en temps réel et Charges</b><em>16,00 €</em></div><div class="rang"><b>Comptabilité</b><em>15,00 €</em></div><div class="rang"><b>Votre comptable</b><em>15,00 €</em></div><div class="rang"><b>2 établissements de plus</b><em>40,00 €</em></div><div class="rang"><b>50 factures par mois</b><em>6,00 €</em></div><div class="total"><span>Par mois</span><b>105,00 €</b></div></div>
+<div class="feuille"><h3>Trois établissements</h3><p>La société travaille avec son comptable.</p><div class="rang"><b>Forfait</b><em>13,00 €</em></div><div class="rang"><b>TVA en temps réel et Charges</b><em>16,00 €</em></div><div class="rang"><b>Comptabilité</b><em>15,00 €</em></div><div class="rang"><b>Votre comptable</b><em>15,00 €</em></div><div class="rang"><b>2 établissements de plus</b><em>40,00 €</em></div><div class="rang"><b>100 factures par mois</b><em>2,50 €</em></div><div class="total"><span>Par mois</span><b>101,50 €</b></div></div>
 </div></div></section>
 
 <section class="bande nuit" id="payer"><div class="cadre">
@@ -362,7 +362,7 @@ position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1f
 <section class="bande" id="questions"><div class="cadre">
 <h2>Ce qu’on nous demande sur les prix</h2>
 <div class="questions">
-<details open><summary>Que se passe-t-il si je dépasse mon nombre de factures ?</summary><div><p>Rien ne s’arrête. Chaque facture au-delà coûte 0,30 € HT, comptée à la fin du mois. PILIQI vous prévient à 80 %, puis quand le nombre est atteint.</p><p>Au-delà de 500 factures par mois, <a href="SP10-aide-et-contact.html#coordonnees">demandez un devis</a>.</p></div></details>
+<details open><summary>Que se passe-t-il si je dépasse mon nombre de factures ?</summary><div><p>Rien ne s’arrête. Chaque facture au-delà coûte 0,10 € HT, comptée à la fin du mois. PILIQI vous prévient à 80 %, puis quand le nombre est atteint.</p><p>Vous pouvez aussi en prendre plus d’avance, autant que vous voulez : 50 factures de plus par mois coûtent 2,50 € HT.</p></div></details>
 <details><summary>Quelles factures comptent ?</summary><div><p>Chaque facture que vous émettez et chaque facture reçue par la plateforme agréée. Les tickets, les devis, les factures d’acompte et les avoirs ne comptent jamais.</p></div></details>
 <details><summary>Qui compte comme un compte ?</summary><div><p>Chaque personne à qui vous ouvrez un accès, une seule fois, même si elle travaille dans plusieurs établissements. Votre compte de propriétaire et votre expert-comptable ne comptent pas. Si vous déclarez un cabinet qui n’est pas encore dans PILIQI, chaque membre que votre comptable ajoute compte. Un compte suspendu compte jusqu’à son retrait.</p></div></details>
 <details><summary>Et si je n’ai pas « Devis en ligne » ?</summary><div><p>Vous faites quand même vos devis : vous les imprimez ou les remettez en main propre, vous notez l’accord du client, puis vous les transformez en facture.</p></div></details>

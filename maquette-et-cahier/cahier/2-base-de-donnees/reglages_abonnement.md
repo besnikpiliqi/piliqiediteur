@@ -13,12 +13,12 @@
 | Colonne | Type | Nul | Défaut | Sens |
 |---|---|---|---|---|
 | paiement | liste(mois, annee) | non | mois | paiement chaque mois, ou douze mois payés d'avance |
-| factures_en_plus | petit(0,480) | non | 0 | factures ajoutées par mois à celles du forfait ; zéro avec un forfait propre, qui dit son nombre |
+| factures_en_plus | entier(0,999950) | non | 0 | factures ajoutées par mois à celles du forfait, sans maximum pour la société, 999 950 n'étant que la borne de la colonne ; zéro avec un forfait propre, qui dit son nombre |
 | debut | instant | oui | — | premier instant ; vide tant que la société n'est pas validée |
 | fin | instant | oui | — | premier instant de la ligne suivante ; vide pour la dernière |
 | choisi_par_id | → users | non | — | propriétaire qui choisit |
 
-- Contrôle : `reglages_abonnement_factures_par_dix` : `factures_en_plus = 0 OR (factures_en_plus >= 30 AND factures_en_plus % 10 = 0)` — de 30 à 480, par dix
+- Contrôle : `reglages_abonnement_factures_par_cinquante` : `factures_en_plus % 50 = 0` — par cinquante
 - Contrôle : `reglages_abonnement_dates` : `fin IS NULL OR (debut IS NOT NULL AND fin > debut)` — la fin suit le début
 - Index : (societe_id, debut) — réglage en vigueur et changement à venir : page « Abonnement », facture du mois et seuils du nombre de factures
 - Index : (debut) où `paiement = 'annee'` — tâche du premier jour d'une année payée

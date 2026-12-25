@@ -7018,10 +7018,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Partout, l'expert-comptable déclaré se nomme « [nom], expert-comptable déclaré par la société » et la dénomination lue au répertoire Sirene le jour de la déclaration (règle existante), jamais avec un n° d'inscription.
-2. Sur la page du cabinet de la société (103), « Qualité non vérifiée par PILIQI. » sous chaque personne déclarée.
+2. Sur la page « Mon expert-comptable » de la société, « Qualité non vérifiée par PILIQI. » après le nom du comptable déclaré et de chaque membre de son cabinet.
 3. Le pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse préparés dans l'espace de la société ; rien dans le FEC.
-4. Règles : `cabinets.md` (« L'expert-comptable de la société », « Pour chaque personne »), `comptabilite.md` (« Comptes annuels »).
-5. Maquette : 103 (E13.2 de l'étude) à compléter ; pied des PDF des comptes annuels et de la liasse (partie 11).
+4. Règles : `cabinets.md` (« Une société dont l'expert-comptable n'a pas encore d'espace », « Le propriétaire crée le compte de ce comptable »), `comptabilite.md` (« Comptes annuels »).
+5. Maquette : « Mon expert-comptable » (E13.2 de l'étude) ; pied des PDF des comptes annuels et de la liasse (partie 11).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -11181,7 +11181,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Les données sont « adéquates, pertinentes et limitées à ce qui est nécessaire » et gardées « pendant une durée n'excédant pas celle nécessaire » à leur finalité (RGPD, art. 5, § 1, c et e) ; celles qui ne sont plus nécessaires s'effacent (art. 17, § 1, a).
 - Les données d'authentification se conservent « sans excéder la durée de vie du compte utilisateur » (CNIL, délibération n° 2025-019, § 3.7).
-- La réintégration d'un compte retiré suit les règles de la création de son rôle (`comptes-et-equipe.md`, « Suspension et retrait ») : l'identifiant pour premier mot de passe, pour une seule connexion, pour un administrateur ou un membre (`connexion-et-securite.md`, « Premier mot de passe ») ; un lien de 7 jours pour l'expert-comptable de la société ; un mot de passe choisi en présence du propriétaire pour un membre d'un cabinet : l'ancienne empreinte ne sert jamais.
+- La réintégration d'un compte retiré suit les règles de la création de son rôle (`comptes-et-equipe.md`, « Suspension et retrait ») : l'identifiant pour premier mot de passe, pour une seule connexion, pour un administrateur ou un membre (`connexion-et-securite.md`, « Premier mot de passe ») ; un lien de 7 jours pour l'expert-comptable de la société ; un mot de passe choisi en présence du propriétaire pour un membre d'un cabinet, en présence du comptable pour un membre de son cabinet déclaré : l'ancienne empreinte ne sert jamais.
 - La récupération de l'accès et le transfert forcé ne visent que le propriétaire (`administration-de-l-editeur.md`, « Récupération de l'accès du propriétaire et transfert forcé de la propriété »), qui n'est jamais retiré ; un ancien propriétaire devenu administrateur, puis retiré, suit la règle commune.
 - R25 disait déjà que les données d'authentification ne se gardent pas au-delà de la vie du compte et que la réintégration n'a pas besoin de l'ancienne empreinte, mais gardait celle-ci cinq ans dans son tableau (C1.1) : la règle et R25 s'accordent désormais.
 

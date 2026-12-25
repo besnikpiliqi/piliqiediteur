@@ -5,6 +5,7 @@ Contrôle les fichiers des parties (.claude/rules/<espace>/<partie>.md) : 0 déf
 - chaque numéro cité (règles, CLAUDE.md, feuille de route, index, cahier) existe ; chaque code est dans .claude/parties.md ;
 - chaque partie, chaque table et chaque suite citée existe ; chaque fichier de règles cité par son nom existe, et aucune règle n'est citée par son numéro de ligne ;
 - chaque réponse de l'aide (cahier/9-site-public/questions-de-l-aide.json) porte les numéros des règles qui la prouvent, et ils existent ;
+- chaque réponse de l'aide du logiciel (cahier/10-aide-du-logiciel/questions.json) de même, et chaque bouton qui enregistre a sa réponse ou la raison de son absence (ECR114, ECR117) ;
 - chaque fichier a ses `paths`, un seul titre, et reste sous 40 000 caractères ; chaque partie est dans l'index (.claude/parties.md), chaque commun dans CLAUDE.md."""
 import glob, os, re, sys
 D = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.') + '/'; C = os.path.abspath(sys.argv[2]) + '/' if len(sys.argv) > 2 else None
@@ -61,4 +62,22 @@ if C and os.path.exists(AIDE):
         for k in x['regles']:
             if k not in ids: d.append(f'réponse de l’aide « {x["id"]} » : {k} n’existe pas')
         if not x['regles']: d.append(f'réponse de l’aide « {x["id"]} » : aucune règle')
+LOGICIEL = (C or '') + '10-aide-du-logiciel/questions.json'
+if C and os.path.exists(LOGICIEL):
+    import json
+    A = json.load(open(LOGICIEL, encoding='utf-8')); net = lambda x: re.sub(r'\s+', ' ', re.sub('[«»\u00a0\u202f]', ' ', x).replace('’', "'")).strip().lower(); dits = {}; vus = set()
+    for p, m in A['boutons_sans_reponse'].items(): dits.setdefault(p, set()).update(net(b) for b, r in m.items() if r)
+    for x in A['questions']:
+        n = f'aide du logiciel « {x["id"]} »'; t = ' '.join([x['question'], *x['reponse'], *x['etapes']]); dits.setdefault(x['partie'], set()).update(map(net, x['boutons']))
+        if x['id'] in vus: d.append(f'{n} : identifiant écrit deux fois')
+        vus.add(x['id'])
+        if not x['regles']: d.append(f'{n} : aucune règle')
+        d += [f'{n} : {k} n’existe pas' for k in x['regles'] if k not in ids]
+        if x['partie'] not in F: d.append(f'{n} : partie inconnue {x["partie"]}')
+        if x['espace'] == 'etablissement' and re.search(r'autres? établissements?|(?:vos|chaque|plusieurs) établissements?|espace de la société', t, re.I): d.append(f'{n} : parle d’un autre établissement ou de la société (ECR114)')
+    for q, s in F.items():
+        m = re.search(r'\n## Boutons qui enregistrent\n(.*?)(?=\n##|\Z)', s, re.S)
+        if m and '.' not in q and q.startswith(('acces/', 'etablissement/', 'societe/')) and q != 'acces/demonstration':
+            for b, fond in re.findall(r'^\| (.+?) \| [^|]*\|( (?:Bouton|Carte) de la page du fond)?', m[1], re.M):
+                if b not in ('Bouton', '---') and not fond and net(b) not in dits.get(q, ()): d.append(f'aide du logiciel : {q}, bouton « {b} » sans réponse (ECR117)')
 d = sorted(set(d)); print('\n'.join(d[:60])); print(f'{len(F)} fichiers, {len(ids)} règles numérotées, {len(textes)} textes lus, {len(d)} défaut(s)'); sys.exit(bool(d))

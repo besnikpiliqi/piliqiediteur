@@ -67,6 +67,7 @@ if C and os.path.exists(LOGICIEL):
     import json
     A = json.load(open(LOGICIEL, encoding='utf-8')); net = lambda x: re.sub(r'\s+', ' ', re.sub('[«»\u00a0\u202f]', ' ', x).replace('’', "'")).strip().lower(); dits = {}; vus = set()
     for p, m in A['boutons_sans_reponse'].items(): dits.setdefault(p, set()).update(net(b) for b, r in m.items() if r)
+    SOCIETE = set(map(net, ('Abonnement', 'Achats et dépenses', 'Associés et dividendes', 'Balance', 'Banque', 'Clôture de l’exercice', 'Comptes', 'Contrôles', 'Écritures', 'Établissements', 'Facture électronique', 'Fichier des écritures', 'Grand livre', 'Identité', 'Immobilisations', 'Impôts et taxes', 'Intégrations', 'Journal d’audit', 'Lettrage', 'Livre des recettes', 'Mon expert-comptable', 'Paramètres fiscaux', 'Recettes', 'Registre des achats', 'Rémunérations', 'Stock et occasions', 'Tenue de l’exercice', 'Trésorerie', 'TVA', 'Vérification', 'Échanges')))
     for x in A['questions']:
         n = f'aide du logiciel « {x["id"]} »'; t = ' '.join([x['question'], *x['reponse'], *x['etapes']]); dits.setdefault(x['partie'], set()).update(map(net, x['boutons']))
         if x['id'] in vus: d.append(f'{n} : identifiant écrit deux fois')
@@ -74,7 +75,9 @@ if C and os.path.exists(LOGICIEL):
         if not x['regles']: d.append(f'{n} : aucune règle')
         d += [f'{n} : {k} n’existe pas' for k in x['regles'] if k not in ids]
         if x['partie'] not in F: d.append(f'{n} : partie inconnue {x["partie"]}')
-        if x['espace'] == 'etablissement' and re.search(r'autres? établissements?|(?:vos|chaque|plusieurs) établissements?|espace de la société', t, re.I): d.append(f'{n} : parle d’un autre établissement ou de la société (ECR114)')
+        if x['espace'] in ('etablissement', 'tous'):
+            if re.search(r'autres? établissements?|(?:vos|chaque|plusieurs) établissements?|espace de la société', t, re.I): d.append(f'{n} : parle d’un autre établissement ou de la société (ECR114)')
+            d += [f'{n} : mène à « {k} », une page de la société (ECR114)' for k in re.findall(r'«\s*(.+?)\s*»', t) if net(k) in SOCIETE]
     for q, s in F.items():
         m = re.search(r'\n## Boutons qui enregistrent\n(.*?)(?=\n##|\Z)', s, re.S)
         if m and '.' not in q and q.startswith(('acces/', 'etablissement/', 'societe/')) and q != 'acces/demonstration':

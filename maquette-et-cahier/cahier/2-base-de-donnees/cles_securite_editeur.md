@@ -23,3 +23,4 @@
 - Figé : toujours : operateur_id, identifiant_cle, cle_publique — une clé ne change pas de personne
 - Figé : quand `retiree_le IS NOT NULL` : toute la ligne — une clé retirée ne revient pas
 - Déclencheur : `cles_securite_editeur_20_compteur_croissant` : refuse un compteur qui baisse
+- Déclencheur : `cles_securite_editeur_20_une_cle_reste` : refuse de retirer la dernière clé d'un opérateur

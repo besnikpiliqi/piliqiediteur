@@ -51,6 +51,7 @@ charges	charges_20_depot_permis	refuse un dépôt par un compte qui n'ajoute pas
 charges	charges_20_type_en_vigueur	refuse, hors une extourne et un avoir, qui gardent le type de leur charge, un type de PILIQI hors de sa période, et un type archivé de la société posé sur une charge
 charges	charges_90_totaux_des_lignes	différé à la fin de la transaction, refuse une charge dont les totaux ne sont pas les sommes de ses lignes, hors une note de frais encore sans ligne, une charge validée sans ligne, une extourne qui n'est pas l'exact contraire de ce qu'elle annule, dans le même établissement, et, hors une extourne, une charge « Indemnités kilométriques » sans son trajet, ou validée d'un autre montant que celui de son calcul
 cles_securite_editeur	cles_securite_editeur_20_compteur_croissant	refuse un compteur qui baisse
+cles_securite_editeur	cles_securite_editeur_20_une_cle_reste	refuse de retirer la dernière clé d'un opérateur
 clients	clients_20_client_lie	dans un cabinet, refuse la naissance d'une fiche dont le dossier n'a pas de lien actif, lu par `verrouiller_lien_actif`, et, à la naissance comme au changement de l'une d'elles, une dénomination, un SIREN ou une adresse qui ne sont pas ceux du dossier
 clients	clients_20_pas_la_societe	refuse le SIREN de la société elle-même, saisi seul, dans un SIRET ou dans un n° de TVA français
 clients	clients_20_anonymisation_permise	refuse d'anonymiser une fiche qui a une facture due, un devis envoyé sans réponse ou un document en brouillon

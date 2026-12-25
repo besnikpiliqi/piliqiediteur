@@ -293,8 +293,8 @@ D'après les deux études, ce que PILIQI fait et que les autres sites ne disent 
 
 ### L'attestation
 
-**61. Contenu.** « Chaque établissement reçoit son attestation individuelle de l'éditeur, conforme au modèle de l'administration ; PILIQI n'ayant pas de certificat d'un organisme accrédité, c'est elle qui prouve votre caisse, comme la loi le permet. »
-- Source : `caisse-et-clotures.md` (« Une attestation de l'éditeur par établissement ») et (« C'est une attestation individuelle, conforme au modèle de l'administration ») et (« faute de certificat d'un organisme accrédité ») et (« pour la preuve par l'attestation, les art. 286, I, 3° bis et 1770 duodecies du CGI »).
+**61. Contenu.** « Chaque établissement reçoit son attestation individuelle de l'éditeur, conforme au modèle de l'administration : la loi la reconnaît comme preuve de votre caisse. »
+- Source : `caisse-et-clotures.md` (« Une attestation de l'éditeur par établissement ») et (« C'est une attestation individuelle, conforme au modèle de l'administration ») et (« pour la preuve par l'attestation, les art. 286, I, 3° bis et 1770 duodecies du CGI »).
 
 ### Question
 

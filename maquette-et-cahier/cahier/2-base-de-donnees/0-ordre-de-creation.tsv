@@ -210,7 +210,7 @@ rang	table	lot	vise	cles_posees_apres
 209	travaux_conseil	L73	dossiers_cabinet societes users	
 210	types_de_charge_de_la_societe	L34	liens_cabinet societes users	
 211	charges	L34	etablissements fournisseurs liens_cabinet types_de_charge_de_la_societe users	
-212	lignes_de_charge	L34	charges etablissements	
+212	lignes_de_charge	L34	charges comptes etablissements	
 213	tva_collectee_des_cadeaux	L34	lignes_de_charge prorata_deduction societes	
 214	valeurs_declaration	L35	comptes_annuels declarations_fiscales societes	
 215	vehicules_personnels	L100	societes users	

@@ -4,9 +4,9 @@
 - Partie : societe/charges
 - Reprend : `database/migrations/2026_10_15_100003_create_lignes_de_charge_table.php`
 - Rôle : une ligne d'une charge, d'un taux et d'une nature, avec sa TVA déductible ; celles d'un avoir et d'une extourne portent le signe de leur charge.
-- Règles : CHT14,22,37,38,47,61-74,78,79,95, PRR14,16-18,20,22, TEX27, CCB33
-- Droits : ajouter, modifier (rang, nature, affectation, taux, ht, tva, tva_autoliquidee, ttc, pourcentage, prorata, tva_deductible, tva_a_verifier, immobilisation, immeuble, duree_mois, mise_en_service_le, beneficiaire, nature_article), supprimer
-- Formulaire : nature, affectation, taux, ht, tva, ttc, pourcentage, tva_deductible, immobilisation, immeuble, duree_mois, mise_en_service_le, beneficiaire, nature_article
+- Règles : CHT14,22,37,38,47,61-74,78,79,95,96, PRR14,16-18,20,22, TEX27, CCB33
+- Droits : ajouter, modifier (rang, nature, affectation, taux, ht, tva, tva_autoliquidee, ttc, pourcentage, prorata, tva_deductible, tva_a_verifier, immobilisation, immeuble, compte_du_bien_id, duree_mois, mise_en_service_le, beneficiaire, nature_article), supprimer
+- Formulaire : nature, affectation, taux, ht, tva, ttc, pourcentage, tva_deductible, immobilisation, immeuble, compte_du_bien_id, duree_mois, mise_en_service_le, beneficiaire, nature_article
 - Conservation : dix ans, sans effacement ; celles d'une charge qui n'est pas validée se suppriment avec elle
 
 | Colonne | Type | Nul | Défaut | Sens |
@@ -27,8 +27,9 @@
 | tva_a_verifier | booléen | non | false | « TVA à vérifier » : montant confirmé à plus d'un centime du calcul |
 | immobilisation | booléen | non | false | « Immobilisation », que qui valide confirme |
 | immeuble | booléen | non | false | « Immeuble » |
-| duree_mois | petit(1,1200) | oui | — | durée d'amortissement proposée à la fiche d'immobilisation |
-| mise_en_service_le | jour | oui | — | date de mise en service, pour la même fiche |
+| compte_du_bien_id | → comptes | oui | — | compte d'immobilisation du bien, que la fiche reprend, exigé pour valider une ligne « Immobilisation » |
+| duree_mois | petit(1,1200) | oui | — | durée d'amortissement proposée à la fiche d'immobilisation, exigée comme le compte |
+| mise_en_service_le | jour | oui | — | date de mise en service, pour la même fiche, exigée comme le compte |
 | beneficiaire | texte(1,120) | oui | — | bénéficiaire d'un cadeau, exigé pour valider |
 | beneficiaire_cle | clé(beneficiaire) | oui | — | ce nom sans casse ni accents |
 | nature_article | texte(1,80) | oui | — | nature d'article d'un cadeau, exigée pour valider |
@@ -40,7 +41,7 @@
 - Contrôle : `lignes_de_charge_un_seul_signe` : `least(ht, tva, tva_autoliquidee, tva_deductible) >= 0 OR greatest(ht, tva, tva_autoliquidee, tva_deductible) <= 0`
 - Contrôle : `lignes_de_charge_deductible` : `abs(tva_deductible) <= abs(tva + tva_autoliquidee) AND (tva_deductible = 0 OR (nature IS NOT NULL AND affectation IS DISTINCT FROM 'exonerees'))` — jamais plus que la TVA de la ligne, ni rien avant de choisir sa nature
 - Contrôle : `lignes_de_charge_part_d_une_tva` : `(pourcentage IS NOT NULL) = (nature IS NOT NULL AND coalesce(taux, 0) > 0) AND (affectation IS NULL OR coalesce(taux, 0) > 0) AND (prorata IS NULL OR affectation IS NOT DISTINCT FROM 'mixte')` — une ligne sans TVA ou à 0 % n'est jamais mixte
-- Contrôle : `lignes_de_charge_immobilisation` : `immobilisation OR (NOT immeuble AND num_nonnulls(duree_mois, mise_en_service_le) = 0)`
+- Contrôle : `lignes_de_charge_immobilisation` : `immobilisation OR (NOT immeuble AND num_nonnulls(compte_du_bien_id, duree_mois, mise_en_service_le) = 0)`
 - Contrôle : `lignes_de_charge_cadeau` : `nature IS NOT DISTINCT FROM 'cadeau' OR num_nonnulls(beneficiaire, nature_article) = 0` — seul un cadeau a un bénéficiaire et une nature d'article
 - Index : (societe_id, beneficiaire_cle, nature_article_cle, charge_id) où `nature = 'cadeau'` — cumul des cadeaux d'un bénéficiaire par année et par nature d'article, dans toute la société, par la fonction de la base qui valide un cadeau
 - Index : (societe_id, charge_id) où `affectation = 'mixte'` — régularisation des lignes mixtes de l'année au prorata définitif, dans toute la société, par la fonction de la base qui le confirme

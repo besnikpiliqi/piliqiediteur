@@ -32,7 +32,7 @@ Devis de l’établissement (route `devis`) : création, états, envoi et lien, 
 | Créer | E7.3, E8.2, F7.1, F7.10, F7.3 | Enregistre le devis en brouillon, sans numéro. | `devis`, `lignes_devis` | `DVS20`, `DVS27` |
 | Créer & Ajouter un autre | E7.3, E8.2, F7.1, F7.10, F7.3 | Enregistre le devis en brouillon et rouvre un formulaire vide. | `devis`, `lignes_devis` | `DVS20`, `DVS27` |
 | Émettre | E7.2, E7.3 | Numérote et date le devis remis en main propre, imprimé ou envoyé hors de PILIQI. | `devis`, `sequences_documents` | `DVS27`, `DVS29` |
-| Transformer en facture | E7.2 | Fait la facture du devis accepté, avec ses lignes et ses prix ; le devis devient transformé et figé. | `factures`, `lignes_facture`, `devis` | `DVS70` |
+| Transformer en facture | E7.2 | Fait le brouillon de la facture du devis accepté, avec ses lignes et ses prix ; le devis devient transformé et figé à son émission. | `factures`, `lignes_facture`, `devis` | `DVS70` |
 
 ### Sans effet
 
@@ -164,7 +164,7 @@ Devis de l’établissement (route `devis`) : création, états, envoi et lien, 
     - [DVS67] Cochée, sauf sur un devis « Pas de droit de rétractation », le PDF imprime, sur une page à part, le droit de rétractation de quatorze jours, son formulaire type et la demande de commencer avant la fin du délai, avec un cadre pour la signature du client (L. 221-9 et L. 221-25) (décision de Claude).
     - [DVS68] Jusqu'à la fin du septième jour qui suit la signature, aucun paiement lié au devis ne se reçoit, et la facture née du devis s'émet sans paiement (voir « Paiements et avoirs, demandes répétées », « Acompte » ; L. 221-10) ; la case « Intervention urgente demandée par le client (pièces et travaux strictement nécessaires) » lève ce refus (L. 221-10, 4°), dont PILIQI n'offre pas les autres exceptions (décision de Claude).
   - [DVS69] Transformation d'un devis accepté :
-    - [DVS70] Un devis accepté se transforme en facture, une seule fois, par un compte autorisé à vendre. La facture reprend ses lignes et ses prix et porte « Établie d'après le devis n° … accepté le … » ; le devis reste, transformé et figé.
+    - [DVS70] Un devis accepté se transforme en facture, une seule fois, par un compte autorisé à vendre : PILIQI en fait un brouillon, et le devis reste accepté jusqu'à son émission. La facture reprend ses lignes et ses prix et porte « Établie d'après le devis n° … accepté le … » ; le devis reste, transformé et figé.
     - [DVS71] Le devis accepté d'un chantier se facture, lui, par situations (voir « Hébergement, chantiers et location », « Chantiers »).
     - [DVS72] Un devis ne réserve aucun stock : ses lignes et l'avis de son acceptation signalent un stock insuffisant, que l'émission de la facture contrôle.
 - [DVS73] Sans « Devis en ligne », un devis s'émet par « Émettre » seulement (remis en main propre, imprimé ou envoyé hors de PILIQI) et l'établissement note l'accord ou le refus ; « Envoyer par e-mail », le lien du devis, la réponse du client en ligne et le contrat de location accepté par le même lien viennent avec « Devis en ligne » (voir « Abonnements, forfait et fonctions ») ; un devis déjà envoyé par son lien reste acceptable jusqu'à sa date quand la société retire la fonction (décision de l'éditeur, précisée par Claude, option recommandée).

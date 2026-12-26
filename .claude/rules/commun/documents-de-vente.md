@@ -17,7 +17,7 @@ Documents de vente communs au ticket, à la facture, à l’avoir et au devis : 
 
 ### Documents de vente
 
-- [DOC16] Documents de vente : une facture émise ne change plus jamais et se corrige par un avoir.
+- [DOC16] Documents de vente : une facture émise ne change plus jamais et se corrige par un avoir ; un avoir émis ne change plus non plus : émis par erreur, il se répare par une nouvelle vente, ticket ou facture, que règle ce qui reste de son crédit.
   - [DOC17] Le client (nom, adresse, identifiants) et son type sont figés à l'émission ; le SIREN d'un client professionnel établi en France s'imprime sous son nom (art. 242 nonies A, I, 1° de l'annexe II au CGI).
     - [DOC18] À l'émission d'une facture ou d'un avoir sur facture, un client sans nom, voie, code postal (facultatif pour un client établi hors de France) et ville est refusé : « Ajoutez l'adresse du client sur sa fiche : une facture la porte toujours. » ; le brouillon reste (art. 242 nonies A, I, 1° de l'annexe II au CGI) (décision de Claude).
     - [DOC19] Le document reprend de la fiche l'adresse de livraison et l'adresse de facturation, modifiables jusqu'à l'émission ; le PDF les imprime sous le bloc du client, chacune seulement quand elle diffère de son adresse (art. 242 nonies A, I, 7° bis de l'annexe II au CGI ; code de commerce, L. 441-9) (décision de Claude).
@@ -29,7 +29,7 @@ Documents de vente communs au ticket, à la facture, à l’avoir et au devis : 
   - [DOC27] Numérotation (décision de Claude) :
     - [DOC28] Chaque nature de document a sa série, par établissement et par année du jour d'émission au calendrier de l'établissement, continue et sans trou :
       - [DOC29] « FAC » : factures, quel que soit le client, factures d'acompte, de situation et rectificatives comprises ;
-      - [DOC30] « TK » : tickets, à la caisse ou faits hors de la caisse ;
+      - [DOC30] « TK » : tickets, à la caisse ou faits hors de la caisse ; à la caisse, une vente à un client professionnel émet une facture, toute autre vente un ticket (décision de Claude, option recommandée) ;
       - [DOC31] « AV » : avoirs, sur facture comme sur ticket, avoirs d'acompte et d'annulation compris ;
       - [DOC32] « RP » : reçus de paiement ; « RR » : reçus de remboursement (décision de Claude) ; « RAC » : reçus d'acompte ; « IND » : reçus d'indemnité ; « ACC » : acceptations en ligne ; « DEV » : devis ; « CTR » : contrats de location, numérotés à leur signature (voir « Hébergement, chantiers et location », « Contrat de location ») (décision de Claude, option recommandée) ;
       - [DOC33] les tickets Z et les clôtures du mois et de l'exercice ont leurs séries (voir « Caisse et clôtures ») (décision de Claude).

@@ -107,7 +107,7 @@ Nom, adresse e-mail (confirmation de la nouvelle adresse, e-mails EM03 et EM03b)
 
 ### Connexion et sécurité des comptes
 
-- [CNX53] Profil : chacun change lui-même son nom, son adresse e-mail et son mot de passe dans son profil, en donnant son mot de passe actuel.
+- [CNX53] Profil : chacun change lui-même son nom et son adresse de contact dans son profil et, en donnant son mot de passe actuel, son adresse e-mail de connexion et son mot de passe.
   - [CNX54] La nouvelle adresse de connexion du propriétaire, comme la nouvelle adresse d'un expert-comptable de la société, ne prend effet qu'après confirmation par un lien envoyé à cette adresse, et l'ancienne est prévenue.
     - [CNX55] L'e-mail à l'ancienne adresse ajoute : « Ce n'est pas vous ? Écrivez à l'éditeur depuis la page Aide et contact : votre compte sera protégé. » ; après la confirmation d'une nouvelle adresse de connexion, « Mot de passe oublié » n'envoie rien vers elle pendant 72 heures, avec la même réponse que d'habitude, le propriétaire passant d'ici là par la procédure de récupération de l'éditeur (décision de Claude, CNIL, délibération n° 2022-100, § 55 ; durée de 72 heures : décision de l'éditeur).
   - [CNX56] Personne ne change le nom ni l'adresse d'un autre compte, hors l'adresse d'un expert-comptable de la société qui n'a pas encore choisi son mot de passe.

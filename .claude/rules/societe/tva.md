@@ -31,7 +31,7 @@ Page « TVA » de la société : TVA de chaque période, exigibilité, échéanc
 | Modifier (crédit de départ) | C10.3, E10.3, E14.2, E7.9, F10.10, F10.2, F10.3, N14.2 | La fenêtre modifie ou indique le crédit de TVA de départ. | `credits_de_tva` | PRR42, PRR43 |
 | Confirmer le crédit | E14.2, N14.2 | Le comptable confirme le crédit de TVA de départ saisi par le propriétaire. | `credits_de_tva` | PRR43, PRR45 |
 | Noter une CA3 | E14.2, N14.2 | La fenêtre note la CA3 déposée hors de PILIQI, avec la double authentification, et passe son écriture de liquidation. | `declarations_fiscales`, `valeurs_declaration`, `remboursements_credit_tva`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour`, `lignes_a_lettrer`, `fichiers_en_controle_societe` | DTV52, DTV53, DTV54, CPT52 |
-| Indiquer mon crédit de TVA | E17.1, E3.10, F17.4, F3.15, N17.8 | La fenêtre enregistre le crédit de TVA de la dernière déclaration. | `credits_de_tva` | PRR42, PRR45 |
+| Indiquer mon crédit de TVA | E17.1, E3.10, F17.4, F3.15, N17.8 | La fenêtre enregistre le crédit de TVA d’une déclaration déposée. | `credits_de_tva` | PRR42, PRR45 |
 | Donner mon accord | E17.1, N17.8 | La fenêtre, avec la double authentification, donne l’accord du propriétaire sur la CA3 préparée, avec le compte et le montant de chaque télérèglement. | `declarations_fiscales` | DTV36, DTV48 |
 | Poser une question | E17.1, N17.8 | La fenêtre pose au comptable une question à la place de l’accord, avec la double authentification. | `declarations_fiscales` | DTV36 |
 | Enregistrer la correction | N14.2 | Corrige le crédit de TVA de départ, avec un motif. | `credits_de_tva` | PRR43 |

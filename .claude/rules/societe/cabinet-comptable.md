@@ -40,7 +40,7 @@ paths:
 | Mettre fin au lien | E13.2, E9.14, F13.19, N13.2, N9.1 | Met fin au lien ou à la déclaration : l’accès du comptable s’arrête aussitôt. | `liens_cabinet`, `dossiers_cabinet`, `relations_dossier`, `users`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements`, `exercices`, `demandes_documents`, `questions_dossier`, `questions_pieces`, `fils_messages`, `telechargements_documents`, `honoraires_a_facturer` | CAB68, CAB69, CAB95, CAC88, CPT17 |
 | Désigner ce cabinet | E13.2 | Envoie au cabinet vérifié la demande de lien. | `invitations_cabinet` | CAB55 |
 | Corriger et envoyer le lien | N13.2 | Corrige l’adresse du comptable et lui envoie un nouveau lien. | `users` | CAB87 |
-| Envoyer le lien | N13.2 | Crée le compte de la personne ajoutée et lui envoie son lien. | `users` | CAB78, CAB86 |
+| Envoyer le lien | N13.2 | Avec la double authentification, envoie au comptable un nouveau lien de 7 jours, qui remplace le précédent. | `users` | CAB86, CAB87 |
 | Réactiver Camille T. | N13.2 | Réactive le compte suspendu. | `users` | CAB87 |
 | Réintégrer Yann G. | N13.2 | Réintègre le compte retiré. | `users` | CAB87, EQC84 |
 | Retirer Jean P. | N13.2 | Retire le comptable, ce qui met fin à la déclaration s’il n’est pas remplacé. | `users`, `liens_cabinet`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements`, `exercices`, `demandes_documents`, `questions_dossier`, `questions_pieces`, `fils_messages`, `telechargements_documents`, `honoraires_a_facturer` | CAB88, CAC88, CPT17 |
@@ -52,6 +52,7 @@ paths:
 | Déclarer | E13.2 | Déclare l’expert-comptable : il prend la place du cabinet lié ou déclaré. | `liens_cabinet`, `users`, `dossiers_cabinet`, `relations_dossier`, `invitations_cabinet`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements`, `exercices`, `demandes_documents`, `questions_dossier`, `questions_pieces`, `fils_messages`, `telechargements_documents`, `honoraires_a_facturer`, `autorisations_cabinet`, `etablissements_cabinet` | CAB74, CAB77, CAC88, CPT17, CAB79 |
 | Envoyer l’invitation | E13.2 | Invite par e-mail l’expert-comptable à créer son espace. | — | CAB73 |
 | Ajouter « Votre comptable » et accepter | N24.14 | Ajoute la fonction et accepte la demande de rattachement d’un seul geste. | `fonctions_societe`, `invitations_cabinet`, `liens_cabinet`, `autorisations_cabinet`, `etablissements_cabinet`, `dossiers_cabinet`, `relations_dossier`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements` | CAB54, CAC88 |
+| Accepter la demande | N24.14 | Accepte la demande de rattachement, avec la double authentification, « Votre comptable » étant déjà prise : le lien naît avec les établissements et les cases choisis sur la page. | `invitations_cabinet`, `liens_cabinet`, `autorisations_cabinet`, `etablissements_cabinet`, `dossiers_cabinet`, `relations_dossier`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements` | CAB53, CAB62, CAC88 |
 | Refuser la demande | N24.14 | Refuse la demande de rattachement du cabinet. | `invitations_cabinet` | CAB53 |
 | Retirer Yann G. | N13.2 | Retire le compte d’une personne de l’expert-comptable déclaré. | `users` | CAB87, EQC84 |
 

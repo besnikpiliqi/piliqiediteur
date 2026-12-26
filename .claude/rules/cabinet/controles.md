@@ -30,8 +30,8 @@ Contrôles et révision du dossier : contrôles calculés, cycles, seuil de sign
 | Valider | N17.1 | Valide un travail d’inventaire proposé, par son écriture. | `travaux_inventaire`, `annuites_amortissement`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour`, `lignes_a_lettrer` | CCB30, CCB33 |
 | Viser au niveau 3 | N17.1, N17.15 | Le signataire vise toute la révision de l’exercice. | `visas_revision` | MET49, MET51 |
 | Arrêter les comptes | N17.1 | Fige les comptes annuels de l’exercice. | `comptes_annuels`, `valeurs_declaration` | CCB15 |
-| Clôturer l’exercice 2027 | N17.1 | Ouvre la confirmation de la clôture définitive, qui clôt l’exercice et génère les à-nouveaux. | `exercices`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour` | CCB29, EQC29 |
-| Clôturer l’exercice | N17.1 | Clôt définitivement l’exercice, avec la double authentification, et génère les à-nouveaux. | `exercices`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour` | CCB29, CCB46, MET54 |
+| Clôturer l’exercice 2027 | N17.1 | Ouvre la confirmation de la clôture définitive, qui clôt l’exercice et génère les à-nouveaux ; refusé tant qu’un mois n’est pas figé, qu’une écriture est au brouillard ou que `4711` n’est pas soldé. | `exercices`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour` | CCB29, EQC29 |
+| Clôturer l’exercice | N17.1 | Clôt définitivement l’exercice, avec la double authentification, et génère les à-nouveaux ; refusé tant qu’un mois n’est pas figé, qu’une écriture est au brouillard ou que `4711` n’est pas soldé. | `exercices`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour` | CCB29, CCB46, MET54 |
 | Viser au niveau 1 | N17.13 | Le collaborateur comptable vise la feuille maîtresse, figée dans une version. | `visas_revision`, `revisions_cycle` | MET49, MET51, MET37 |
 | Enregistrer la justification | N17.13 | Enregistre la justification d’une ligne de la feuille, avec ses pièces jointes. | `feuilles_travail`, `pieces_dossier`, `place_documents` | MET44, MET46, PLD25 |
 | Rouvrir la feuille | N17.13 | Rouvre la feuille visée, avec un motif écrit : ses visas cessent de compter. | `visas_revision` | MET53 |

@@ -16,7 +16,7 @@ Ventes à distance dans l'Union et leur seuil, inscription au guichet unique not
 
 ## Boutons qui l’ouvrent
 
-- « Guichet unique (OSS) et Ventes à distance dans l’Union (depuis « TVA ») » (page hors menu) : Propriétaire et qui voit la TVA de la société
+- « Guichet unique (OSS) et Ventes à distance dans l’Union (depuis « Paramètres fiscaux » et « TVA ») » (page hors menu) : Propriétaire et qui voit la TVA de la société
 
 ## Boutons qui enregistrent
 
@@ -138,7 +138,7 @@ Ventes à distance dans l'Union et leur seuil, inscription au guichet unique not
   - [GUO86] La page « Guichet unique (OSS) », ses déclarations et ses registres ont les lecteurs de la page « TVA » (voir « Déclaration de TVA », « Page « TVA » ») ; la note de l'inscription et de sa fin se lit sur la page « Ventes à distance dans l'Union », par les mêmes ; un établissement ne voit que ses lignes, leur taux et leur pays, jamais un cumul, une déclaration ni l'inscription.
   - [GUO87] Dans un établissement, une vente refusée faute d'inscription dit, sans montant ni autre établissement : « La société a dépassé le seuil des ventes à distance dans l'Union : cette vente se taxe dans le pays du client, par le guichet unique (OSS). Le propriétaire doit inscrire la société sur impots.gouv.fr, puis le noter dans PILIQI. »
   - [GUO88] Le cabinet lié qui voit la TVA de la société lit la déclaration du guichet dans l'onglet « TVA » du dossier, et ses échéances dans celles de la société (décision de Claude).
-- [GUO90] Guichet unique dans le forfait (décision de Claude, option recommandée) : l'inscription, la vente au taux du pays du client, la déclaration préparée, ses notes et son registre sont dans le forfait ; la page « Guichet unique (OSS) » se trouve depuis « Ventes à distance dans l'Union », et aussi depuis la page « TVA » avec « TVA en temps réel ».
+- [GUO90] Guichet unique dans le forfait (décision de Claude, option recommandée) : l'inscription, la vente au taux du pays du client, la déclaration préparée, ses notes et son registre sont dans le forfait ; la page « Ventes à distance dans l'Union » s'ouvre depuis « Paramètres fiscaux », et aussi depuis la page « TVA » avec « TVA en temps réel » ; elle mène à « Guichet unique (OSS) ».
 - [GUO92] Société suspendue, résiliée ou révoquée (décision de Claude, option recommandée) : comme la CA3, la déclaration du guichet ne se prépare plus ; les déclarations, notes et registres déjà faits restent lisibles et téléchargeables.
 - [GUO94] CA3 et e-reporting (décision de Claude, option recommandée) :
   - [GUO95] Sur la CA3, la base des ventes à distance du guichet va en ligne E3, celle des services du guichet en ligne E2, les avoirs des unes et des autres en ligne F8, sans TVA (notice n° 50449#29 ; voir « Déclaration de TVA », « Lignes que PILIQI remplit »).

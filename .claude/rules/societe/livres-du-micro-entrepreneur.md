@@ -17,7 +17,7 @@ Régime micro d'une entreprise individuelle : livre des recettes et registre des
 ## Boutons qui l’ouvrent
 
 - « Livre des recettes » (entrée de menu) : Propriétaire d’une entreprise individuelle au régime micro
-- « Registre des achats » (entrée de menu) : Propriétaire d’une entreprise individuelle au régime micro (micro-BIC de vente)
+- « Registre des achats » (entrée de menu) : Propriétaire d’une entreprise individuelle au régime micro qui vend des marchandises ou de l’hébergement, ou qui est en franchise en base
 
 ## Boutons qui enregistrent
 

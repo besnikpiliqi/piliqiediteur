@@ -25,7 +25,6 @@ Page « Paiement en ligne » de l’établissement : état du compte Stripe qui 
 | Encaisser | E23.6 | Enregistre le paiement de la facture avec son reçu ; le mode « Paiement en ligne » ne fait que montrer le lien. | `paiements`, `paiement_allocations`, `recus_paiement`, `lignes_recu_paiement`, `sequences_documents`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `totaux_encaissements_jour`, `totaux_a_encaisser`, `repartitions_encaissements`, `totaux_micro_jour`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour`, `lignes_a_lettrer`, `liens_paiement`, `totaux_pieces_jour`, `clotures_caisse_personnelles_paiements`, `factures`, `totaux_ventes_taux_jour`, `chantiers` | `PAI16`, `PAI19` |
 | Contre-passer | E23.6 | Enregistre le paiement opposé, avec son motif ; un paiement en ligne ne se contre-passe à la main que pour un compte débranché chez Stripe. | `paiements`, `paiement_allocations`, `recus_paiement`, `lignes_recu_paiement`, `sequences_documents`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `totaux_encaissements_jour`, `totaux_a_encaisser`, `repartitions_encaissements`, `totaux_micro_jour`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour`, `lignes_a_lettrer`, `liens_paiement`, `totaux_avoirs_ouverts`, `totaux_pieces_jour`, `clotures_caisse_personnelles_paiements`, `factures`, `totaux_ventes_taux_jour`, `chantiers`, `avoirs` | `PAI53`, `IPL46` |
 | Envoyer par e-mail | E23.6 | Envoie la facture au client, avec le lien de paiement quand il est joint. | `envois_documents`, `liens_paiement` | `EAF26`, `IPL34` |
-| Continuer vers Stripe | N23.6 | Garde l’accord sur la commission et ouvre chez Stripe la connexion du compte de l’établissement. | `connexions_stripe_en_cours` | `IPL17` |
 
 ### Sans effet
 
@@ -48,15 +47,8 @@ Page « Paiement en ligne » de l’établissement : état du compte Stripe qui 
 | EM23.2 | `images-module-23/EM23.2-email-compte-a-reconnecter` |  |
 | EM23.3 | `images-module-23/EM23.3-email-alerte-de-securite-branche`, `images-module-23/EM23.3-email-alerte-de-securite-coupe`, `images-module-23/EM23.3-email-alerte-de-securite-debranche` |  |
 | N23.1 | `images-module-1d/images-module-23-N23.1-compte-a-reconnecter`, `images-module-1d/images-module-23-N23.1-compte-branche`, `images-module-23/N23.1-compte-branche-cayenne`, `images-module-23/N23.1-compte-branche-sans-commission`, `images-module-1d/images-module-23-N23.1-compte-coupe`, `images-module-1d/images-module-23-N23.1-compte-coupe-d-office`, `images-module-23/N23.1-compte-debranche`, `images-module-1d/images-module-23-N23.1-compte-en-attente-de-verification`, `images-module-1d/images-module-23-N23.1-compte-en-erreur`, `images-module-1d/images-module-23-N23.1-compte-non-branche`, `images-module-23/N23.1-compte-vue-du-responsable` | Paiement en ligne ; Compte chez Stripe |
-| N23.6 | `images-module-23/N23.6-fenetre-brancher-case-cochee` | Paiement en ligne ; Compte chez Stripe |
 | N23.7 | `images-module-1d/images-module-23-N23.7-page-non-ouverte-a-votre-compte` | Paiement en ligne |
 | N23.9 | `images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe` | Paiement en ligne ; Compte chez Stripe |
-
-## Boutons qui ouvrent
-
-- « Compte » (N23.6)
-- « Notifications » (N23.6)
-- « Versements » (N23.6)
 
 ## Mène à
 

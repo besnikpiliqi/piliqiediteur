@@ -20,14 +20,13 @@ Pièces de la comptabilité qui attendent un geste du propriétaire qui la tient
 | --- | --- | --- | --- | --- |
 | Créer une charge | N11.22 | Crée la charge de la pièce avec ses lignes et son écriture. | `charges`, `pieces_de_charge`, `lignes_de_charge`, `pieces_deposees`, `transmissions_pdp` | CPT23, FEL45 |
 | Joindre la pièce | N11.22 | Joint la pièce à l’écriture ou à l’opération de banque choisie. | `ecritures`, `operations_bancaires`, `pieces_deposees` | CPT23, CCB36 |
-| Classer | N11.22 | Classe la pièce sans écriture, avec un motif écrit. | `pieces_deposees`, `transmissions_pdp` | CPT23 |
+| Classer sans écriture | N11.22 | Classe la pièce sans écriture, avec un motif écrit. | `pieces_deposees`, `transmissions_pdp` | CPT23 |
 | Enregistrer au brouillard | N11.22 | Enregistre l’écriture de l’écart de comptage, sa pièce le comptage. | `ecritures`, `lignes_ecriture` | CPT59, CPT27 |
 
 ### Sans effet
 
 - Joindre à une écriture
 - Joindre à une opération de banque
-- Classer sans écriture
 - Saisir l’écriture
 - Voir les écritures
 

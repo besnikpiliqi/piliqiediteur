@@ -8268,7 +8268,8 @@
    "partie": "etablissement/equipe-de-l-etablissement",
    "question": "Comment ajouter un vendeur ?",
    "reponse": [
-    "Vous créez son compte dans « Équipe de l’établissement ». Seuls le propriétaire et le responsable créent les vendeurs. PILIQI lui attribue un identifiant de connexion à 8 chiffres, qui ne change jamais."
+    "Vous créez son compte dans « Équipe de l’établissement ». Seuls le propriétaire et le responsable créent les vendeurs. PILIQI lui attribue un identifiant de connexion à 8 chiffres, qui ne change jamais.",
+    "Il n’a pas besoin d’adresse e-mail : il se connecte avec cet identifiant et son mot de passe. Ses ventes portent son nom."
    ],
    "etapes": [
     "Ouvrez « Équipe de l’établissement », puis « Créer un compte ».",
@@ -8282,7 +8283,9 @@
     "nouvel utilisateur",
     "recruter",
     "accès",
-    "caissier"
+    "caissier",
+    "e-mail",
+    "identifiant"
    ],
    "boutons": [
     "Créer le compte"
@@ -8291,6 +8294,7 @@
    "regles": [
     "CEQ53",
     "CNX15",
+    "CNX21",
     "CNX74"
    ]
   },

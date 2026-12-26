@@ -49,6 +49,8 @@ paths:
 - Depuis un modèle
 - Modèles d’écritures
 - Nouveau modèle
+- Ajouter une ligne
+- Retirer (ligne)
 - Utiliser
 - Changer
 - Affecter une opération
@@ -71,13 +73,14 @@ paths:
 | N11.17 | `images-module-11/N11.17-page-ecritures-menu-entrepreneur-individuel-bnc` | Écritures ; Mois de l’exercice 2027 |
 | N11.2 | `images-module-11/N11.2-apercu-pdf-livre-journal-societe`, `images-module-11/N11.2-autre-tenue`, `images-module-11/N11.2-brouillards-a-valider`, `images-module-11/N11.2-confirmation-suppression-brouillard`, `images-module-11/N11.2-confirmation-suppression-brouillard-apres`, `images-module-11/N11.2-ecritures`, `images-module-11/N11.2-ecritures-vide`, `images-module-11/N11.2-extourner`, `images-module-11/N11.2-figer-un-mois`, `images-module-1d/images-module-11-N11.2-lecture-seule`, `images-module-11/N11.2-mois-fige-de-lui-meme`, `images-module-11/N11.2-societe-suspendue`, `images-module-1c/images-module-11-N11.2-lecture-seule` | Écritures ; Mois de l’exercice 2027 ; Brouillards de novembre ; Écritures · opérations diverses |
 | N11.3 | `images-module-11/N11.3-saisie-compte-hors-plan`, `images-module-11/N11.3-saisie-compte-nouvelle-subdivision`, `images-module-11/N11.3-saisie-compte-nouvelle-subdivision-apres`, `images-module-11/N11.3-saisie-equilibree`, `images-module-11/N11.3-saisie-mois-fige`, `images-module-11/N11.3-saisie-non-equilibree`, `images-module-11/N11.3-saisie-validee`, `images-module-11/N11.3-saisie-vide` | Écritures ; Mois de l’exercice 2027 |
-| N11.23 | `images-module-1d/images-module-11-N11.23-modeles-d-ecritures`, `images-module-1d/images-module-11-N11.23-ecriture-depuis-un-modele` | Modèles d’écritures ; Les modèles de la société ; Écriture depuis un modèle |
+| N11.23 | `images-module-1d/images-module-11-N11.23-modeles-d-ecritures`, `images-module-1d/images-module-11-N11.23-ecriture-depuis-un-modele`, `images-module-1d/images-module-11-N11.23-fenetre-nouveau-modele` | Modèles d’écritures ; Les modèles de la société ; Écriture depuis un modèle ; Nouveau modèle d’écriture |
 | N13.4 | `images-module-17/F17.12-N13.4-comptabilite-tenue-dans-piliqi`, `images-module-13/N13.4-comptabilite-exercice-clos`, `images-module-13/N13.4-comptabilite-lien-insuffisant`, `images-module-13/N13.4-comptabilite-tenue-dans-piliqi` | SAS Lebrun Mobile ; Écritures ; SARL Hôtel des Tilleuls |
 | N17.12 | `images-module-17/N17.12-mois-novembre-fige-confirmation-etat-fige`, `images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture`, `images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres` | SAS Lebrun Mobile ; Écritures |
 
 ## Boutons qui ouvrent
 
 - « Synthèse » (F16.16)
+- « Nouveau modèle » (N11.23) : N11.23 · Nouveau modèle d’écriture
 - « Fiche » (F16.16)
 - « Pièces » (F16.16)
 - « Ventes et achats » (F16.16)

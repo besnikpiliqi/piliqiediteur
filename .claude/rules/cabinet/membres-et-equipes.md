@@ -33,7 +33,8 @@ Membres du cabinet, leurs comptes, qualités et leur vérification, responsable 
 | Réintégrer, sans rôle | N13.1 | Réintègre le membre retiré, sans aucun rôle. | `users` | EQC16, EQC56 |
 | Réactiver | N13.1 | Réactive le compte suspendu. | `users` | EQC16 |
 | Enregistrer l’équipe | N13.2 | Donne et retire les rôles du dossier, sur les dossiers d’un cabinet lié, ou sur les comptes de ses membres pour l’expert-comptable déclaré. | `equipes_dossier`, `users` | EQC16, EQC25, EQC80 |
-| Créer le membre | R13.4 | Crée le compte du membre, qui choisit son mot de passe en présence du propriétaire. | `users` | EQC16 |
+| Créer le membre | R13.4 | Crée le compte du membre, qui choisit son mot de passe en présence du propriétaire, ou du comptable déclaré, dans la limite des comptes ouverts par son client, avec son rôle. | `users` | EQC16, EQC80, EQC82 |
+| Demander un compte | R13.4 | Note la demande du comptable déclaré, une seule en attente à la fois, que le propriétaire de la société lit dans son « À faire ». | `liens_cabinet` | EQC82 |
 
 ### Sans effet
 
@@ -49,7 +50,7 @@ Membres du cabinet, leurs comptes, qualités et leur vérification, responsable 
 | N13.1 | `images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre`, `images-module-13/N13.1-declarer-la-qualite`, `images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre`, `images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre-apres`, `images-module-1d/images-module-13-N13.1-fiche-d-un-membre`, `images-module-1d/images-module-13-N13.1-fiche-membre-qualite-radiee`, `images-module-13/N13.1-fiche-membre-retire`, `images-module-1d/images-module-13-N13.1-fiche-membre-sans-role`, `images-module-13/N13.1-fiche-membre-suspendu` | Paul R. ; Qualité ; Historique ; Rôles dans les dossiers ; Dans les établissements du cabinet ; Gestes sur le compte ; Sarah V. ; R. Blanc |
 | N13.2 | `images-module-26b/F26.22-N13.2-equipe-du-dossier`, `images-module-13/N13.2-equipe-du-dossier-deja-un-signataire`, `images-module-13/N13.2-equipe-du-dossier-qualite-perdue`, `images-module-13/N13.2-page-membres-equipes-vue-lg-garnier`, `images-module-13/N13.2-page-membres-equipes-vue-pr-paul-r`, `images-module-13/N13.2-page-membres-equipes-vue-sv-sarah-v` | Membres et équipes ; Affectation des dossiers |
 | N13.3 | `images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre`, `images-module-1d/images-module-13-N13.3-retirer-un-membre` | Paul R. ; Qualité ; Historique ; Rôles dans les dossiers ; Dans les établissements du cabinet ; Gestes sur le compte |
-| R13.4 | `images-module-26b/F26.22-R13.4-equipes-des-dossiers`, `images-module-26b/F26.22-R13.4-membres`, `images-module-13/R13.4-designer-responsable`, `images-module-13/R13.4-membres`, `images-module-13/R13.4-membres-avis-quinze-fois`, `images-module-13/R13.4-membres-vue-membre`, `images-module-13/R13.4-nouveau-membre` | Membres et équipes ; Affectation des dossiers ; Responsable du dispositif anti-blanchiment |
+| R13.4 | `images-module-26b/F26.22-R13.4-equipes-des-dossiers`, `images-module-26b/F26.22-R13.4-membres`, `images-module-13/R13.4-designer-responsable`, `images-module-13/R13.4-membres`, `images-module-13/R13.4-membres-avis-quinze-fois`, `images-module-13/R13.4-membres-vue-membre`, `images-module-13/R13.4-nouveau-membre`, `images-module-1d/images-module-13-R13.4-membres-du-comptable-declare`, `images-module-1d/images-module-13-R13.4-demande-d-un-compte-envoyee`, `images-module-1d/images-module-13-R13.4-nouveau-membre-du-comptable-declare` | Membres et équipes ; Affectation des dossiers ; Responsable du dispositif anti-blanchiment ; Membres du comptable déclaré |
 
 ## Boutons qui ouvrent
 
@@ -84,10 +85,6 @@ Membres du cabinet, leurs comptes, qualités et leur vérification, responsable 
 ## Fichiers communs
 
 - `commun/cabinet-hors-des-etablissements`, `commun/cabinets-et-liens`, `commun/conservation`, `commun/demandes-repetees`, `commun/developpement-et-securite`, `commun/dossiers-du-cabinet`, `commun/ecrans-et-gestes`, `commun/emails-audit-et-fichiers`, `commun/equipe-du-cabinet`, `commun/isolation`, `commun/isolation-cabinets`, `commun/organisation`, `commun/outillage`, `commun/double-authentification`, `commun/tables-de-la-base`, `commun/securite-de-la-base`, `commun/fichiers-recus-et-place`
-
-## Points ouverts
-
-- cabinet/membres-et-equipes : `EQC82` demande « Demander un compte » au comptable déclaré, et « Ajouter un compte » ou « Refuser » au propriétaire de la société ; aucun écran n’a ces boutons.
 
 ## Règles
 

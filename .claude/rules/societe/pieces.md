@@ -34,19 +34,21 @@ Pièces de la comptabilité qui attendent un geste du propriétaire qui la tient
 
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
-| N11.22 | `images-module-1d/images-module-11-N11.22-pieces-de-la-comptabilite` | Pièces ; Pièces du mois ; Pièces à traiter ; Pièce sélectionnée ; Écriture de la charge |
+| N11.22 | `images-module-1d/images-module-11-N11.22-pieces-de-la-comptabilite`, `images-module-1d/images-module-11-N11.22-fenetre-joindre-a-une-ecriture`, `images-module-1d/images-module-11-N11.22-fenetre-joindre-a-une-operation`, `images-module-1d/images-module-11-N11.22-fenetre-classer-sans-ecriture` | Pièces ; Pièces du mois ; Pièces à traiter ; Pièce sélectionnée ; Écriture de la charge ; Joindre à une écriture ; Joindre à une opération bancaire ; Classer sans écriture |
 
 ## Boutons qui ouvrent
 
 - « À traiter 4 » (N11.22)
 - « Classées 6 » (N11.22)
 - « Toutes 10 » (N11.22)
+- « Joindre à une écriture » (N11.22) : N11.22 · Joindre à une écriture
+- « Joindre à une opération de banque » (N11.22) : N11.22 · Joindre à une opération bancaire
+- « Classer sans écriture » (N11.22) : N11.22 · Classer sans écriture
 
 ## Mène à
 
-- `societe/banque` : « Joindre à une opération de banque »
 - `societe/charges` : « Créer une charge »
-- `societe/ecritures` : « Voir les écritures », « Saisir l’écriture », « Joindre à une écriture »
+- `societe/ecritures` : « Voir les écritures », « Saisir l’écriture »
 
 ## Tables
 

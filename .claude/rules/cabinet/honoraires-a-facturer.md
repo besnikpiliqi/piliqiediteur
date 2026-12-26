@@ -24,19 +24,21 @@ Honoraires à facturer : préparation des factures d'honoraires de chaque dossie
 | Préciser et émettre | N17.5 | Confirme les heures d’une ligne au temps passé et émet sa facture. | `factures`, `lignes_facture`, `honoraires_a_facturer`, `sequences_documents`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `totaux_ventes_jour`, `totaux_ventes_taux_jour`, `totaux_clients_jour`, `totaux_factures_jour`, `totaux_a_encaisser`, `repartitions_encaissements`, `transmissions_pdp`, `etats_preuve_facture`, `totaux_pieces_jour`, `temps_passes` | PRO28, PRO41, PRO29 |
 | Ajouter les honoraires | WC7 | Ajoute un travail en plus ou un honoraire lié à un résultat, avec la date et la pièce de l’accord. | `honoraires_a_facturer`, `pieces_dossier`, `place_documents` | PRO28, PLD25 |
 | Émettre la facture | N17.5 | Émet la facture d’une ligne prête, avec son jeton. | `factures`, `lignes_facture`, `honoraires_a_facturer`, `sequences_documents`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `totaux_ventes_jour`, `totaux_ventes_taux_jour`, `totaux_clients_jour`, `totaux_factures_jour`, `totaux_a_encaisser`, `repartitions_encaissements`, `transmissions_pdp`, `etats_preuve_facture`, `totaux_pieces_jour`, `temps_passes` | PRO28, PRO29 |
+| Émettre la dernière facture | N17.5 | Émet la seule facture permise après la fin du lien, les provisions non imputées déduites, et passe « Close » les lignes laissées. | `factures`, `lignes_facture`, `honoraires_a_facturer`, `sequences_documents`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `totaux_ventes_jour`, `totaux_ventes_taux_jour`, `totaux_clients_jour`, `totaux_factures_jour`, `totaux_a_encaisser`, `repartitions_encaissements`, `transmissions_pdp`, `etats_preuve_facture`, `totaux_pieces_jour`, `temps_passes` | PRO42, CBS15, CBS18 |
 | Remettre à facturer | N17.5 | Remet une ligne mise de côté parmi celles à facturer. | `honoraires_a_facturer` | PRO28 |
 
 ### Sans effet
 
 - Émettre
 - Ajouter des honoraires
+- Faire la dernière facture
 - Télécharger le PDF
 
 ## Écrans
 
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
-| N17.5 | `images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste`, `images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture`, `images-module-17/N17.5-honoraires-facturer-apres-emission-cinq-factures`, `images-module-1d/images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre`, `images-module-17/N17.5-honoraires-mettre-de-cote`, `images-module-1d/images-module-17-N17.5-honoraires-mises-de-cote` | Honoraires à facturer ; À émettre · 6 lignes ; Émises à l’instant · 5 factures ; À émettre · 1 ligne ; Mises de côté · 1 ligne |
+| N17.5 | `images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste`, `images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture`, `images-module-17/N17.5-honoraires-facturer-apres-emission-cinq-factures`, `images-module-1d/images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre`, `images-module-17/N17.5-honoraires-mettre-de-cote`, `images-module-1d/images-module-17-N17.5-honoraires-mises-de-cote`, `images-module-1d/images-module-17-N17.5-derniere-facture-liste`, `images-module-1d/images-module-17-N17.5-fenetre-derniere-facture` | Honoraires à facturer ; À émettre · 6 lignes ; Émises à l’instant · 5 factures ; À émettre · 1 ligne ; Mises de côté · 1 ligne ; Dernière facture |
 | WC7 | `images-module-1d/images-module-17-WC7-ajouter-des-honoraires` | Honoraires à facturer ; À émettre · 6 lignes |
 | WC8 | `images-module-1d/images-module-17-WC8-rentabilite-des-dossiers` | Honoraires à facturer ; Rentabilité par dossier et par mission · exercice 2027 |
 
@@ -46,6 +48,7 @@ Honoraires à facturer : préparation des factures d'honoraires de chaque dossie
 - « Mises de côté » (N17.5) : N17.5 · Honoraires à facturer · Mises de côté
 - « Rentabilité » (N17.5) : WC8 · Rentabilité des dossiers · PILIQI
 - « Préciser et émettre » (N17.5) : N17.5 · Préciser et émettre · honoraires au temps passé
+- « Faire la dernière facture » (N17.5) : N17.5 · Dernière facture
 
 ## Tables
 

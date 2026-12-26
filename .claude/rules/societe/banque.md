@@ -64,7 +64,7 @@ Banque de la société : relevés importés, opérations et leur affectation (fa
 | F16.12 | `images-module-16/F16.12-affecter-mettre-en-attente` | Banque de la société ; Comptes ; Relevés importés ; Opérations ; Remboursements à rapprocher |
 | N10.5 | `images-module-10/N10.5-banque-aucun-releve`, `images-module-10/N10.5-banque-comptes-et-operations`, `images-module-10/N10.5-banque-sans-cabinet`, `images-module-10/N10.5-fichier-illisible`, `images-module-10/N10.5-importer-un-releve`, `images-module-10/N10.5-operations-ecartees`, `images-module-10/N10.5-partager-avec-mon-cabinet`, `images-module-10/N10.5-releve-deja-importe` | Banque de la société ; Relevés importés ; Comptes ; Opérations |
 | N11.1 | `images-module-11/N11.1-fenetre-contre-passer-l-affectation-expert-comptable` | SAS Mobile Express ; Banque de la société ; Comptes ; Relevés importés ; Opérations ; Remboursements à rapprocher |
-| N11.24 | `images-module-1d/images-module-11-N11.24-regles-de-banque` | Règles d’affectation ; Les règles de la société |
+| N11.24 | `images-module-1d/images-module-11-N11.24-regles-de-banque`, `images-module-1d/images-module-11-N11.24-fenetre-nouvelle-regle` | Règles d’affectation ; Les règles de la société ; Nouvelle règle d’affectation |
 | N11.7 | `images-module-11/N11.7-affecter-a-classer`, `images-module-11/N11.7-affecter-parts-differentes`, `images-module-11/N11.7-affecter-un-remboursement`, `images-module-11/N11.7-affecter-une-operation`, `images-module-11/N11.7-aucune-banque`, `images-module-1d/images-module-11-N11.7-banque-arreter-l-etat-de-rapprochement`, `images-module-1d/images-module-11-N11.7-banque-lecture-seule`, `images-module-11/N11.7-banque-operations-a-affecter`, `images-module-11/N11.7-contre-passer-l-affectation`, `images-module-11/N11.7-fichier-liste-operations-banque-societe-telechar`, `images-module-11/N11.7-liste-remboursements-rapprocher-apres-affectatio`, `images-module-11/N11.7-remboursements-a-rapprocher`, `images-module-1c/images-module-11-N11.7-banque-lecture-seule` | Banque de la société ; Comptes ; Relevés importés ; Opérations ; Remboursements à rapprocher ; État de rapprochement |
 | N23.10 | `images-module-23/N23.10-banque-versement-du-compte-de-la-societe` | Banque de la société ; Versements de Stripe à affecter ; Paiements en ligne pas encore versés ; Comptes ; Relevés importés ; Opérations ; Remboursements à rapprocher |
 | N23.7 | `images-module-23/N23.7-banque-societe-apres-affectation-versement-strip` | Banque de la société ; Comptes ; Relevés importés ; Opérations ; Remboursements à rapprocher |
@@ -75,6 +75,7 @@ Banque de la société : relevés importés, opérations et leur affectation (fa
 - « Autres gestes » (E23.7)
 - « i » (E23.7)
 - « Banque » (N11.1)
+- « Nouvelle règle » (N11.24) : N11.24 · Nouvelle règle d’affectation
 
 ## Mène à
 

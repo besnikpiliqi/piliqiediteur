@@ -35,6 +35,7 @@ Page d'arrivée de l'espace de la société : « À faire » de chaque compte (a
 | J’ai compris | N11.15 | Note que le rappel du régime réel est compris : la carte s’en va, le choix gardé au seul journal d’audit. | — | RMR29 |
 | Enregistrer | N24.11 | Garde le choix des fonctions, du paiement et du nombre de factures fait avant la validation. | `fonctions_societe`, `reglages_abonnement` | AFO42, AFO55 |
 | Refuser l’invitation | N24.14 | Confirmé avec la double authentification par le propriétaire, refuse l’invitation du cabinet. | `invitations_cabinet` | CAB47, CAB52 |
+| Refuser (demande d’un compte) | N24.14 | Refuse la demande du comptable déclaré : la carte s’en va, et il peut demander de nouveau. | `liens_cabinet` | EQC82 |
 | C’est vérifié (achats saisis deux fois) | N5.9 | La fenêtre note la paire vérifiée : la carte « Achats à vérifier » ne la montre plus. | `factures_achat` | ACS108, ISS55 |
 | C’est vérifié (documents émis en franchise) | E3.8 | Dit vérifiés les documents émis en franchise après sa fin : ils sortent de l’« À faire ». | `verifications_documents` | SOC89, TEX71 |
 | Vérifié après appel | E21.1, E23.9, E24.6, E25.2, E25.8, N20.4, N24.8 | Note la facture reçue vérifiée : son alerte de compte différent s’en va. | `transmissions_pdp` | FEL51, TDB44 |
@@ -65,6 +66,7 @@ Page d'arrivée de l'espace de la société : « À faire » de chaque compte (a
 - Choisir le régime de TVA
 - Ajouter un établissement
 - Ajouter votre équipe
+- Ajouter un compte (membre du comptable)
 - Choisir le régime
 - Choisir
 - Passer au mensuel
@@ -109,7 +111,7 @@ Page d'arrivée de l'espace de la société : « À faire » de chaque compte (a
 | N24 | `images-module-24/N24-confirmation-verifie-apres-appel-alerte` | MOBILE EXPRESS ; Bonjour L. Fontaine ; À faire ; À confirmer |
 | N24.11 | `images-module-1d/images-module-24-N24.11-paiement-en-cours`, `images-module-24/N24.11-premieres-etapes-micro-entrepreneur`, `images-module-24/N24.11-premieres-etapes-votre-formule`, `images-module-24/N24.11-societe-invitee-par-son-cabinet` | Bienvenue dans PILIQI ; Paiement en cours : votre courrier part dès qu’il est reçu ; Essai gratuit · il vous reste 14 jours ; Vos fonctions |
 | N24.12 | `images-module-24/N24.12-a-faire-nombre-de-factures` | HOTEL DES TILLEULS ; Bonjour S. Renaud ; À faire |
-| N24.14 | `images-module-24/N24.14-a-faire-cabinet-attend-votre-lien`, `images-module-24/N24.14-faire-apres-refus-sans-entree-avec-invitation-ca` | BOULANGERIE DES QUAIS ; Bonjour E. Collin ; À faire |
+| N24.14 | `images-module-24/N24.14-a-faire-cabinet-attend-votre-lien`, `images-module-24/N24.14-faire-apres-refus-sans-entree-avec-invitation-ca`, `images-module-1d/images-module-24-N24.14-a-faire-demande-d-un-compte` | BOULANGERIE DES QUAIS ; Bonjour E. Collin ; À faire ; TROC MULTIMÉDIA |
 | N24.8 | `images-module-24/N24.8-changement-de-prix`, `images-module-24/N24.8-plateforme-a-designer`, `images-module-24/N24.8-prelevement-rejete`, `images-module-24/N24.8-sans-moyen`, `images-module-24/N24.8-suspension-annoncee` | MOBILE EXPRESS ; Bonjour S. Haddad ; À faire ; À confirmer ; Factures avec un autre compte ; Chiffre d’affaires HT par mois ; TVA à payer par mois (estimation) ; Chiffre d’affaires par établissement |
 | N25.2 | `images-module-26/N25.2-administration-societe-cabinet-vue-proprietaire` | Cabinet Exemple ; Bonjour Claire D. ; À faire ; Vérification de la société ; Vos établissements |
 | N5.9 | `images-module-05/N5.9-achats-a-verifier-cest-verifie`, `images-module-05/N5.9-achats-a-verifier-liste`, `images-module-05/N5.9-carte-achats-a-verifier` | MOBILE EXPRESS ; Bonjour S. Haddad ; À faire ; Chiffre d’affaires HT par mois ; TVA à payer par mois (estimation) ; Chiffre d’affaires par établissement ; Vérification de la société ; Mon expert-comp… |
@@ -155,7 +157,7 @@ Page d'arrivée de l'espace de la société : « À faire » de chaque compte (a
 - `societe/ecritures` : « Valider »
 - `societe/etablissements` : « Ajouter un établissement »
 - `societe/facture-electronique` : « Attribuer », « Connecter », « Voir »
-- `societe/fonctions-et-options` : « Changer vos fonctions et vos options »
+- `societe/fonctions-et-options` : « Changer vos fonctions et vos options », « Ajouter un compte »
 - `societe/fournisseurs` : « Confirmer »
 - `societe/identite` : « Indiquer »
 - `societe/integrations` : « Connecter », « Ouvrir »

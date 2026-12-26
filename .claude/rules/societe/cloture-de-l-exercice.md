@@ -54,6 +54,8 @@ Travaux d'inventaire, arrêté des comptes, comptes annuels et liasse, clôture 
 
 - « i » (N11.11)
 - « Retour aux comptes annuels » (N11.11) : N11.11 · Comptes annuels et liasse
+- « Voir les travaux » (N11.10) : N11.9 · Travaux d’inventaire
+- « Voir les comptes annuels » (N11.10) : N11.11 · Comptes annuels et liasse
 - « Autres gestes » (N11.9)
 - « Sans objet » (N11.9) : N11.9 · Travaux d’inventaire · marquer sans objet
 
@@ -61,6 +63,7 @@ Travaux d'inventaire, arrêté des comptes, comptes annuels et liasse, clôture 
 
 - `societe/banque` : « Voir la banque »
 - `societe/ecritures` : « Voir les écritures »
+- `societe/grand-livre-et-balance` : « Voir la balance »
 - `societe/fichier-des-ecritures` : « Télécharger »
 
 ## Tables

@@ -3,7 +3,7 @@
 - Niveau : Société
 - Partie : editeur/abonnements
 - Reprend : nouvelle
-- Rôle : chaque mouvement d'une facture ou d'un avoir de PILIQI : paiement, retour d'un paiement, crédit d'un avoir, ou excédent d'une facture payée en trop, imputé ou remboursé ; un avoir s'impute d'abord, dans la transaction qui l'émet, sur ce qui reste dû de la facture qu'il corrige ; un retour ne retire jamais le paiement.
+- Rôle : chaque mouvement d'une facture ou d'un avoir de PILIQI : paiement, retour d'un paiement, crédit d'un avoir, imputé ou remboursé, ou excédent d'un paiement, toujours remboursé ; un avoir s'impute d'abord, dans la transaction qui l'émet, sur ce qui reste dû de la facture qu'il corrige ; un retour ne retire jamais le paiement.
 - Règles : ABO50, ABO52, ABO55, ABO58, ABO61, ABO62, ABO65, ABO85, COP25, COP30, DRE32, VIT92, CSE48
 - Droits : ajouter, modifier (encaissee_transmise_le)
 - Lecture : hors établissement
@@ -16,7 +16,7 @@
 | sorte | liste(paiement, retour, imputation, remboursement) | non | — | paiement reçu, retour de ce paiement, crédit d'une autre pièce imputé sur cette facture, ou crédit de celle-ci remboursé |
 | moyen | liste(prelevement_sepa, carte, virement, retenue_stripe) | oui | — | moyen du mouvement ; la retenue de Stripe paie les commissions et rend celles que l'éditeur rembourse ; vide pour une imputation |
 | moyen_paiement_id | → moyens_paiement_abonnement | oui | — | mandat ou carte enregistrés qui ont payé |
-| avoir_id | → factures_editeur | oui | — | avoir dont le crédit est imputé, sur la facture qu'il corrige ou sur une suivante, ou facture payée en trop dont l'excédent s'impute sur la suivante |
+| avoir_id | → factures_editeur | oui | — | avoir dont le crédit est imputé, sur la facture qu'il corrige ou sur une suivante |
 | paiement_retourne_id | → paiements_factures_editeur | oui | — | paiement qui revient |
 | motif_retour | liste(rejet, refus_carte, remboursement_huit_semaines, contestation) | oui | — | raison d'un retour |
 | montant | centimes(1,99999999999) | non | — | montant, toujours positif |
@@ -37,5 +37,5 @@
 - Index : (created_at) où `sorte = 'paiement' AND encaissee_transmise_le IS NULL` — tâche qui transmet le statut « Encaissée »
 - Figé : toujours : facture_editeur_id, sorte, moyen, moyen_paiement_id, avoir_id, paiement_retourne_id, motif_retour, montant, jour, evenement_prestataire, reference — un mouvement ne change plus
 - Figé : quand `encaissee_transmise_le IS NOT NULL` : encaissee_transmise_le
-- Déclencheur : `paiements_factures_editeur_20_dans_le_reste_du` : sous le verrou de la facture, refuse une imputation au-delà de son reste dû, une imputation ou un remboursement au-delà du crédit de l'avoir ou de l'excédent de la facture payée en trop, un retour au-delà de son paiement, et des retenues de Stripe qui dépassent ensemble le total de leur facture de commissions ou de son avoir, dont le reste dû est toujours nul
-- Déclencheur : `paiements_factures_editeur_20_piece_de_sa_sorte` : refuse un remboursement ailleurs que sur un avoir ou une facture payée en trop, tout autre mouvement ailleurs que sur une facture, le retour d'autre chose qu'un paiement de la même facture, et la retenue de Stripe hors des commissions
+- Déclencheur : `paiements_factures_editeur_20_dans_le_reste_du` : sous le verrou de la facture, refuse une imputation au-delà de son reste dû, une imputation au-delà du crédit de l'avoir, un remboursement au-delà de ce crédit ou de l'excédent de la facture payée en trop, un retour au-delà de son paiement, et des retenues de Stripe qui dépassent ensemble le total de leur facture de commissions ou de son avoir, dont le reste dû est toujours nul
+- Déclencheur : `paiements_factures_editeur_20_piece_de_sa_sorte` : refuse un remboursement ailleurs que sur un avoir ou une facture payée en trop, l'imputation d'autre chose que le crédit d'un avoir, tout autre mouvement ailleurs que sur une facture, le retour d'autre chose qu'un paiement de la même facture, et la retenue de Stripe hors des commissions

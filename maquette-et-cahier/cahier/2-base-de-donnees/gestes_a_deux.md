@@ -4,14 +4,14 @@
 - Partie : editeur/a-traiter
 - Reprend : nouvelle
 - Rôle : un geste grave qu'un opérateur prépare et qu'un autre approuve ou refuse dans les 24 heures ; la tâche qui le fait échoir, sans opérateur, passe par sa fonction de la base.
-- Règles : ADM26,30-35,38,63,65,72, TAB31,94,173, VIT96, CSE51
+- Règles : ADM26,30-35,38,63,65,72,99, TAB31,94,173, VIT96, CSE51
 - Droits : ajouter, modifier (statut, decide_par_id, fini_le, motif_refus)
 - Formulaire : justification, motif_refus
 - Conservation : dix ans après sa fin, puis vidé par la fonction des effacements avec la ligne du journal de l'éditeur qui l'inscrit, l'action, les opérateurs et les dates restant
 
 | Colonne | Type | Nul | Défaut | Sens |
 |---|---|---|---|---|
-| action | liste(revocation_societe, correction_siren, liberation_siret, retrait_ticket_z, changement_fin_exercice, correction_territoire, cloture_inscription, refus_inscription, mise_en_demeure, suspension, levee_suspension, decision_recuperation, ouverture, avoir_piliqi, resolution_impaye, remboursement_credit, forfait_propre, adresses_ip, invitation_operateur, role_operateur, desactivation_operateur, cloture_violation) | non | — | geste demandé, de la liste des gestes à deux personnes |
+| action | liste(revocation_societe, correction_siren, liberation_siret, annulation_cession, retrait_ticket_z, changement_fin_exercice, correction_territoire, cloture_inscription, refus_inscription, mise_en_demeure, suspension, levee_suspension, decision_recuperation, ouverture, avoir_piliqi, resolution_impaye, remboursement_credit, forfait_propre, adresses_ip, invitation_operateur, role_operateur, desactivation_operateur, cloture_violation) | non | — | geste demandé, de la liste des gestes à deux personnes |
 | societe_id | → societes | oui | — | société visée ; vide pour un geste sur l'espace de l'éditeur |
 | etablissement_id | → etablissements | oui | — | établissement visé, de cette société |
 | contenu | json | oui | — | ce que l'opérateur a saisi ; références json : compte → users, operateur → operateurs_editeur, recuperation → recuperations_propriete, facture → factures_editeur, cloture → clotures_caisse, violation → violations_editeur, adresse → adresses_ip_editeur, chacune par son uuid ; pour les adresses IP, chaque adresse à ajouter avec son libellé, et chaque adresse à retirer |
@@ -31,7 +31,7 @@
 - Contrôle : `gestes_a_deux_fin_de_son_statut` : `(statut = 'prepare') = (fini_le IS NULL) AND (statut IN ('fait', 'refuse', 'echoue')) = (decide_par_id IS NOT NULL)` — une décision a son opérateur et son instant
 - Contrôle : `gestes_a_deux_vingt_quatre_heures` : `fini_le IS NULL OR CASE WHEN statut = 'echu' THEN fini_le >= created_at + interval '24 hours' ELSE fini_le <= created_at + interval '24 hours' END` — rien ne se décide après 24 heures
 - Contrôle : `gestes_a_deux_refus_motive` : `videe_le IS NOT NULL OR (statut IN ('refuse', 'echoue')) = (motif_refus IS NOT NULL)` — un refus a son motif
-- Contrôle : `gestes_a_deux_societe_de_son_action` : `(societe_id IS NULL) = (action IN ('adresses_ip', 'invitation_operateur', 'role_operateur', 'desactivation_operateur', 'cloture_violation')) AND (etablissement_id IS NULL OR societe_id IS NOT NULL)` — un geste sur une société la nomme
+- Contrôle : `gestes_a_deux_societe_de_son_action` : `(societe_id IS NULL) = (action IN ('adresses_ip', 'invitation_operateur', 'role_operateur', 'desactivation_operateur', 'cloture_violation')) AND (etablissement_id IS NULL OR societe_id IS NOT NULL) AND (action <> 'annulation_cession' OR etablissement_id IS NOT NULL)` — un geste sur une société la nomme, l'annulation d'une cession nomme aussi l'établissement
 - Contrôle : `gestes_a_deux_piece_entiere` : `num_nonnulls(piece_nom, piece_chemin, piece_empreinte) IN (0, 3)`
 - Contrôle : `gestes_a_deux_entier_ou_vide` : `(videe_le IS NULL AND num_nonnulls(contenu, apercu, justification) = 3 AND justification ~ '\S') OR (videe_le IS NOT NULL AND fini_le IS NOT NULL AND num_nonnulls(contenu, apercu, justification, piece_nom, motif_refus) = 0)`
 - Contrôle : `gestes_a_deux_json_objets` : `(contenu IS NULL OR jsonb_typeof(contenu) = 'object') AND (apercu IS NULL OR jsonb_typeof(apercu) = 'object')` — des clés et des valeurs

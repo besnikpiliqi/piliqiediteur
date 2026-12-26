@@ -100,5 +100,5 @@
 - Déclencheur : `etablissements_20_territoire_fixe` : refuse de vider un territoire posé, et de le changer dès qu'un document de l'établissement est numéroté
 - Déclencheur : `etablissements_20_adresse_du_repertoire` : refuse le changement de l'adresse, du complément, du code postal, de la commune ou de la ville sans changement de SIRET, sauf leur première lecture au répertoire Sirene, l'effacement de la société et, en diffusion partielle, le changement de l'adresse, du complément et du code postal
 - Déclencheur : `etablissements_20_delais_relance_croissants` : refuse un délai de relance hors de 1 à 365 jours ou qui n'est pas plus grand que le précédent
-- Déclencheur : `etablissements_20_ferme_en_lecture_seule` : refuse toute modification d'un établissement fermé, hors sa réouverture, son passage à la cession, la pose ou la levée de sa suspension et l'effacement de sa société
-- Déclencheur : `etablissements_20_cede_definitif` : refuse de rouvrir un établissement cédé et de changer son motif de fermeture
+- Déclencheur : `etablissements_20_ferme_en_lecture_seule` : refuse toute modification d'un établissement fermé, hors sa réouverture, son passage à la cession, l'annulation de celle-ci, la pose ou la levée de sa suspension et l'effacement de sa société
+- Déclencheur : `etablissements_20_cede_definitif` : refuse de rouvrir un établissement cédé et de changer son motif de fermeture, hors l'annulation de la cession, dans la transaction qui l'écrit sur sa période d'activité

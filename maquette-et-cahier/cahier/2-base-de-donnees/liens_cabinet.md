@@ -4,7 +4,7 @@
 - Partie : societe/cabinet-comptable
 - Reprend : `database/migrations/2026_10_02_100023_create_liens_cabinet_table.php`
 - Rôle : le lien d'une société avec son cabinet, ou sa déclaration d'un expert-comptable sans cabinet dans PILIQI ; au rattachement, la même ligne passe de la déclaration au lien.
-- Règles : TAB33,37,48-55, TBS17,18,24, CAB35,41,42,59,61-63,68,70,73-78,87-95, CBS35-39,43,48,50, ISO44,46,48, ISC19,44,50,62,66,77,80,81, EQC78-86, DRE25
+- Règles : TAB33,37,48-55, TBS17,18,24,28, CAB35,41,42,59,61-63,68,70,73-78,87-95, CBS35-39,43,48,50, ISO44,46,48, ISC19,44,50,62,66,77,80,81, EQC78-86, DRE25
 - Droits : ajouter, modifier (cabinet_id, etat, actif_le, tous_les_etablissements, comptable_id, membres_ouverts, compte_demande_le, termine_le, fin_du_cote)
 - Formulaire : siren_declare, tous_les_etablissements, membres_ouverts
 - Conservation : jamais supprimé : les échanges et la comptabilité de la société le visent
@@ -27,6 +27,7 @@
 - Unique : `liens_cabinet_un_seul_en_cours` : (societe_id) où `etat IN ('declare', 'actif')`
 - Unique : (societe_id, id, cabinet_id)
 - Unique : (cabinet_id, id, societe_id)
+- Unique : (cabinet_id, id)
 - Clé : (societe_id, id, comptable_id) → users (societe_id, lien_id, id)
 - Contrôle : `liens_cabinet_pas_soi_meme` : `cabinet_id IS NULL OR cabinet_id <> societe_id` — un cabinet n'est jamais son propre client
 - Contrôle : `liens_cabinet_declaration_a_son_siren` : `(origine = 'declaration') = (siren_declare IS NOT NULL) AND (origine = 'declaration' OR (denomination_declaree IS NULL AND comptable_id IS NULL))` — le SIREN déclaré, sa dénomination et le comptable sont ceux d'une déclaration

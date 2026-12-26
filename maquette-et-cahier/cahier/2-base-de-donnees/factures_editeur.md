@@ -33,7 +33,7 @@
 | echeance_le | jour | oui | — | échéance d'une facture, jour du prélèvement ou du débit ; pour les commissions, jour de la dernière retenue ; vide pour un avoir |
 | moyen_paiement_id | → moyens_paiement_abonnement | oui | — | moyen actif à l'émission, imprimé masqué ; vide : la société règle par virement ou par « Régler maintenant » |
 | envoyee_le | instant | oui | — | envoi de l'e-mail qui porte la facture et vaut notification du prélèvement |
-| reste_du | centimes(-99999999999,99999999999) | non | — | reste à payer d'une facture, négatif de l'excédent encore à imputer ou à rembourser quand un paiement confirmé dépasse ce qui restait dû, ou crédit d'un avoir ni imputé ni remboursé ; écrit dans la transaction de chaque mouvement de paiements_factures_editeur |
+| reste_du | centimes(-99999999999,99999999999) | non | — | reste à payer d'une facture, négatif de l'excédent encore à rembourser quand un paiement confirmé dépasse ce qui restait dû, ou crédit d'un avoir ni imputé ni remboursé ; écrit dans la transaction de chaque mouvement de paiements_factures_editeur |
 | debits_demandes | petit(0,2) | non | 0 | débits demandés au prestataire : un à l'échéance, un second sept jours après pour une carte refusée |
 | debit_refuse_le | instant | oui | — | refus du dernier débit demandé, dit par la notification signée |
 | pdf_chemin | texte(1,255) | oui | — | PDF dans le stockage de l'éditeur, fait à l'émission |

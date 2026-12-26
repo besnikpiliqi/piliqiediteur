@@ -9865,7 +9865,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Qui émet la facture d'abonnement d'une société, quand, sous quel numéro, avec quelles mentions et quelle échéance, et comment se corrige-t-elle (D1 de `etudes/partie-24.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut qu'avec l'accord écrit de l'éditeur sur la formule et son prix (Q24.1), sur le prestataire d'encaissement (Q24.4) et sur la plateforme agréée de ses factures (Q24.5), toutes trois ouvertes : rien ne se code avant (« Outillage », décision de l'éditeur) ; d'ici là, elle vaut pour les images.
+- L'éditeur a retenu la formule et ses prix, Stripe comme prestataire d'encaissement et SUPER PDP, par un compte au nom de l'entreprise PILIQI, comme plateforme agréée de ses factures (« Abonnements »).
 - L'éditeur émet, en son nom, une facture par société et par mois civil, le 1er du mois suivant à 7 h, heure de Paris, pour les jours comptés du mois écoulé ; une ligne par établissement compté ; une série propre à la société ; les mentions de l'article 242 nonies A et du code de commerce ; une échéance le 15 du mois de l'émission, jamais moins de quatorze jours calendaires après l'envoi de la facture. Elle ne change plus : une erreur se corrige par un avoir de PILIQI.
 
 **Pourquoi**
@@ -9908,7 +9908,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Où se situe l'abonnement d'une société pour la TVA, à quel taux, avec quelle mention, et quand la TVA de l'éditeur devient-elle exigible (D2 et Q24.13 de `etudes/partie-24.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes.
+- L'éditeur a retenu la formule et ses prix, Stripe comme prestataire d'encaissement et SUPER PDP, par un compte au nom de l'entreprise PILIQI, comme plateforme agréée de ses factures (« Abonnements »).
 - Chaque ligne d'une facture de PILIQI prend le territoire de l'établissement qu'elle compte, l'établissement étant celui auquel le service est fourni : 20 % en métropole et en Corse ; 8,5 % en Guadeloupe, en Martinique et à La Réunion, due par l'éditeur ; aucune TVA en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, avec la mention de « Documents de vente » pour une prestation à un professionnel établi dans un territoire tiers. La ligne « Espace du cabinet » prend le territoire du siège.
 - L'éditeur ne prend pas l'option pour les débits : sa TVA est exigible à l'encaissement, et chaque paiement fait transmettre le statut « Encaissée » (Q24.13 de `etudes/partie-24.md`, option recommandée).
 
@@ -9943,7 +9943,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Comment la facture de PILIQI parvient-elle à la société, comment celle-ci la reçoit-elle dans PILIQI, et que deviennent ses factures reçues après sa résiliation (D3 et Q24.12 de `etudes/partie-24.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut qu'avec l'accord de l'éditeur sur sa plateforme agréée (Q24.5, ouverte), et sur Q24.1 et Q24.4.
+- L'éditeur a retenu la formule et ses prix, Stripe comme prestataire d'encaissement et SUPER PDP, par un compte au nom de l'entreprise PILIQI, comme plateforme agréée de ses factures (« Abonnements »).
 - L'éditeur dépose chaque facture et chaque avoir de PILIQI sur sa plateforme agréée, par un compte à son nom, dès la première facture, à l'adresse SIREN de la société ; la société la reçoit dans « À attribuer », d'où elle s'importe en charge de « Toute la société » ; une société sans établissement dans un territoire de la TVA reçoit le PDF.
 - Une facture reçue de frais adressée au seul SIREN, de PILIQI ou d'un autre fournisseur, s'importe en charge de « Toute la société » par qui voit « À attribuer » et peut ajouter une charge de « Toute la société ».
 - La facture de PILIQI nomme chaque établissement compté : seuls le propriétaire et l'administrateur qui a accès à tous les établissements la voient dans « À attribuer » et l'importent ; importée en charge, sa pièce et ses lignes ne se lisent que par qui voit tous les établissements, le cabinet lié et l'expert-comptable déclaré compris ; les autres lisent la charge sans la pièce, sans message qui en dise la raison.
@@ -9983,7 +9983,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Comment l'éditeur se fait-il payer, sans que PILIQI garde des données de paiement ni devienne un service de paiement, et que se passe-t-il quand un paiement échoue (D4 de `etudes/partie-24.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut qu'avec l'accord écrit de l'éditeur sur son prestataire d'encaissement, avec son nom (Q24.4, ouverte), et sur Q24.1 et Q24.5.
+- L'éditeur a retenu la formule et ses prix, Stripe comme prestataire d'encaissement et SUPER PDP, par un compte au nom de l'entreprise PILIQI, comme plateforme agréée de ses factures (« Abonnements »).
 - L'éditeur encaisse ses propres factures, comme créancier, chez un prestataire d'encaissement agréé : prélèvement SEPA de base sur un mandat signé sur la page du prestataire, ou carte enregistrée sur cette page ; un virement règle une facture due. La facture, envoyée le jour de son émission, vaut notification préalable du prélèvement, qui part au plus tôt quatorze jours calendaires après. PILIQI ne garde que des références, jamais un IBAN entier ni un numéro de carte.
 - Un rejet, un refus, un remboursement ou une contestation font revenir la facture due, par une ligne de retour ; après un rejet, aucun nouveau prélèvement SEPA ne part d'office ; seule une carte refusée se présente de nouveau, une fois.
 - Ajouter, changer ou retirer le moyen de paiement : le propriétaire seul, la double authentification redemandée, jamais depuis un poste reconnu ; alerte de sécurité.
@@ -10021,7 +10021,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Que fait PILIQI d'une facture non payée à son échéance, quand peut-il suspendre puis résilier, et qu'est-ce qui reste toujours possible (D5, Q24.6 et Q24.7 de `etudes/partie-24.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes.
+- L'éditeur a retenu la formule et ses prix, Stripe comme prestataire d'encaissement et SUPER PDP, par un compte au nom de l'entreprise PILIQI, comme plateforme agréée de ses factures (« Abonnements »).
 - Une facture non payée à son échéance est en retard ; elle porte les pénalités et l'indemnité de 40 €, que PILIQI n'ajoute jamais d'office (Q24.7 a). Relance le lendemain et sept jours après ; mise en demeure le quinzième jour ; suspension pour impayé le trentième jour, jamais moins de huit jours après la mise en demeure, levée d'elle-même au paiement du reste dû ; après trois mois de suspension, résolution possible après une nouvelle mise en demeure (Q24.6 a). Q24.6 et Q24.7 de `etudes/partie-24.md`, options recommandées.
 - Sans faute de la société, l'éditeur ne met fin à un abonnement qu'avec un préavis écrit de six mois au moins.
 - Ni un impayé, ni une suspension, ni une limite de formule ne bloque ce qui survit à la lecture seule (« Société et établissements », décision de l'éditeur), ni la consultation, ni l'export, ni le départ, ni le paiement du reste dû ; la CA3 et les charges s'arrêtent, comme à toute suspension.
@@ -10060,7 +10060,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Comment l'abonnement se conclut-il en ligne, combien de temps dure-t-il, comment la société le termine-t-elle, comment l'éditeur change-t-il son prix, et une petite entreprise a-t-elle les droits d'un consommateur (D6, Q24.2, Q24.3, Q24.8 à Q24.11 de `etudes/partie-24.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes ; la formule et son prix sont ceux qu'il accepte, une ou plusieurs formules, chacune datée.
+- L'éditeur a retenu la formule et ses prix, Stripe comme prestataire d'encaissement et SUPER PDP, par un compte au nom de l'entreprise PILIQI, comme plateforme agréée de ses factures (« Abonnements »).
 - Les conditions générales acceptées à l'inscription ont une partie « Abonnement » ; l'abonnement commence le jour de la validation, après l'écran qui en montre le prix, et dure sans terme fixé ; rien n'est facturé avant, sans période d'essai (Q24.2 a).
 - Un jour compte pour un établissement qui a été dans une période d'activité à un moment de ce jour, au calendrier de son territoire (Q24.9 a) ; un cabinet dont aucun établissement n'est ouvert paie une ligne « Espace du cabinet » tant qu'il a un lien actif (Q24.11 a) ; chaque société paie son propre abonnement, le client d'un cabinet comme toute société (Q24.3 a).
 - La société résilie à tout moment, en ligne, sans frais ni préavis, à la fin du jour qu'elle choisit (Q24.8 a). Un changement de prix est une nouvelle formule, annoncée trois mois avant, la résiliation restant sans frais jusque-là, sans hausse dans les douze mois qui suivent la validation (Q24.10 a).
@@ -10395,7 +10395,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Comment l'espace de l'éditeur se protège-t-il, et PILIQI est-il soumis à la directive NIS 2 (D8 de `etudes/partie-25.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- L'espace de l'éditeur a son sous-domaine, ses en-têtes, sa liste d'adresses IP tenue par l'administrateur de l'éditeur (Q25.2 a), ses limites d'essais et ses alertes, sans service extérieur (Q25.7, ouverte).
+- L'espace de l'éditeur a son sous-domaine, ses en-têtes, sa liste d'adresses IP tenue par l'administrateur de l'éditeur (Q25.2 a), ses limites d'essais et ses alertes, sans service extérieur (OUT29).
 - NIS 2 ne s'applique pas tant que l'éditeur reste une petite entreprise, sauf désignation ; PILIQI suit quand même les recommandations de l'ANSSI.
 
 **Pourquoi**
@@ -10410,7 +10410,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. En-têtes : politique de sécurité du contenu stricte, sans script extérieur ; aucune intégration en cadre ; transport sécurisé strict ; aucune mise en cache ; aucun référent.
 3. Limites : les essais de connexion de R420 ; dix gestes graves par heure et par opérateur.
 4. Alertes à chaque administrateur de l'éditeur, par e-mail et dans l'espace : adresse IP nouvelle de la liste, cinq échecs de suite, rupture d'une chaîne du journal, plus de 50 pages lues en une heure pendant une ouverture, geste préparé hors des heures ouvrées.
-5. Aucun outil extérieur d'administration, de surveillance ou de statistiques tant que l'éditeur n'a pas répondu à Q25.7.
+5. Aucun outil extérieur d'administration, de surveillance ou de statistiques (OUT29).
 6. Règles : « Administration de l'éditeur » (« Sécurité de l'espace »), « Outillage ».
 
 **Ce sur quoi repose la décision (à confirmer)**

@@ -334,7 +334,7 @@ Le sélecteur « Qui regarde » change de personne : cinq membres du cabinet et 
 | --- | --- | --- |
 | SAS Atelier Morel | Menuiserie, 7 salariés | Dossier lié complet : TVA mensuelle sur option, paie et DSN, juridique, lettre de mission 2028 à signer |
 | SARL Hôtel des Tilleuls | Hôtel-restaurant, 14 salariés | Z de caisse, TVA à 10 % et 20 %, paie d'un prestataire, partage de la banque |
-| Dr A. K. | Médecin, BNC | Dossier lié ; TVA exonérée ; déclaration 2035 |
+| EI A. K. | Professeur de musique, BNC | Dossier lié ; TVA exonérée ; déclaration 2035 |
 | SAS Lebrun Mobile | Téléphonie à Lyon | Neuf, occasion à la TVA sur la marge, pièces, réparations ; CA3 trimestrielle |
 | SAS Mobile Express | Trois boutiques de téléphonie | Rôles par établissement, recharges vendues au nom de l'opérateur, CA3 mensuelle |
 | SARL Troc Multimédia | Occasion et dépôt-vente à Nantes | Livre de police, registre des dépôts, crédit de TVA de départ à corriger |
@@ -1434,7 +1434,7 @@ La recette s'appuie sur un dossier fictif dont tous les résultats sont connus a
 | R33 | Prévisionnel 2028, après le premier Piliqi | Hypothèses de la maquette 24 ; trésorerie de 18 400 au 01/01/2028 | Fin avril : −11 000, mois en rouge et alerte ; fin juin : 23 045 ; aucune écriture comptable créée | Vérifie l'alerte de trésorerie du prévisionnel. |
 | R34 | Foyer fiscal du dirigeant | IFU 2027 de J. Morel remis par la société (dividendes 32 000 ; prélèvement déjà versé 4 096) | IFU déposé comme pièce du dossier du foyer ; échéance de la déclaration de revenus rappelée ; aucune case remplie et rien d'envoyé par Piliqi ; l'associée A. Perrin n'y a pas accès ; chaque consultation tracée | Vérifie le rangement des pièces du dirigeant et que l'accès reste privé. |
 | R35 | Attestation de chiffre d'affaires | Exercice 2026 clôturé définitivement | 842 000,00 repris des écritures validées avec la date d'extraction ; une fois signée, l'attestation est figée et publiée dans l'espace société | Vérifie une attestation tirée des comptes validés. |
-| R36 | Référentiel BNC | Dr A. K. (2035) | Plan de comptes et formulaires chargés selon le référentiel ; FEC de trésorerie pour le BNC ; le référentiel SCI (SCI Les Marronniers, 2072) n'est pas dans le premier Piliqi | Vérifie la comptabilité propre aux professions libérales. |
+| R36 | Référentiel BNC | EI A. K. (2035) | Plan de comptes et formulaires chargés selon le référentiel ; FEC de trésorerie pour le BNC ; le référentiel SCI (SCI Les Marronniers, 2072) n'est pas dans le premier Piliqi | Vérifie la comptabilité propre aux professions libérales. |
 | R37 | Déclarations complémentaires 2027 | Dividendes de 40 000 versés le 09/07/2027 ; un fourgon utilitaire ; aucune vente de biens dans l'UE ; assujettie à la TVA | IFU rappelé, à déposer au plus tard le 15/02/2028 ; 2777 rappelée au plus tard le 15 du mois qui suit le paiement, puis déposée le 05/08/2027 hors de Piliqi et notée avec ses montants (base 40 000, prélèvement 5 120, prélèvements sociaux 7 440) et sa pièce, aucun montant calculé par Piliqi ; véhicules, EMEBI et taxe sur les salaires « sans objet » avec leur raison | Vérifie que Piliqi repère les déclarations dues et écarte les autres avec leur raison. |
 
 ## 34. Lotissement, priorités et planning indicatif

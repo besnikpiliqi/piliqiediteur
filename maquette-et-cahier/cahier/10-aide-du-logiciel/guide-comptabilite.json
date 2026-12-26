@@ -108,7 +108,7 @@
       "lignes": [
        [
         "Tenue dans PILIQI",
-        "Vous, et votre comptable lié ou déclaré",
+        "Vous, et votre comptable lié ou déclaré ; votre administrateur coché « Tenir la comptabilité » saisit, sans clôturer",
         "Produit dans PILIQI"
        ],
        [
@@ -163,6 +163,10 @@
        "Ce qui se passe"
       ],
       "lignes": [
+       [
+        "Votre comptable est votre salarié",
+        "Un compte d’administrateur de tous les établissements, avec « Tenir la comptabilité » coché dans « Comptes »"
+       ],
        [
         "Le lien avec le comptable finit",
         "L’exercice ouvert revient en « Tenue dans PILIQI », sans toucher aux écritures"
@@ -223,7 +227,9 @@
      "CPT20",
      "CPT77",
      "RMR12",
-     "CCB22"
+     "CCB22",
+     "CEQ109",
+     "CEQ110"
     ],
     "ecrans": [
      "687",
@@ -300,7 +306,7 @@
        },
        {
         "c": "Activité exonérée",
-        "q": "Toutes vos ventes sont exonérées par la loi (santé, enseignement, assurance…) : aucune TVA, aucune déclaration.",
+        "q": "Toutes vos ventes sont exonérées par la loi (enseignement, assurance…) : aucune TVA, aucune déclaration.",
         "o": "Déclarez d’abord un motif, avec « Motifs d’exonération ».",
         "e": "Non cochée",
         "a": "La TVA sur des services achetés à l’étranger reste due : déclarez-la vous-même."
@@ -310,7 +316,7 @@
         "libre": true,
         "q": "La raison légale qui exonère vos ventes. Chaque vente la reprend.",
         "o": "Le bouton « Motifs d’exonération ».",
-        "e": "Soins des professions de santé",
+        "e": "Enseignement scolaire, supérieur et organismes listés",
         "a": "Une société qui fait aussi des ventes taxées a un prorata (part de TVA récupérable)."
        }
       ]
@@ -489,26 +495,10 @@
       "t": "Les motifs d’exonération (« Ajouter un motif »)",
       "champs": [
        {
-        "c": "Soins à finalité thérapeutique des professions de santé",
-        "q": "Pour les professions de santé, ostéopathes, chiropracteurs, psychologues, psychothérapeutes et psychanalystes.",
-        "o": "L’article L. 213-98 du CIBS, imprimé sur vos factures.",
-        "e": "Déclaré depuis le 01/01/2027",
-        "a": "Seuls les soins qui visent à soigner sont exonérés. Dans le doute, demandez à un comptable.",
-        "libre": true
-       },
-       {
-        "c": "Prothèses dentaires",
-        "q": "Pour les dentistes et les prothésistes dentaires.",
-        "o": "L’article L. 213-100 du CIBS.",
-        "e": "Non déclaré",
-        "a": "",
-        "libre": true
-       },
-       {
         "c": "Enseignement scolaire, supérieur et organismes listés",
         "q": "Pour un établissement d’enseignement ou un organisme que la loi liste.",
         "o": "Les articles L. 213-87 à L. 213-89 du CIBS.",
-        "e": "Non déclaré",
+        "e": "Déclaré depuis le 01/01/2027",
         "a": "Un cours ou une formation n’est pas toujours exonéré : vérifiez votre cas avant.",
         "libre": true
        },
@@ -3016,6 +3006,14 @@
       "filtre de la page"
      ],
      [
+      "Matières premières et fournitures",
+      "case « habituel »"
+     ],
+     [
+      "Impôts et taxes",
+      "case « habituel »"
+     ],
+     [
       "Loyer",
       "case « habituel »"
      ],
@@ -3309,6 +3307,14 @@
        [
         "Logiciel acheté, gardé plusieurs années",
         "205 · Logiciels et droits"
+       ],
+       [
+        "Terrain",
+        "211 · Terrains"
+       ],
+       [
+        "Local, bâtiment",
+        "213 · Constructions"
        ]
       ]
      },
@@ -4097,15 +4103,15 @@
         "libre": true,
         "q": "Vous aviez déjà saisi l’écriture à la main, sans sa pièce. Choisissez-la, puis « Joindre la pièce ».",
         "o": "La liste des écritures marquées « Pièce à indiquer ».",
-        "e": "29/11/2027 · Entretien de la climatisation · 360,00 €",
-        "a": "Ne créez pas aussi une charge : la dépense compterait deux fois."
+        "e": "29/11/2027 · Charges de copropriété · 360,00 €",
+        "a": "Ne créez pas aussi une charge : la dépense compterait deux fois. La facture porte une TVA ? Supprimez ce brouillard, puis « Créer une charge »."
        },
        {
         "c": "Joindre à une opération de banque",
         "libre": true,
         "q": "La dépense est déjà classée dans « Banque ». Choisissez l’opération, puis « Joindre la pièce ».",
         "o": "PILIQI montre d’abord les opérations du même montant.",
-        "e": "01/12/2027 · PRLV SEPA CLIM SERVICES · − 360,00 €",
+        "e": "01/12/2027 · PRLV SEPA SYNDIC DES ARCADES · − 360,00 €",
         "a": "Même montant ne veut pas dire même facture : lisez le nom."
        },
        {
@@ -4145,11 +4151,11 @@
         "« Créer une charge »"
        ],
        [
-        "Une écriture déjà saisie, sans pièce",
+        "Une écriture déjà saisie, sans pièce, pour une facture sans TVA",
         "« Joindre à une écriture »"
        ],
        [
-        "Une ligne de banque déjà classée",
+        "Une ligne de banque déjà classée, pour une facture sans TVA",
         "« Joindre à une opération de banque »"
        ],
        [
@@ -4422,7 +4428,7 @@
         "libre": true,
         "q": "Le nom du modèle, pour le retrouver.",
         "o": "« Modèles d’écritures », puis « Nouveau modèle ».",
-        "e": "Loyer du mois",
+        "e": "Salaires du mois",
         "a": ""
        },
        {
@@ -4430,7 +4436,7 @@
         "libre": true,
         "q": "Le texte de chaque écriture faite avec ce modèle.",
         "o": "Une phrase courte.",
-        "e": "Loyer et TVA du mois",
+        "e": "Salaires et charges du mois",
         "a": "Vous pouvez le changer à chaque usage."
        },
        {
@@ -4446,15 +4452,15 @@
         "libre": true,
         "q": "Pour chaque ligne, le compte et le côté : débit ou crédit.",
         "o": "Le chapitre « Quelle écriture pour quelle opération ».",
-        "e": "613 au débit",
-        "a": ""
+        "e": "641 au débit",
+        "a": "Jamais de TVA déductible (4456…) dans un modèle : une facture qui en porte se saisit dans « Charges »."
        },
        {
         "c": "Montant",
         "libre": true,
         "q": "« Fixe » : toujours la même somme. « À saisir » : vous l’écrivez chaque mois. « Équilibre » : PILIQI calcule la différence.",
         "o": "Ce qui change ou non d’un mois à l’autre.",
-        "e": "613 : 3 100,00 · 44566 : 620,00 · 401 : équilibre",
+        "e": "641, 645 et 421 : à saisir · 431 : équilibre",
         "a": "Une seule ligne « Équilibre » par modèle."
        },
        {
@@ -5950,7 +5956,7 @@
        {
         "c": "Impôt de l’exercice 2026 (€)",
         "libre": true,
-        "q": "L’impôt du dernier exercice terminé. Chaque acompte en vaut le quart.",
+        "q": "L’impôt du dernier exercice terminé. Chaque acompte en vaut le quart. Celui du 15 mars se calcule sur l’exercice d’avant, puis se corrige au 15 juin.",
         "o": "La comptabilité, compte 695.",
         "e": "11 400,00",
         "a": ""
@@ -6182,7 +6188,7 @@
      "L’estimation paraît sous « Impôts et taxes », avec son auteur et sa date.",
      "Elle donne le montant du 4e acompte et du solde dans la liste des échéances.",
      "PILIQI ne l’enregistre jamais sans vous.",
-     "Ce calcul n’écrit rien en comptabilité. À la clôture, refaites-le, puis passez l’impôt de l’année (695 et 444) : voir « Faire les travaux d’inventaire »."
+     "Ce calcul n’écrit rien en comptabilité. À la clôture, refaites-le, puis validez la ligne « Impôt sur les sociétés » : voir « Faire les travaux d’inventaire »."
     ],
     "regles": [
      "MIS43",
@@ -7093,8 +7099,8 @@
        ],
        [
         "Impôt sur les sociétés de l’année",
-        "L’impôt sur le bénéfice, en dernier, par « Saisir une écriture »",
-        "Non",
+        "L’impôt sur le bénéfice, en dernier, par « Valider » sur sa ligne",
+        "Oui",
         "695 et 444"
        ],
        [
@@ -7371,7 +7377,7 @@
       "champs": [
        [
         "Où",
-        "« Écritures », « Saisir une écriture »"
+        "« Travaux d’inventaire », ligne « Impôt sur les sociétés », « Valider »"
        ],
        [
         "Journal",
@@ -8709,14 +8715,14 @@
         "libre": true,
         "q": "Pour un virement reçu sans document fait dans PILIQI. Aucune facture ni écriture n’est créée.",
         "o": "La carte « Recettes arrivées par la banque », dans « Recettes ».",
-        "e": "VIR SEPA CPAM 93 · remboursement · 1 184,60 €",
+        "e": "VIR SEPA Place de marché en ligne · versement · 2 318,40 €",
         "a": "Ne marquez pas un apport personnel ni un emprunt. Classez ensuite la ligne dans « Banque », sur « Compte » 706 : sinon elle manque au livre-journal."
        },
        {
         "c": "Origine de la recette",
-        "q": "D’où vient l’argent : « Assurance maladie », « Plateforme de réservation » ou « Autre recette ».",
+        "q": "D’où vient l’argent : « Plateforme de réservation » ou « Autre recette ».",
         "o": "Le libellé de la banque.",
-        "e": "Assurance maladie",
+        "e": "Autre recette",
         "a": "Une plateforme verse souvent la somme moins sa commission. Demandez son relevé : la recette entière et la commission comptent à part."
        }
       ]
@@ -10302,7 +10308,7 @@
         "37 887,00"
        ]
       ],
-      "note": "Quand : à la clôture, en dernier, avant « Arrêter les comptes ». À saisir vous-même."
+      "note": "Quand : à la clôture, en dernier, avant « Arrêter les comptes ». PILIQI la propose dans « Travaux d’inventaire » : vous la validez."
      },
      {
       "t": "L’avis de CFE : 2 940 €",

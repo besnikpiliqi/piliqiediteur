@@ -200,7 +200,8 @@
     "vie privée"
    ],
    "boutons": [
-    "Anonymiser les fiches cochées"
+    "Anonymiser les fiches cochées",
+    "Garder"
    ],
    "fonction": null,
    "regles": [
@@ -240,7 +241,7 @@
    "partie": "etablissement/caisse",
    "question": "Comment faire une vente à la caisse ?",
    "reponse": [
-    "La vente se fait dans « Caisse », et votre première vente ouvre votre caisse. Il faut les autorisations de vente, comme « Créer un ticket ou une facture » ; le propriétaire les a d’office.",
+    "La vente se fait dans « Caisse », et votre première vente, ou votre premier encaissement, ouvre votre caisse. Il faut les autorisations de vente, comme « Créer un ticket ou une facture » ; le propriétaire les a d’office.",
     "Avant la validation de votre société, aucune vente n’est possible."
    ],
    "etapes": [
@@ -2767,25 +2768,25 @@
    "espace": "etablissement",
    "page": "clients",
    "partie": "etablissement/clients",
-   "question": "Je soigne des patients : puis-je noter leur nom ?",
+   "question": "Puis-je noter une information de santé sur un client ?",
    "reponse": [
-    "Non. Une vente de soins exonérée de TVA ne porte jamais la fiche d’un client particulier : PILIQI ne reçoit pas l’identité d’un patient.",
-    "La note d’honoraires à son nom se fait dans votre logiciel de soins. N’écrivez jamais une information de santé dans une fiche ou une note."
+    "Non, jamais : ni dans sa fiche, ni dans une note, ni sur une ligne, ni dans un document déposé. PILIQI ne garde aucune donnée de santé, et les métiers de la santé ne s’y inscrivent pas.",
+    "Notez seulement ce qui sert à la vente, par exemple une taille ou une préférence de livraison."
    ],
    "etapes": [],
    "mots": [
+    "santé",
     "médecin",
-    "kiné",
-    "infirmier",
-    "dentiste",
-    "secret médical",
-    "ordonnance"
+    "maladie",
+    "allergie",
+    "ordonnance",
+    "secret médical"
    ],
    "boutons": [],
    "fonction": null,
    "regles": [
     "DPE46",
-    "CAT26"
+    "INS94"
    ]
   },
   {
@@ -3519,7 +3520,7 @@
    "partie": "etablissement/factures",
    "question": "Comment facturer une mairie ou une administration ?",
    "reponse": [
-    "Enregistrez-la comme « Entité publique », puis facturez-la. Tant que la plateforme agréée ne la transmet pas, vous la déposez sur Chorus Pro, le portail des factures publiques : PILIQI vous le dit."
+    "Enregistrez-la comme « Entité publique », puis facturez-la. Vous la déposez vous-même sur Chorus Pro, le portail des factures publiques : PILIQI vous le dit."
    ],
    "etapes": [
     "Ouvrez « Clients », puis « Nouveau client ».",
@@ -4172,7 +4173,7 @@
    "partie": "etablissement/paiements",
    "question": "Comment enregistrer un paiement reçu ?",
    "reponse": [
-    "Ouvrez « Paiements », puis « Nouveau paiement », ou utilisez « Encaisser » sur la facture. Il vous faut l’autorisation « Enregistrer un encaissement » et, pour des espèces, votre caisse ouverte."
+    "Ouvrez « Paiements », puis « Nouveau paiement », ou utilisez « Encaisser » sur la facture. Il vous faut l’autorisation « Enregistrer un encaissement »."
    ],
    "etapes": [
     "Choisissez le client, puis le mode de paiement.",
@@ -5020,7 +5021,7 @@
    "question": "Mes ventes aux particuliers sont-elles aussi déclarées ?",
    "reponse": [
     "Oui, par l’e-reporting, la déclaration de ce qui ne passe pas en facture électronique. Dès la date où vous devez émettre en électronique, une fois la société connectée, PILIQI transmet les ventes de chaque journée et les paiements des services (sauf si la TVA est due dès la facture).",
-    "Des activités exonérées, comme les soins, n’y entrent pas, ni les ventes faites en Guyane, à Mayotte, Saint-Martin, Saint-Barthélemy ou Saint-Pierre-et-Miquelon."
+    "Des activités exonérées, comme l’enseignement, n’y entrent pas, ni les ventes faites en Guyane, à Mayotte, Saint-Martin, Saint-Barthélemy ou Saint-Pierre-et-Miquelon."
    ],
    "etapes": [],
    "mots": [
@@ -6904,7 +6905,7 @@
    "partie": "etablissement/livre-de-police",
    "question": "L’objet déposé est vendu : comment régler le déposant ?",
    "reponse": [
-    "Une fois l’objet vendu, réglez le déposant : au plus la somme due. En espèces, la limite de 1 000 € s’applique et la somme sort de votre caisse ouverte. Une erreur se corrige avec « Contre-passer le règlement », avec un motif."
+    "Une fois l’objet vendu, réglez le déposant : au plus la somme due. En espèces, la limite de 1 000 € s’applique et la somme sort de votre caisse. Une erreur se corrige avec « Contre-passer le règlement », avec un motif."
    ],
    "etapes": [
     "Ouvrez « Livre de police », onglet « Dépôts ».",
@@ -8108,7 +8109,7 @@
    "partie": "etablissement/contrats-de-location",
    "question": "Comment encaisser puis rendre un dépôt de garantie ?",
    "reponse": [
-    "Le dépôt se reçoit et se rend depuis la fiche du contrat ; il n’est pas une vente. Il vous faut l’autorisation « Enregistrer un encaissement » et votre caisse ouverte. Une empreinte de carte ne s’enregistre pas."
+    "Le dépôt se reçoit et se rend depuis la fiche du contrat ; il n’est pas une vente. Il vous faut l’autorisation « Enregistrer un encaissement ». Une empreinte de carte ne s’enregistre pas."
    ],
    "etapes": [
     "Cliquez sur « Recevoir le dépôt ».",
@@ -8395,7 +8396,7 @@
    "partie": "etablissement/equipe-de-l-etablissement",
    "question": "Comment nommer un responsable ?",
    "reponse": [
-    "Le propriétaire, ou un administrateur qu’il y autorise, nomme le responsable. La personne garde son compte, son identifiant et son historique. Elle a alors tous les droits dans l’établissement, hors le téléchargement des documents par période et les graphiques, que seul le propriétaire lui coche."
+    "Le propriétaire, ou un administrateur qu’il y autorise, nomme le responsable. La personne garde son compte, son identifiant et son historique. Elle a alors tous les droits dans l’établissement, hors le téléchargement des documents par période, les graphiques et l’ajout des charges, que seul le propriétaire lui coche."
    ],
    "etapes": [
     "Ouvrez « Équipe de l’établissement » et le compte.",
@@ -8595,8 +8596,8 @@
     "Ouvrez « Télécharger les documents ».",
     "Choisissez la période, avec « Du » et « Au », puis les types.",
     "Cochez les documents, un par un ou avec « Tout sélectionner ».",
-    "Choisissez le format, puis « Préparer le téléchargement ».",
-    "Quand le fichier est prêt, cliquez sur « Télécharger »."
+    "Choisissez le format, puis « Télécharger ».",
+    "Une notification vous prévient quand le fichier est prêt : son lien vaut sept jours."
    ],
    "mots": [
     "export",
@@ -8606,7 +8607,6 @@
     "contrôle"
    ],
    "boutons": [
-    "Préparer le téléchargement",
     "Télécharger"
    ],
    "fonction": null,
@@ -8681,8 +8681,8 @@
    ],
    "etapes": [
     "Ouvrez « Télécharger les documents ».",
-    "Choisissez la période et les documents, puis « Préparer le téléchargement ».",
-    "Cliquez sur « Télécharger » et envoyez le fichier."
+    "Choisissez la période et les documents, puis « Télécharger ».",
+    "Une notification vous prévient quand le fichier est prêt : ouvrez-la, puis envoyez-lui le fichier."
    ],
    "mots": [
     "expert-comptable",
@@ -8692,7 +8692,6 @@
     "bilan"
    ],
    "boutons": [
-    "Préparer le téléchargement",
     "Télécharger"
    ],
    "fonction": null,
@@ -11679,6 +11678,37 @@
    ]
   },
   {
+   "id": "comptable-salarie",
+   "espace": "societe",
+   "page": "comptes",
+   "partie": "societe/comptes",
+   "question": "Mon comptable est mon salarié : comment lui donner la comptabilité ?",
+   "reponse": [
+    "Donnez-lui un compte d’administrateur de tous les établissements, puis cochez « Tenir la comptabilité ». Il saisit et valide les écritures, traite les pièces et la banque, valide les charges et prépare la fin d’année.",
+    "Arrêter les comptes, clôturer l’exercice et produire le fichier des écritures (FEC) restent à vous ou à votre expert-comptable. Il faut la fonction « Comptabilité », et la case ne sert pas dans un exercice « Tenue par mon expert-comptable »."
+   ],
+   "etapes": [
+    "Ouvrez « Comptes », puis sa « Fiche ».",
+    "Choisissez « Modifier sa portée et ses autorisations de société » et vérifiez « Tous les établissements ».",
+    "Cochez « Tenir la comptabilité », puis « Enregistrer »."
+   ],
+   "mots": [
+    "employé",
+    "aide-comptable",
+    "assistante",
+    "secrétaire",
+    "saisie",
+    "déléguer"
+   ],
+   "boutons": [],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CEQ109",
+    "CEQ110",
+    "CPT19"
+   ]
+  },
+  {
    "id": "compte-peut-travailler-plusieurs-etablissements",
    "espace": "societe",
    "page": "comptes",
@@ -13811,7 +13841,8 @@
    "partie": "societe/guichet-unique-oss",
    "question": "Comment noter mon inscription au guichet unique ?",
    "reponse": [
-    "Inscrivez-vous d’abord sur impots.gouv.fr, puis le propriétaire note l’inscription dans PILIQI. Elle ne s’efface pas, et n’est pas possible en franchise de TVA, au remboursement agricole ni en activité exonérée. À partir de sa date d’effet, chaque vente à distance se taxe au taux du pays du client, même sous 10 000 €, pour l’année de la demande et les deux suivantes au moins."
+    "Inscrivez-vous d’abord sur impots.gouv.fr, puis le propriétaire note l’inscription dans PILIQI. Elle n’est pas possible en franchise de TVA, au remboursement agricole ni en activité exonérée. À partir de sa date d’effet, chaque vente à distance se taxe au taux du pays du client, même sous 10 000 €, pour l’année de la demande et les deux suivantes au moins.",
+    "Notée par erreur, elle s’annule avec « Annuler cette note », un motif et votre code, tant qu’aucune vente n’a été taxée au guichet."
    ],
    "etapes": [
     "Ouvrez « Ventes à distance dans l’Union ».",
@@ -13827,7 +13858,8 @@
     "immatriculation"
    ],
    "boutons": [
-    "Noter l’inscription"
+    "Noter l’inscription",
+    "Annuler cette note"
    ],
    "fonction": null,
    "regles": [
@@ -14086,9 +14118,9 @@
    "espace": "societe",
    "page": "parametres-fiscaux",
    "partie": "societe/parametres-fiscaux",
-   "question": "Je suis exonéré de TVA (santé, formation…) : où l’indiquer ?",
+   "question": "Je suis exonéré de TVA (enseignement, logement…) : où l’indiquer ?",
    "reponse": [
-    "Dans « Paramètres fiscaux », avec « Motifs d’exonération ». La liste propose les soins de santé, les prothèses dentaires, l’enseignement scolaire et supérieur et la location de logements. La formation professionnelle continue n’est pas dans ces premiers motifs.",
+    "Dans « Paramètres fiscaux », avec « Motifs d’exonération ». La liste propose l’enseignement scolaire et supérieur et la location de logements. La formation professionnelle continue n’est pas dans ces premiers motifs.",
     "Seul le propriétaire, ou un administrateur qu’il autorise, les change."
    ],
    "etapes": [
@@ -14099,9 +14131,10 @@
    ],
    "mots": [
     "sans TVA",
-    "médecin",
-    "infirmier",
+    "école",
     "cours",
+    "loyer",
+    "location",
     "activité libérale"
    ],
    "boutons": [
@@ -15165,7 +15198,7 @@
    "partie": "societe/tenue-de-l-exercice",
    "question": "Qui tient ma comptabilité : PILIQI, mon comptable ou ailleurs ?",
    "reponse": [
-    "Le propriétaire choisit, pour chaque exercice, sur « Tenue de l’exercice ». « Tenue dans PILIQI », le choix par défaut : vous et votre comptable la tenez. « Tenue par mon expert-comptable » : lui seul, si le lien lui ouvre tous les accès demandés. « Tenue hors de PILIQI » : rien ne se saisit ici, PILIQI exporte seulement vos écritures.",
+    "Le propriétaire choisit, pour chaque exercice, sur « Tenue de l’exercice ». « Tenue dans PILIQI », le choix par défaut : vous et votre comptable la tenez, avec l’administrateur à qui vous avez coché « Tenir la comptabilité ». « Tenue par mon expert-comptable » : lui seul, si le lien lui ouvre tous les accès demandés. « Tenue hors de PILIQI » : rien ne se saisit ici, PILIQI exporte seulement vos écritures.",
     "Sans la fonction « Comptabilité », tout exercice est « Tenue hors de PILIQI »."
    ],
    "etapes": [],
@@ -15185,7 +15218,9 @@
     "CPT17",
     "CPT18",
     "CPT19",
-    "CPT20"
+    "CPT20",
+    "CEQ109",
+    "CEQ110"
    ]
   },
   {
@@ -15382,7 +15417,7 @@
    "partie": "societe/ecritures",
    "question": "Comment saisir une écriture à la main ?",
    "reponse": [
-    "C’est à celui qui tient la comptabilité de l’exercice : le propriétaire ou votre comptable, selon la tenue choisie. Validée, l’écriture ne change plus. Il faut la fonction « Comptabilité »."
+    "C’est à celui qui tient la comptabilité de l’exercice : le propriétaire, l’administrateur coché « Tenir la comptabilité » ou votre comptable, selon la tenue choisie. Validée, l’écriture ne change plus. Il faut la fonction « Comptabilité »."
    ],
    "etapes": [
     "Ouvrez « Écritures », puis « Saisir une écriture ».",
@@ -15420,7 +15455,7 @@
    "partie": "societe/ecritures",
    "question": "Comment créer un modèle pour une écriture qui revient ?",
    "reponse": [
-    "Un modèle garde les comptes et le libellé d’une écriture que vous refaites souvent, comme les salaires ou le loyer. Il se crée une fois ; aucune écriture ne naît toute seule. C’est au propriétaire qui tient la comptabilité.",
+    "Un modèle garde les comptes et le libellé d’une écriture que vous refaites souvent, comme les salaires ou le loyer. Il se crée une fois ; aucune écriture ne naît toute seule. C’est au propriétaire qui tient la comptabilité, ou à l’administrateur coché « Tenir la comptabilité ».",
     "« Désactiver » le retire des choix, « Réactiver » l’y remet. Le changer ne touche pas les écritures déjà faites."
    ],
    "etapes": [
@@ -15651,6 +15686,36 @@
    "regles": [
     "CPT82",
     "CPT35"
+   ]
+  },
+  {
+   "id": "banque-detail-des-comptes",
+   "espace": "societe",
+   "page": "grand-livre-et-balance",
+   "partie": "societe/grand-livre-et-balance",
+   "question": "Ma banque veut le détail de mes comptes : que lui donner ?",
+   "reponse": [
+    "Trois documents suffisent : vos comptes annuels en PDF, la balance de l’exercice, qui donne le solde de chaque compte, et le grand livre des comptes qu’elle demande, avec chaque ligne.",
+    "La balance et le grand livre se téléchargent aussi pour un exercice clos : choisissez ses dates."
+   ],
+   "etapes": [
+    "Dans « Comptes annuels et liasse », téléchargez les comptes en PDF.",
+    "Ouvrez « Balance », choisissez le premier et le dernier jour de l’exercice, puis « Télécharger (PDF) ».",
+    "Faites de même dans « Grand livre », pour chaque compte demandé."
+   ],
+   "mots": [
+    "bilan détaillé",
+    "prêt",
+    "crédit",
+    "dossier bancaire",
+    "justificatif",
+    "résultat détaillé"
+   ],
+   "boutons": [],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CPT35",
+    "CPT36"
    ]
   },
   {
@@ -16539,7 +16604,7 @@
    "partie": "societe/cloture-de-l-exercice",
    "question": "Comment clôturer mon exercice ?",
    "reponse": [
-    "Suivez les six étapes de « Clôture de l’exercice » : mois figés sans brouillard, opérations de banque affectées, travaux d’inventaire validés, balance contrôlée, comptes annuels arrêtés (ou 2035 préparée), puis clôture. C’est à celui qui tient la comptabilité, et c’est définitif : les écritures, le FEC et les comptes de l’exercice ne changent plus. Il faut la fonction « Comptabilité »."
+    "Suivez les six étapes de « Clôture de l’exercice » : mois figés sans brouillard, opérations de banque affectées, travaux d’inventaire validés, balance contrôlée, comptes annuels arrêtés (ou 2035 préparée), puis clôture. C’est au propriétaire ou à votre expert-comptable, et c’est définitif : les écritures, le FEC et les comptes de l’exercice ne changent plus. Il faut la fonction « Comptabilité »."
    ],
    "etapes": [
     "Terminez les cinq premières étapes.",
@@ -18849,6 +18914,9 @@
   },
   "etablissement/paiements": {
    "Envoyer": "expliqué par plus-envoyer-lien-depuis-paiements"
+  },
+  "etablissement/telecharger-les-documents": {
+   "Préparer le téléchargement": "bouton de l’espace du comptable (R14.4)"
   },
   "etablissement/lien-de-paiement": {
    "Payer 177,06 €": "geste du client, sur la page de son lien"

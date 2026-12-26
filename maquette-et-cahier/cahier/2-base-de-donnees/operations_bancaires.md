@@ -28,7 +28,7 @@
 | ecriture_id | → ecritures | oui | — | écriture qui l'affecte ou la met en attente, ou son brouillard ; revient à celle d'avant quand l'affectation se défait |
 | paiement_oss_id | → paiements_oss | oui | — | paiement noté du guichet unique (OSS) que l'opération solde ; vidé quand l'affectation se défait |
 | recette | booléen | non | false | recette sans document de PILIQI, montrée dans « Recettes » |
-| origine_recette | liste(assurance_maladie, plateforme_reservation, autre) | oui | — | origine d'une recette sans document de PILIQI |
+| origine_recette | liste(plateforme_reservation, autre) | oui | — | origine d'une recette sans document de PILIQI |
 | piece_deposee_id | → pieces_deposees | oui | — | justificatif joint à l'opération |
 | transmission_id | → transmissions_pdp | oui | — | facture électronique reçue jointe à l'opération |
 | poste | texte(1,100) | oui | — | poste de la déclaration de résultats, validé dans « Recettes et dépenses » ; la proposition de PILIQI se calcule à la lecture |

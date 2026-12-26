@@ -27,7 +27,7 @@ Dates à partir du jour d’ancrage, le 03/12/2027, à l’heure de Paris. Chaqu
 | SARL Boutique Lemoine | SIREN 007 141 930, code 47.71Y | A2-cabinet-code |
 | SARL Atelier Roche | SIREN 009 712 415, cessée le 30/06/2027 | A2-siren-ferme |
 | Entrepreneur individuel (diffusion partielle) | SIREN 005 739 255, Rennes, code 74.14Y | A2-diffusion-partielle, L1-lien-diffusion-partielle |
-| Dr A. K. (cabinet médical) | SIREN 003 344 553, établissement …00015, code 86.21Y | L1-lien-avertissement |
+| EI A. K. (cours de musique) | SIREN 003 344 553, établissement …00015, code 85.52Y | L1-lien-avertissement |
 | SIREN inconnu | SIREN 002 772 424 (valide, absent du répertoire) | A2-siren-inconnu |
 | SARL Garage Lambert | SIREN 009 324 625 ; propriétaire J. Lambert ; code qui expire le 05/12/2027 | V4, V5, X1 |
 | SAS Librairie Vasseur | SIREN 009 214 891 ; propriétaire M. Vasseur ; second courrier déjà parti | V6 à V8 |
@@ -761,6 +761,6 @@ Des choix de produit, chacun avec ma proposition.
 - Données fixes · code d’activité 74.10Z → 74.14Y (1 page).
 - Données fixes · code d’activité 74.10Z · Activités spécialisées de design → 74.14Y · Autres activités spécialisées de design (3 pages).
 - Données fixes · code d’activité 86.21Z → 86.21Y (3 pages).
-- Données fixes · code d’activité 86.21Z · Activité des médecins généralistes → 86.21Y · Activités de médecine générale (1 page).
+- Données fixes · code d’activité 85.52Y · Enseignement culturel (1 page).
 - Gardé volontairement · le code 69.20Z (NAF rév. 2) reste dans 1 page, parce qu’elle montre exprès un code NAF rév. 2 (le répertoire en donne encore un, ou la règle cite « 69.20Y ou 69.20Z ») : A2-cabinet-code.
 - Images · 8 pages recapturées sur 8 modifiées (32 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : A2-cabinet-code, A2-diffusion-partielle, A2-inscription-siren, A2-siren-ferme, L1-lien-aucun-etablissement, L1-lien-avertissement, L1-lien-diffusion-partielle, L1-lien-etablissements.

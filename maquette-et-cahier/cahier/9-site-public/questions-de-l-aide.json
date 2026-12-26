@@ -79,7 +79,7 @@
    "q": "PILIQI convient-il à mon entreprise ?",
    "r": [
     "Oui si elle a un SIREN : société, entreprise individuelle, micro-entreprise, profession libérale ou association assujettie à la TVA. Vous cochez vos activités, et PILIQI ouvre ce qui leur sert.",
-    "Trois cas ne s’inscrivent pas : une commune ou un établissement public administratif, un assujetti unique à la TVA (un groupe déclaré ensemble), et une entreprise de Nouvelle-Calédonie, de Polynésie française ou de Wallis-et-Futuna."
+    "Quatre cas ne s’inscrivent pas : un métier de la santé (médecin, infirmier, pharmacie, opticien…), dont les données demandent un hébergeur certifié ; une commune ou un établissement public administratif ; un assujetti unique à la TVA (un groupe déclaré ensemble) ; une entreprise de Nouvelle-Calédonie, de Polynésie française ou de Wallis-et-Futuna."
    ],
    "pas": [],
    "mots": [
@@ -95,12 +95,20 @@
     "restaurant",
     "hôtel",
     "boutique",
-    "garage"
+    "garage",
+    "santé",
+    "médecin",
+    "kiné",
+    "infirmier",
+    "dentiste",
+    "pharmacie",
+    "opticien"
    ],
    "regles": [
     "SOC65",
     "INS21",
     "INS22",
+    "INS94",
     "SOC53"
    ],
    "lien": {
@@ -139,7 +147,7 @@
    "rubrique": "decouvrir",
    "q": "Que ne fait pas PILIQI ?",
    "r": [
-    "Il ne calcule pas les bulletins de paie, ne commande pas votre terminal de paiement, ne réserve ni tables ni chambres, ne fait pas de métré et ne remplace pas un logiciel de feuilles de soins.",
+    "Il ne calcule pas les bulletins de paie, ne commande pas votre terminal de paiement, ne réserve ni tables ni chambres et ne fait pas de métré.",
     "Le site dit les limites de chaque activité, avant de vous inscrire."
    ],
    "pas": [],
@@ -149,15 +157,12 @@
     "salaire",
     "planning",
     "réservation",
-    "SESAM",
-    "Vitale",
     "manque"
    ],
    "regles": [
     "MIS19",
     "PAI33",
-    "ACT46",
-    "ACT47"
+    "ACT46"
    ],
    "lien": {
     "href": "SP2-ce-que-fait-piliqi.html#limites",
@@ -651,7 +656,7 @@
    "rubrique": "abonnement",
    "q": "Comment se paie l’abonnement ?",
    "r": [
-    "Par carte ou par prélèvement, enregistrés chez Stripe, notre prestataire d’encaissement. Une facture due peut aussi se régler par virement. PILIQI ne garde ni votre IBAN entier ni votre numéro de carte."
+    "Par carte ou par prélèvement, enregistrés chez Stripe, notre prestataire d’encaissement. Après votre premier mois, la facture du mois écoulé part le 1er et se paie le 15 ; à l’année, vous payez d’avance. Une facture due peut aussi se régler par virement. PILIQI ne garde ni votre IBAN entier ni votre numéro de carte."
    ],
    "pas": [],
    "mots": [
@@ -693,7 +698,7 @@
    "id": "micro-entrepreneur",
    "rubrique": "abonnement",
    "q": "Je suis micro-entrepreneur : que me faut-il ?",
-   "html": "<p>Le forfait tient déjà votre livre des recettes et, si vous vendez des marchandises, votre registre des achats. « Comptabilité » ne vous est pas proposée : au régime micro, la loi vous en dispense. En franchise en base, « TVA en temps réel » non plus : vos ventes sont sans TVA. Si un achat ou un service vous oblige à en déclarer, vous le faites vous-même, hors de PILIQI.</p>",
+   "html": "<p>Le forfait tient déjà votre livre des recettes et, quand la loi vous le demande, votre registre des achats. « Comptabilité » ne vous est pas proposée : au régime micro, la loi vous en dispense. En franchise en base, « TVA en temps réel » non plus : vos ventes sont sans TVA. Si un achat ou un service vous oblige à en déclarer, vous le faites vous-même, hors de PILIQI.</p>",
    "regles": [
     "RMR12",
     "EAF63",
@@ -911,7 +916,7 @@
    "id": "acces-perdu",
    "rubrique": "acces",
    "q": "J’ai perdu l’accès à mon compte de propriétaire",
-   "html": "<p>Vous n’avez plus ni votre adresse e-mail ni votre double authentification ? L’éditeur vous rend l’accès par un courrier recommandé au siège de votre société.</p>",
+   "html": "<p>Vous n’avez plus ni votre adresse e-mail ni votre double authentification ? L’éditeur vous rend l’accès par un courrier recommandé au siège de votre société.</p><p><a href=\"../images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html\">Faire la demande</a></p>",
    "regles": [
     "ADM48",
     "INS59"
@@ -1536,7 +1541,7 @@
    "q": "Dois-je déclarer mes ventes aux particuliers ?",
    "r": [
     "Oui, par l’e-reporting : la déclaration de ce qui n’est pas une facture électronique. Une fois votre société connectée, PILIQI transmet de lui-même les ventes de chaque journée et les paiements de vos services.",
-    "Restent à part certaines activités exonérées, comme les soins, et les établissements de Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon."
+    "Restent à part certaines activités exonérées, comme l’enseignement, et les établissements de Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon."
    ],
    "pas": [],
    "mots": [
@@ -1596,7 +1601,7 @@
    "rubrique": "electronique",
    "q": "Puis-je facturer une mairie ou un hôpital ?",
    "r": [
-    "Oui, avec le code service et le numéro d’engagement si vous les avez. Tant que la plateforme agréée ne transmet pas cette facture, vous la déposez vous-même sur Chorus Pro, le portail des factures publiques : PILIQI vous le dit au moment de l’émettre."
+    "Oui, avec le code service et le numéro d’engagement si vous les avez. Vous déposez vous-même cette facture sur Chorus Pro, le portail des factures publiques : PILIQI vous le dit au moment de l’émettre."
    ],
    "pas": [],
    "mots": [

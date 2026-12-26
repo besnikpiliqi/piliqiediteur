@@ -26,7 +26,7 @@ Celles du module 2 (jour d’ancrage : 03/12/2027), plus :
 
 | Donnée | Valeur | Écrans |
 |---|---|---|
-| SIRET du Dr A. K. | 003 344 553 00015 (valide ; le SIRET montré à tort était celui de la Brasserie du Quai) | L1-lien-avertissement-v2 |
+| SIRET de l’EI A. K. | 003 344 553 00015 (valide ; le SIRET montré à tort était celui de la Brasserie du Quai) | L1-lien-avertissement-v2 |
 | Gérant du Garage Lambert | Jean Lambert, 27 rue des Charrons, 44000 Nantes (SIREN 009 324 625) | V5-nouveau-courrier-v2 |
 | Entrepreneur individuel en diffusion partielle | Nadia Perret, Rennes, SIREN 005 739 255, SIRET 005 739 255 00015 (valides) | V2 et V5 « diffusion partielle » |
 | Version des conditions | version du 01/09/2027, acceptée le 12/10/2027 par C. Ferrand ; nouvelle version du 03/12/2027 ; version précédente du 15/03/2027 | C6, N11, P1-v2 |
@@ -56,7 +56,7 @@ Celles du module 2 (jour d’ancrage : 03/12/2027), plus :
 
 | Écran | Marque | Références | Ce qu’il montre |
 |---|---|---|---|
-| `L1-lien-avertissement-v2` · Lien avec un SIREN · avertissement (v2) | Correction proposée | C16, E21 | Le SIRET de l’établissement du Dr A. K. n’était pas celui de son SIREN : il est pris sur 003 344 553 (clé de Luhn valide). |
+| `L1-lien-avertissement-v2` · Lien avec un SIREN · avertissement (v2) | Correction proposée | C16, E21 | Le SIRET de l’établissement de l’EI A. K. n’était pas celui de son SIREN : il est pris sur 003 344 553 (clé de Luhn valide). |
 | `L1-lien-diffusion-partielle-v2` · Lien avec un SIREN · diffusion partielle (v2) | Correction proposée | E12, Q11 | Le texte disait que le courrier part à l’adresse du représentant légal, ce qui contredit la règle « adresse officielle du siège ». |
 | `L3-lien-adresse-introuvable` · Confirmez votre inscription · courrier impossible | Nouvel écran | M28, N7, Q11 | Écran ou e-mail nouveau de la partie 2. |
 | `V1-premieres-etapes-v2` · Premières étapes (v2) | Ajout | Q1 | Une première étape « Mettre en service la double authentification » s’ajoute. |
@@ -311,5 +311,5 @@ Aucun. Les écrans « Postes reconnus », « Vérification du cabinet », « Com
 
 - Données fixes · code d’activité 74.10Z · Activités spécialisées de design → 74.14Y · Autres activités spécialisées de design (2 pages).
 - Données fixes · code d’activité 86.21Z → 86.21Y (1 page).
-- Données fixes · code d’activité 86.21Z · Activité des médecins généralistes → 86.21Y · Activités de médecine générale (1 page).
+- Données fixes · code d’activité 85.52Y · Enseignement culturel (1 page).
 - Images · 3 pages recapturées sur 3 modifiées (12 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : A2-diffusion-partielle-v2, L1-lien-avertissement-v2, L1-lien-diffusion-partielle-v2.

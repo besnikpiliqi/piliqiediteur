@@ -61,7 +61,7 @@ Chaque phrase est prête pour la page. Elle ne dit que ce que les règles tienne
 - « La propriété de votre société se transmet à un administrateur, qui l'accepte ou la refuse ; si elle est refusée, rien ne change et vous en êtes prévenu. »
   - Règle : « Comptes et équipe » (« Transmission de la propriété »).
 - « Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway. »
-  - Règle : « Outillage » (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes ») et (« Le site public le dit pour rassurer les sociétés »). La phrase va sur la page « Sécurité et données » et sur l'accueil (idées 99 et 100 de `idees-des-pages.md`).
+  - Règle : « Outillage » (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes ») et (« Le site public le dit pour rassurer les sociétés »). La phrase va sur la page « Sécurité et données » et sur l'accueil.
 
 **Conditionnelles**
 

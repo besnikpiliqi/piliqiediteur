@@ -30,7 +30,7 @@ Ouvrir `index.html`. 56 pages, chacune en clair et en sombre, à 1 280 px et à 
 
 - Contradictions C14.1 à C14.6 : aucune ne change un écran au-delà de ce qui est déjà dessiné, donc pas de page.
 - « Sans le report du crédit de TVA » côté expert-comptable, et expert-comptable à établissements partiels : la société choisie n'a qu'un établissement ; le cas est dessiné côté cabinet (Mobile Express, deux établissements sur trois : R14.2 et N14.4).
-- F14.12 (onglet Charges d'un client à l'impôt sur le revenu, Dr A. K.) : ce client n'a qu'une demande de lien dans les données de la partie 13 ; pas d'image.
+- F14.12 (onglet Charges d'un client à l'impôt sur le revenu, EI A. K.) : ce client n'a qu'une demande de lien dans les données de la partie 13 ; pas d'image.
 - Listes longues : seules les premières lignes d'une page de 50 sont dessinées, les totaux sont ceux du mois entier.
 - Menu de l'expert-comptable : visible à 1 280 px sur chaque page de son espace ; à 390 px il reste derrière le bouton de menu, comme dans la maquette actuelle.
 - Sans objet ici (parties 16 à 18) : page CA3, mission, vigilance, reste de l'onglet « TVA » du dossier, la phrase « Ce que voit votre expert-comptable » de 099 et 103.

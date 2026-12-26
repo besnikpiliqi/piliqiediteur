@@ -25,7 +25,7 @@ autorisations_affectations	autorisations_affectations_20_cases_de_l_activite	ref
 autorisations_cabinet	autorisations_cabinet_20_lien_en_cours	refuse de cocher ou de décocher hors d'un lien actif ou d'une déclaration en cours, relu sous verrou
 autorisations_cabinet	autorisations_cabinet_20_banque_de_tous	refuse le partage « banque en lecture seule » quand le lien n'ouvre pas tous les établissements
 autorisations_societe	autorisations_societe_20_administrateur_seul	refuse une autorisation de société à un compte qui n'est pas administrateur
-autorisations_societe	autorisations_societe_20_acces_a_tous	refuse « Paramètres de la société » à un administrateur qui n'a pas l'accès à tous les établissements
+autorisations_societe	autorisations_societe_20_acces_a_tous	refuse « Paramètres de la société » et « Tenir la comptabilité » à un administrateur qui n'a pas l'accès à tous les établissements
 avoirs	avoirs_20_totaux_des_lignes	en fin de transaction, refuse un avoir sans aucune ligne ou dont un total n'est pas la somme de ses lignes
 avoirs	avoirs_20_annulation_entiere	en fin de transaction, refuse une annulation qui ne rend pas toutes les lignes du document annulé, hors les acomptes déduits, ou un avoir interne sans la facture qui le refait
 avoirs	avoirs_20_bon_du_client_comptoir	refuse un code de contrôle à un autre client que le client comptoir, et un avoir au client comptoir qui garde un crédit sans code, hors une annulation et une régularisation

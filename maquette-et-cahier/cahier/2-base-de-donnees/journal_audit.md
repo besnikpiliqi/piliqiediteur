@@ -12,7 +12,7 @@
 
 | Colonne | Type | Nul | Défaut | Sens |
 |---|---|---|---|---|
-| categorie | liste(operations, acces, connexions, verification) | non | — | opérations et réglages ; comptes, rôles et accès ; connexions ; vérification de la société et acceptations des conditions générales |
+| categorie | liste(operations, acces, connexions, verification) | non | — | opérations et réglages ; comptes, rôles et accès ; connexions ; vérification de la société et acceptations des conditions générales ; l'écran montre « Facture électronique » pour une opération de la plateforme agréée et « Accès de l'éditeur » pour une entrée d'origine `editeur` |
 | sequence | grand(1,9223372036854775807) | non | — | rang de l'entrée dans sa chaîne |
 | origine | liste(compte, editeur, systeme, autre_societe, lien) | non | — | un compte de la société ou de son cabinet, l'éditeur, une tâche de PILIQI, l'autre société d'un lien, ou une personne sans compte par un lien reçu |
 | auteur_libelle | texte(1,300) | oui | — | auteur tel qu'il s'affiche : nom à cet instant, suivi de son cabinet, ou « L'éditeur » ; vide une fois l'entrée vidée |

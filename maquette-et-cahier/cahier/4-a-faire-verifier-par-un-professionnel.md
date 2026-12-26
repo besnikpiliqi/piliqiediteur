@@ -896,7 +896,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Toute entreprise doit pouvoir recevoir des factures électroniques depuis le 01/09/2026, même celle qui ne fait que des opérations exonérées (un médecin, un ostéopathe).
+- Toute entreprise doit pouvoir recevoir des factures électroniques depuis le 01/09/2026, même celle qui ne fait que des opérations exonérées (un professeur qui donne des cours).
 - Les grandes entreprises et les ETI émettent depuis le 01/09/2026 ; les PME, TPE et micro-entreprises au plus tard le 01/09/2027.
 - Une opération exonérée par les articles 261 à 261 E du CGI sort de la facture électronique et de l'e-reporting.
 
@@ -906,7 +906,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Une ligne exonérée par un motif de ces articles ne part ni en facture électronique ni en e-reporting, et reste dans la caisse, les clôtures et les relevés. L'export et la livraison intracommunautaire, exonérés par d'autres articles, partent comme aujourd'hui.
 3. Les quatre mentions nouvelles du 01/09/2026 valent pour tous : SIREN du client professionnel, adresse de livraison si elle diffère, nature des opérations (biens, services ou les deux), option pour les débits.
 4. Un franchisé transmet son e-reporting tous les deux mois. Les données de paiement ne se transmettent que pour la TVA exigible à l'encaissement (services), jamais pour les débits ni l'autoliquidation.
-5. Exemple : un kinésithérapeute vend 40 séances exonérées de 50,00 € et 3 paires de semelles taxées à 20 % de 60,00 € TTC. Les séances ne partent pas ; les semelles vendues à des particuliers (180,00 € TTC, TVA 30,00 €) partent dans l'e-reporting.
+5. Exemple : un professeur de musique vend 40 cours exonérés de 50,00 € et 3 métronomes taxés à 20 % de 60,00 € TTC. Les cours ne partent pas ; les métronomes vendus à des particuliers (180,00 € TTC, TVA 30,00 €) partent dans l'e-reporting.
 6. Règles : « Facture électronique (SUPER PDP) », « Prix et TVA des ventes » (« Ventes exonérées et franchise »), « Caisse et clôtures ».
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -1120,7 +1120,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce sur quoi repose la décision, aussi :** « BOI-LETTRE-000280 et BOI-TVA-LIQ-30-20-90-40 (versions du 09/09/2026) : lus le 10/12/2026. Code des assurances, L. 241-1, L. 241-2, L. 243-2, A. 243-2 et A. 243-3 : lus le 10/12/2026 (codes.droit.org, édition du 20/08/2026). Loi n° 71-584 du 16/07/1971, art. 1 à 3 : lus dans le texte définitif adopté le 30/06/1971 (senat.fr) ; le maître de l'ouvrage consigne la retenue, sauf caution, et les sommes consignées sont versées à l'entrepreneur un an après la réception, sauf opposition motivée notifiée à la caution ou au consignataire. Fiche 390-13 de la Caisse des dépôts. »
 - **Questions au professionnel, aussi :** « Réponse lue à la deuxième question : l'attestation d'assurance décennale se joint aux devis et aux factures des travaux soumis (code des assurances, L. 243-2) ; les mentions restent sur tout document d'un établissement « Chantiers ». » ; « Le point 3 fait encaisser la retenue un an après la réception « sauf caution bancaire ou consignation » ; la loi libère aussi la somme consignée un an après la réception, par le consignataire : la lecture retenue (une retenue consignée s'encaisse à son échéance, avec le payeur « Consignataire ») est-elle juste ? »
 
-## D7 · Ventes exonérées : santé, enseignement, location de logement, organismes sans but lucratif
+## D7 · Ventes exonérées : enseignement, location de logement, organismes sans but lucratif
 
 **Question.** Comment une ligne exonérée de TVA se saisit-elle, et que devient-elle dans les documents ?
 
@@ -1134,23 +1134,21 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Le motif s'imprime sur le ticket ou la facture, par exemple « Exonération de TVA, article L. 213-98 du CIBS ». Une ligne exonérée n'a pas de TVA : son HT est son TTC.
-2. Premiers motifs : soins à finalité thérapeutique des professions de santé, ostéopathes, chiropracteurs, psychologues, psychothérapeutes et psychanalystes (L. 213-98) ; prothèses dentaires (L. 213-100) ; enseignement scolaire, supérieur et organismes listés (L. 213-87 à L. 213-89) ; location d'un logement, hors hébergement (L. 231-21). Les autres (formation professionnelle continue, organismes sans but lucratif, assurance, opérations bancaires) s'ajoutent, chacun relu dans le CIBS. Chaque motif porte sa mention, sa date de début et, le cas échéant, de fin. La société déclare un motif à une date d'effet et le retire à une date qui n'est jamais avant le dernier document qui le porte ; elle peut le redéclarer ensuite. Le régime « activité exonérée » ne se choisit qu'avec au moins un motif déclaré.
-3. Les professionnels de santé gardent leur logiciel agréé SESAM-Vitale pour les feuilles de soins électroniques et le tiers payant. PILIQI rapproche à la banque les recettes de l'Assurance maladie et leur sert pour le reste : réception des factures électroniques, charges, ventes au patient hors tiers payant, ventes taxées, cabinet.
+1. Le motif s'imprime sur le ticket ou la facture, par exemple « Exonération de TVA, articles L. 213-87 à L. 213-89 du CIBS ». Une ligne exonérée n'a pas de TVA : son HT est son TTC.
+2. Premiers motifs : enseignement scolaire, supérieur et organismes listés (L. 213-87 à L. 213-89) ; location d'un logement, hors hébergement (L. 231-21). Les autres (formation professionnelle continue, organismes sans but lucratif, assurance, opérations bancaires) s'ajoutent, chacun relu dans le CIBS. Chaque motif porte sa mention, sa date de début et, le cas échéant, de fin. La société déclare un motif à une date d'effet et le retire à une date qui n'est jamais avant le dernier document qui le porte ; elle peut le redéclarer ensuite. Le régime « activité exonérée » ne se choisit qu'avec au moins un motif déclaré.
+3. Les métiers de la santé ne s'inscrivent pas dans PILIQI (R351) : aucun motif d'exonération des soins ni des prothèses n'existe.
 4. Règles : « Prix et TVA des ventes » (« Ventes exonérées et franchise »), « Société et établissements » (« Limites connues »), « Facture électronique (SUPER PDP) ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- CIBS L. 213-98 (ancien CGI 261, 4, 1°, sauf biologie et prothèses) ; L. 213-100 (prothèses dentaires) ; L. 213-87 à L. 213-89 (ancien CGI 261, 4, 4°) ; L. 231-21 (ancien CGI 261 D, 4°).
+- CIBS L. 213-87 à L. 213-89 (ancien CGI 261, 4, 4°) ; L. 231-21 (ancien CGI 261 D, 4°).
 - FAQ de la facturation électronique, question 1.2 (voir D2).
-- À relire : la note ou la facture qu'un professionnel de santé doit remettre au patient (seuil, contenu) relève du code de la santé publique ; PILIQI la produit comme une facture exonérée.
 
 - Les quatre motifs à ajouter ont leurs anciens articles sûrs : formation professionnelle continue (CGI 261, 4, 4°, a), organismes sans but lucratif (261, 7, 1°), assurance (261 C, 2°), opérations bancaires et financières (261 C, 1°). Leurs articles du CIBS ne sont pas confirmés : les tables de concordance sont sur Légifrance, qui refuse la lecture (09/12/2026). Ils s'ajoutent au référentiel quand ils sont relus.
 
 **Questions au professionnel**
 
 - Quels motifs d'exonération faut-il ajouter, et avec quel article du CIBS ?
-- La note remise au patient par un professionnel de santé a-t-elle un contenu imposé ?
 
 **État.** Réponse d'un professionnel : en attente.
 
@@ -4487,7 +4485,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Avant tout contrat, le professionnel donne, en l'absence d'exécution immédiate, la date ou le délai auquel il s'engage à livrer ou à exécuter (code de la consommation, L. 111-1, 3°) ; sans date convenue, il livre au plus tard trente jours après la conclusion (L. 216-1).
 - Il communique les coordonnées du ou des médiateurs dont il relève, et l'adresse de leur site, sur son site internet, ses conditions générales ou ses bons de commande, ou, à défaut, par tout autre moyen approprié (L. 616-1, R. 616-1) : un devis accepté vaut bon de commande.
 - Le prestataire qui n'a pas fixé son prix d'avance donne au client qui le demande le prix, la méthode de calcul qui permet de le vérifier, ou un devis suffisamment détaillé (R. 111-3, 1°).
-- Des arrêtés imposent un devis et ses mentions dans certains métiers : déménagement (arrêté du 27/04/2010), services à la personne (arrêté du 17/03/2015, au-delà de 100 € TTC par mois ou sur demande), location de voiture, obsèques (devis type), perte d'autonomie, audioprothèse, optique, soins dentaires, chirurgie esthétique, dépannage à domicile (arrêté du 24/01/2017, déjà dans les règles).
+- Des arrêtés imposent un devis et ses mentions dans certains métiers : déménagement (arrêté du 27/04/2010), services à la personne (arrêté du 17/03/2015, au-delà de 100 € TTC par mois ou sur demande), location de voiture, obsèques (devis type), dépannage à domicile (arrêté du 24/01/2017, déjà dans les règles).
 
 **Ce que PILIQI fait**
 
@@ -5807,7 +5805,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Avoir : en sens inverse ; geste commercial sans retour en `709`.
 3. Paiement : `530`, `5112`, `5115`, `5116`, `5117` ou `5118` selon le mode, contre `411` ; crédit d'avoir utilisé, `411` contre `411`.
 4. Clôture du jour, au journal de caisse de l'établissement : les tickets du jour, par compte de nature, par territoire et taux de TVA, par mode d'encaissement, avec les avoirs et les crédits d'avoir ; jamais un remboursement noté, qui a sa propre écriture.
-5. Acompte : `4191` ; dépôt de garantie : `1651`, gardé pour un dommage en `758`, gardé pour régler une facture contre `411`.
+5. Acompte : `4191` pour son TTC, sa TVA à l'encaissement en `44588` contre `44571…` ; dépôt de garantie : `1651`, gardé pour un dommage en `758`, gardé pour régler une facture contre `411`.
 6. Achat : `607`, `44566`, `401` ; avoir fournisseur, l'inverse ; autoliquidation `4452` ou `44573`. Charge : le compte de son type, `44566`, `401` ou `4216`. Déclaration de TVA : écriture de liquidation au journal `TV`, écart d'arrondi en `658` ou `758`.
 7. Journaux : `VT`, `AC`, `CA-ESP`, `CA-CB`, `CA-CHQ`, `CA-VIR`, `CA-TR`, `CA-DG`, `CA-EL` suffixés de l'établissement ; `CH`, `BQ01`…, `TV`, `OD`, `IN`, `AN` pour la société.
 8. Règles : « Comptabilité de la société » (« Écritures générées », « Comptes de PILIQI »).
@@ -7752,7 +7750,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Décision de Claude (13/12/2026).**
 - Non : c'est un outil du cabinet pour préparer la déclaration de résultats ; il classe les lignes de la banque, chaque classement proposé par PILIQI et validé par un rôle qui valide, jamais fait seul.
 - La page le dit : « Ce relevé ne remplace pas votre livre-journal des recettes et des dépenses : il ne dit ni l'identité de chaque client ni la forme de chaque versement. »
-- PILIQI n'y reçoit jamais l'identité d'un patient ni d'un client du professionnel ; le livre-journal reste celui du professionnel.
+- PILIQI n'y reçoit jamais l'identité d'un client du professionnel ; le livre-journal reste celui du professionnel.
 - Le document des immobilisations et des amortissements se garde dans le dossier, avec ses pièces.
 - Le FEC du dossier ne se bâtit jamais sur cette page (R246).
 
@@ -7805,7 +7803,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Questions au professionnel**
 
-- Pour un professionnel de santé en comptabilité de trésorerie, laisser `IdClient` à blanc, faute de tenir l'identité des patients dans PILIQI, convient-il, ou le FEC doit-il venir du logiciel où il tient son livre-journal ?
+- Pour un professionnel en comptabilité de trésorerie, laisser `IdClient` à blanc, faute de tenir l'identité de ses clients dans PILIQI, convient-il, ou le FEC doit-il venir du logiciel où il tient son livre-journal ?
 
 **État.** Réponse d'un professionnel : en attente.
 
@@ -9514,37 +9512,33 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Réponse d'un professionnel : en attente.
 
-## R351 · Les professions de santé : PILIQI ne reçoit jamais l'identité d'un patient
+## R351 · Les métiers de la santé ne s'inscrivent pas dans PILIQI
 
-**Question.** Un établissement qui vend des soins garde-t-il dans PILIQI le nom de ses patients (Q21.5 de `etudes/partie-21.md`) ?
+**Question.** Une entreprise de la santé peut-elle tenir ses ventes et ses comptes dans PILIQI, qui n'est pas un hébergeur certifié de données de santé ?
 
-**Décision de Claude (13/12/2026).**
-- PILIQI ne reçoit jamais l'identité d'un patient.
-- Une vente exonérée pour des soins à finalité thérapeutique ne porte jamais la fiche d'un client particulier.
-- L'aide dit que la note d'honoraires nominative se fait dans le logiciel de soins.
-- Q21.5 de `etudes/partie-21.md`, option recommandée.
+**Décision de l'éditeur.** Non : aucun métier de la santé ne s'inscrit.
 
 **Pourquoi**
 
-- Une facture de soins nominative peut révéler une prise en charge, donc une donnée de santé (RGPD, art. 9).
-- Héberger des données de santé pour le compte d'un tiers demande un hébergeur certifié (CSP, L. 1111-8) ; PILIQI ne l'est pas.
-- Les règles le disent déjà du relevé des recettes d'un BNC (« Production comptable du cabinet ») et laissent les feuilles de soins au logiciel agréé SESAM-Vitale (« Société et établissements »).
+- La liste des personnes venues recevoir un soin est déjà une donnée de santé (RGPD, art. 9).
+- Héberger des données de santé pour le compte d'un autre demande un hébergeur certifié (CSP, L. 1111-8) ; PILIQI ne l'est pas.
 
 **Ce que PILIQI fait**
 
-1. Dans un établissement qui vend des soins, un document dont une ligne porte le motif d'exonération des soins refuse la fiche d'un client particulier, par une alerte claire, en français ; la vente se fait sans fiche nominative.
-2. L'aide de la fiche d'un client et de « Créer Facture » le dit.
-3. Règles : « Données personnelles » (« Données protégées »), « Prix et TVA des ventes » (motifs d'exonération).
+1. Il lit le code d'activité du SIREN au répertoire Sirene ; un code de la liste (INS95) arrête l'inscription avant que rien ne soit créé, avec un message clair.
+2. Le même refus vaut pour l'invitation d'un cabinet et pour un établissement ajouté (INS96).
+3. Une entreprise de la santé reste permise comme client ou comme fournisseur d'une société.
+4. Règles : INS94 à INS96, DPE46.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - RGPD, art. 9, § 1 : relu mot pour mot le 13/12/2026 sur cnil.fr (texte du règlement, chapitre II) : « des données concernant la santé ».
-- CSP, L. 1111-8 ; référentiel de certification HDS v2.0 (arrêté du 26/04/2024, JO du 16/05/2024), les hébergeurs déjà certifiés ayant jusqu'au 16/05/2026 pour s'y conformer ; une v2.1 en préparation (ANS, 07/10/2026) : lus le 13/12/2026 par recherche ; l'adoption de la v2.1 est à confirmer.
+- CSP, L. 1111-8 ; référentiel de certification HDS v2.0 (arrêté du 26/04/2024, JO du 16/05/2024).
+- Correspondance des codes : tables de l'INSEE, de la NAF rév. 2 à la NAF 2025.
 
 **Questions au professionnel**
 
-- Une note d'honoraires qui ne décrit aucun acte révèle-t-elle encore une donnée de santé ?
-- Un praticien peut-il facturer dans PILIQI un soin à une personne morale (employeur, organisme) qui nomme le patient ?
+- La liste des codes d'activité refusés (INS95) est-elle complète, et l'un d'eux est-il de trop ?
 
 **État.** Réponse d'un professionnel : en attente.
 
@@ -11236,7 +11230,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R242 | Rapprochement bancaire et lettrage | Pratiques, pas obligations ; état de rapprochement par relevé, arrêté et expliqué ; lettrage en table à part, ajout seul, automatique pour les paiements reliés ; FEC `EcritureLet`, `DateLet` ; la clôture avertit et demande une confirmation écrite | « Comptabilité de la société », « Développement », « Paiements et avoirs, demandes répétées », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
 | R243 | Facture reçue de matières premières | Importée en charge, types `601` et `602` ; jamais de produit ni de stock ; stock de clôture par écriture d'inventaire (`31`/`6031`, `32`/`6032`) | « Facture électronique (SUPER PDP) », « Achats et stock », « Charges et TVA », « Comptabilité de la société » | Réponse en attente |
 | R244 | Brouillard, équilibre, validation | Brouillard libre ; validation : deux lignes, équilibre au centime, comptes valides, auxiliaires, pièce, période ouverte ; brouillard d'un autre par qui peut valider | « Comptabilité de la société », « Production comptable du cabinet » | Réponse en attente |
-| R245 | « Recettes et dépenses » d'un dossier BNC | Outil du cabinet, jamais le livre-journal de l'art. 99 ; classements proposés ; aucune identité de patient ; jamais la source du FEC | « Production comptable du cabinet » | Réponse en attente |
+| R245 | « Recettes et dépenses » d'un dossier BNC | Outil du cabinet, jamais le livre-journal de l'art. 99 ; classements proposés ; aucune identité d'un client du professionnel ; jamais la source du FEC | « Production comptable du cabinet » | Réponse en attente |
 | R246 | FEC d'un dossier du cabinet | Tableau de l'A. 47 A-1 selon le client : dix-huit champs, ou vingt et un (bénéfices agricoles) et vingt-deux (bénéfices non commerciaux) en comptabilité de trésorerie ; date et mode du règlement toujours remplis | « Production comptable du cabinet » | Réponse en attente |
 | R247 | Compte de nature des ventes | `701` articles fabriqués ou préparés, `704` services d'un établissement « Chantiers », `706` autres services, `707` marchandises | « Comptabilité de la société » | Réponse en attente |
 | R248 | Mois d'un dossier du cabinet | Figés pour toujours, comme ceux de la société ; aucune clôture provisoire ; verrou de travail réversible avant | « Production comptable du cabinet » | Réponse en attente |
@@ -11283,7 +11277,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R348 | Départ d'une société | « Résiliée · conservation légale », instruction du propriétaire, ligne de la société et de ses établissements gardée, attestation de départ | « Données personnelles », « Caisse et clôtures », « Outillage » | Réponse en attente |
 | R349 | « Rémunérations » de l'administrateur d'une sélection | Ouverte à l'administrateur d'une sélection qui a « Paie », seule page des finances, pour ses établissements employeurs ; ni « Mon cabinet » ni les échanges « Paie » | « Comptes et équipe », « Échanges entre le comptable et la société » | Réponse en attente |
 | R350 | Au bout des dix ans | Effacement d'un exercice clos depuis dix ans, sur l'accord du propriétaire, proposé dans l'« À faire » | « Données personnelles », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Vendeurs et tableau de bord », « Développement » | Réponse en attente |
-| R351 | Identité des patients | Jamais reçue : une vente exonérée pour des soins ne porte jamais la fiche d'un client particulier | « Données personnelles » | Réponse en attente |
+| R351 | Métiers de la santé | Refusés à l'inscription, à l'invitation d'un cabinet et à la création d'un établissement, d'après le code d'activité | INS94 à INS96, DPE46 | Réponse en attente |
 | R352 | Délégué à la protection des données | Désigné par l'éditeur, nommé dans la politique de confidentialité et au registre | « Données personnelles » | Réponse en attente |
 | R380 | Hors des services de paiement | L'argent au compte de l'établissement ; ordre et consentement sur la page du prestataire ; ni initiation, ni lecture de comptes, ni carte ; aucun agent | « Intégrations et paiement en ligne », « Paiements et avoirs, demandes répétées » | Réponse en attente |
 | R381 | Lien de paiement | Facture émise au restant dû positif ; un lien ouvert par facture, un an ; restant dû fixé au passage pour une heure ; enregistré à la confirmation ; attente et refus sans paiement ; uuid public et empreinte, sans unicité ; huitième jour après un devis signé hors de l'établissement | « Intégrations et paiement en ligne », « Paiements et avoirs, demandes répétées », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |

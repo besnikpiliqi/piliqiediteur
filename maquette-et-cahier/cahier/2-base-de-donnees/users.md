@@ -25,18 +25,18 @@
 | gestionnaire_paie | booléen | non | false | gestionnaire de paie de ce dossier, en plus ou seul |
 | juriste | booléen | non | false | juriste de ce dossier, en plus ou seul |
 | nom | texte(1,255) | non | — | nom de la personne |
-| email | texte(3,255) | oui | — | adresse de connexion du propriétaire, adresse professionnelle d'un expert-comptable, simple contact pour tout autre compte |
+| email | texte(3,255) | oui | — | adresse de connexion du propriétaire, adresse professionnelle du comptable déclaré, simple contact pour tout autre compte, un membre de son cabinet compris |
 | email_verified_at | instant | oui | — | confirmation de cette adresse par un lien ; sans elle, l'adresse du propriétaire n'est pas une adresse de connexion |
 | adresse_changee_le | instant | oui | — | dernière confirmation d'une nouvelle adresse de connexion ; « Mot de passe oublié » n'y envoie rien pendant 72 heures |
 | nouvelle_adresse | texte(3,255) | oui | — | adresse qui attend sa confirmation |
 | nouvelle_adresse_jeton_hache | texte(64,64) | oui | — | secret : empreinte SHA-256 du lien de confirmation, comparée en temps constant, sans unicité |
 | nouvelle_adresse_expire_le | instant | oui | — | fin de ce lien, 24 heures après son envoi |
-| password | texte(1,255) | oui | — | secret : empreinte argon2id du mot de passe ; vide tant que l'expert-comptable, ou le compte nouveau d'un transfert forcé, n'a pas choisi le sien, et pour un compte retiré |
+| password | texte(1,255) | oui | — | secret : empreinte argon2id du mot de passe ; vide tant que le comptable déclaré, ou le compte nouveau d'un transfert forcé, n'a pas choisi le sien, et pour un compte retiré |
 | mot_de_passe_est_l_identifiant | booléen | non | false | le mot de passe est encore l'identifiant : il n'ouvre qu'une connexion, depuis un poste reconnu |
 | mot_de_passe_choisi_le | instant | oui | — | dernier choix d'un mot de passe par la personne |
 | mot_de_passe_a_changer | booléen | non | false | l'éditeur le tient pour compromis : la personne en choisit un autre à sa connexion suivante |
 | lien_mot_de_passe_hache | texte(64,64) | oui | — | secret : empreinte SHA-256 du lien qui fait choisir un mot de passe, comparée en temps constant, sans unicité |
-| lien_mot_de_passe_expire_le | instant | oui | — | fin de ce lien : 7 jours pour un expert-comptable et pour le compte nouveau d'un transfert forcé, 60 minutes pour « Mot de passe oublié » |
+| lien_mot_de_passe_expire_le | instant | oui | — | fin de ce lien : 7 jours pour le comptable déclaré et pour le compte nouveau d'un transfert forcé, 60 minutes pour « Mot de passe oublié » |
 | remember_token | texte(1,100) | oui | — | secret : jeton de « Rester connecté », pour le propriétaire seul |
 | numero_des_sessions | entier(0,2147483647) | non | 0 | numéro que porte chaque session du compte ; l'augmenter ferme toutes ses sessions |
 | double_auth_secret | texte(1,500) | oui | — | secret : secret TOTP chiffré |
@@ -75,7 +75,7 @@
 - Contrôle : `users_etablissement_d_un_membre` : `(role_societe <> 'membre' OR etablissement_du_compte_id IS NOT NULL) AND (role_societe NOT IN ('membre_cabinet', 'expert_comptable') OR etablissement_du_compte_id IS NULL)` — un membre a son établissement
 - Contrôle : `users_expert_comptable_declare` : `(role_societe = 'expert_comptable') = (lien_id IS NOT NULL)` — une personne d'un expert-comptable a sa déclaration
 - Contrôle : `users_role_du_dossier` : `role_societe = 'expert_comptable' OR (role_dossier IS NULL AND NOT gestionnaire_paie AND NOT juriste)` — seule une personne de l'expert-comptable déclaré a un rôle du dossier
-- Contrôle : `users_expert_comptable_a_une_adresse` : `role_societe <> 'expert_comptable' OR statut = 'retire' OR email IS NOT NULL` — son adresse professionnelle est obligatoire
+- Contrôle : `users_expert_comptable_a_une_adresse` : `role_societe <> 'expert_comptable' OR statut = 'retire' OR role_dossier IS NOT NULL OR gestionnaire_paie OR juriste OR email IS NOT NULL` — l'adresse professionnelle du comptable déclaré est obligatoire, jamais celle d'un membre de son cabinet
 - Contrôle : `users_identifiant_pour_mot_de_passe` : `NOT mot_de_passe_est_l_identifiant OR (role_societe IN ('administrateur', 'membre') AND password IS NOT NULL)` — jamais pour le propriétaire, un expert-comptable ou un membre d'un cabinet
 - Contrôle : `users_proprietaire_actif` : `role_societe <> 'proprietaire' OR statut = 'actif'` — le propriétaire ne se suspend ni ne se retire
 - Contrôle : `users_secrets_effaces_au_retrait` : `statut <> 'retire' OR num_nonnulls(password, remember_token, double_auth_secret, lien_mot_de_passe_hache, nouvelle_adresse_jeton_hache) = 0` — un compte retiré n'a plus aucun secret

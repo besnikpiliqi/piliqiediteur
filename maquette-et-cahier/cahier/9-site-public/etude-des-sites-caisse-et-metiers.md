@@ -586,7 +586,7 @@ Location :
 - Le relevé de chaque caisse compte les dépôts à part, sans les mêler aux ventes (« Caisse et clôtures »).
 - Aucun site de location lu ne dit ce que devient une caution gardée, ni sa TVA.
 
-Services, professions libérales et santé :
+Services et professions libérales :
 - Les lignes exonérées avec leur motif et l'article du CIBS imprimé ; la franchise de l'avocat, de l'auteur et de l'artiste-interprète avec ses plafonds propres ; les débours refacturés au centime, hors TVA (« Prix et TVA des ventes », « Société et établissements »).
 
 Agriculture :
@@ -622,12 +622,12 @@ Non tranché par les règles, question à l'éditeur (le site n'en dit rien tant
 
 ## 5. Recommandations pour les pages « Pour qui »
 
-Points numérotés, R1 à R27, à accepter un par un. Ils complètent les idées 74 à 103 de `idees-des-pages.md` sans les remplacer : celles-ci donnent les phrases et leurs règles ; ce qui suit en tire la forme et le choix des arguments, d'après les sites lus.
+Points numérotés, R1 à R27, à accepter un par un. Ils tirent des sites lus la forme et le choix des arguments.
 
 Partout :
 - le site ne promet que ce que PILIQI fait en production ;
 - aucun concurrent nommé, aucune comparaison, aucun nom, logo ou aspect de marque imité ;
-- ni « certifiée », ni NF525, ni chiffre de clients, ni avis, ni témoignage tant qu'il n'y en a pas de vrais (`idees-des-pages.md`, « Comment lire ») ;
+- ni « certifiée », ni NF525, ni chiffre de clients, ni avis, ni témoignage tant qu'il n'y en a pas de vrais ;
 - une page qui dépend d'une question Q1 à Q11 (point 4.3) attend la réponse de l'éditeur sur ce point, et n'en dit rien d'ici là.
 
 ### 5.1 La forme de chaque page
@@ -755,11 +755,11 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
 - Ne fait pas, avant la partie 7 : dépôt-vente, registre des objets, globalisation.
 - Aucun site lu n'offre un livre de police pour tous les objets (fiche 28) : c'est la page où PILIQI est seul.
 
-**R13. Professions libérales et services, santé comprise**
-- Titre : « Consultants, professions libérales, soins : des factures justes, avec la bonne mention. »
+**R13. Professions libérales et services**
+- Titre : « Consultants, professions libérales : des factures justes, avec la bonne mention. »
 - Arguments :
   1. Les plafonds de la franchise sont suivis, y compris ceux des avocats, des auteurs et des artistes-interprètes ; la vente qui les dépasserait est refusée avec un message clair (« Société et établissements »).
-  2. Chaque ligne exonérée porte son motif et l'article du CIBS (soins, enseignement) (« Prix et TVA des ventes »).
+  2. Chaque ligne exonérée porte son motif et l'article du CIBS (enseignement) (« Prix et TVA des ventes »).
   3. Les débours se refacturent au centime, hors TVA et hors chiffre d'affaires (« Prix et TVA des ventes »).
 - Écran : « Créer Facture » (067) et « Identité et paramètres fiscaux » (100).
 - Question à lever : « Je n'ai pas de commerce : une caisse, c'est trop pour moi. »

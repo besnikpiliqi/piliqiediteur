@@ -9834,14 +9834,17 @@
    "partie": "acces/inscription",
    "question": "Comment marche l’essai gratuit ?",
    "reponse": [
-    "Vous avez 14 jours gratuits, sans carte bancaire. Vous découvrez PILIQI de l’intérieur, avec un exemple déjà rempli, et vous préparez votre espace. Rien ne se paie tout seul."
+    "Vous avez 14 jours gratuits, sans carte bancaire. Dès votre inscription, la démonstration du logiciel, remplie d’exemples, vous montre en détail comment il fonctionne, et vous préparez votre espace. Rien ne se paie tout seul."
    ],
    "etapes": [
     "Cliquez sur « Inscrire ma société », remplissez, puis « Recevoir le lien d’inscription ».",
     "Ouvrez le lien reçu par e-mail, valable 24 heures.",
-    "Cochez vos établissements et confirmez votre type d’activité, qui ne pourra plus changer, puis cliquez sur « Commencer l’essai gratuit »."
+    "Cochez vos établissements et confirmez votre type d’activité, qui ne pourra plus changer, puis cliquez sur « Commencer l’essai gratuit ».",
+    "Dans vos premières étapes, cliquez sur « Voir la démonstration »."
    ],
    "mots": [
+    "démo",
+    "démonstration",
     "tester",
     "version d’évaluation",
     "sans CB",
@@ -9849,7 +9852,8 @@
    ],
    "boutons": [
     "Recevoir le lien d’inscription",
-    "Commencer l’essai gratuit"
+    "Commencer l’essai gratuit",
+    "Voir la démonstration"
    ],
    "fonction": null,
    "regles": [

@@ -4,25 +4,21 @@ Aucune réponse n'est obligatoire : ce qui s'applique est dans les règles (`.cl
 
 ## 1. Page « Vos avis sur PILIQI »
 
-https://claude.ai/artifact/3RyWVBgHGrwfFJKzStQzTX : quinze questions en mots simples, avec un exemple chiffré, deux ou trois choix numérotés et une remarque ; le choix 1 est toujours le conseil de Claude. Réponses dans ses collections `choix` (champ `n`) et `remarques` (champ `t`), ou dans la conversation (« B1 : 2 », « 1 partout »).
+https://claude.ai/artifact/3RyWVBgHGrwfFJKzStQzTX : neuf questions en mots simples, avec un exemple, deux ou trois choix numérotés et une remarque ; le choix 1 est toujours le conseil de Claude. Réponses dans ses collections `choix` (champ `n`) et `remarques` (champ `t`), ou dans la conversation (« G1 : 2 », « 1 partout »).
 
 | N° | Ce qu'elle demande | Ce qui s'applique en attendant | Règle |
 | --- | --- | --- | --- |
 | A1 | Qui répond aux questions des clients : Claude avec un bouton vers une personne, Claude seul, une personne seule | Une personne (3) | — |
 | A2 | L'assistance est-elle comprise dans l'abonnement | Rien n'est dit sur le site | — |
-| A3 | Une page « Anciennes factures » pour les PDF d'avant PILIQI (sur la page, 1 = la page, 2 = rien ; dans le fil 44666837 du site public, 1 = rien, 2 = la page) | Elles n'entrent pas dans PILIQI | — |
-| B1 | Un chèque d'acompte refusé après la facture finale | La facture ne change pas, la part redevient due sur le reçu d'acompte (1) | PAI53 |
-| B2 | Un abonnement payé deux fois | L'excédent paie la facture suivante, ou se rembourse s'il n'en vient plus (1) | ABO61 |
-| B3 | Un centime d'écart sur des honoraires fixés hors taxe | Accepté : un seul calcul pour toutes les ventes (1) | PRO41 |
-| C1 | Une dernière facture du cabinet après la fin du lien | Aucune facture après la fin du lien (2) | PRO42 |
-| C2 | Facturer un client lié avant la signature de la lettre de mission | Permis à la main ; « Honoraires à facturer » et la provision attendent la signature (1) | CBS20 |
-| C3 | Le foyer fiscal d'un dirigeant dans le dossier d'un client lié | Gardé, jamais lu par la société (1) | EQC59, CEQ70 |
-| C4 | La clôture par le propriétaire avant la fin de la révision du cabinet | Permise (1) | MET54 |
-| D1 | Un responsable coche les autorisations de ses vendeurs et observateurs | Oui, jamais au-delà des siennes (1) | CEQ54, CEQ74 |
-| D2 | L'annulation, par deux opérateurs, d'une cession enregistrée par erreur (Q25.10) | La cession est définitive (2) ; écran marqué « Question ouverte » | ADM14, ADM30 |
-| E1 | La plateforme agréée des factures d'abonnement de l'éditeur (Q24.5) | Le code de l'abonnement attend l'accord écrit | ABO19, OUT28 |
-| E2 | Un outil extérieur qui surveille seulement que PILIQI répond (Q25.7) | Aucun outil extérieur (2) | OUT29, ADM14 |
-| F1 | Six petites fenêtres : ajouter, changer de rôle ou retirer un membre d'un foyer fiscal (N18.7), réintégrer ou réactiver un compte (E21.2), retirer une clé de sécurité (N26.21) | Elles n'entrent pas dans la maquette avant l'accord | MIS46, CEQ75, CEQ86, ADM25 |
+| G1 | Une aide complète dans l'espace comptable | La page publique « Aide et contact » (2) | ECR75 |
+| G2 | Une autorisation « Tenir la comptabilité » pour un compte de la société | Le propriétaire et l'expert-comptable seuls (2) | CPT19 |
+| G3 | Le détail des comptes et les soldes intermédiaires de gestion en PDF, sans comptable | Le bilan, le compte de résultat et l'annexe (2) | CCB14 |
+| G4 | La liasse envoyée aux impôts par PILIQI | Préparée par PILIQI, déposée par la société ou son comptable (1) | CCB22, DTV30, PRO39 |
+| G5 | Les pourboires à la caisse | Pas de pourboire (1) | CAC30 |
+| G6 | Une note d'honoraires au nom d'un patient | Jamais l'identité d'un patient (1) | DPE46 |
+| G7 | Retirer `en-cours/site-public/SP12-etat-du-service.html` et ses images, `cahier/9-site-public/idees-des-pages.md` et `.json` | Ils restent (2) | — |
+
+Page « Quinze écrans à accepter », https://claude.ai/artifact/3yMmDQ3w4GGbdPdwap8mTq : dix fenêtres de la comptabilité et des honoraires, cinq écrans des membres du comptable déclaré (EQC79 à EQC84). Leurs pages attendent hors de la maquette, dans la copie de travail `integration-29/essai/`.
 
 ## 2. Petits points, hors de la page
 

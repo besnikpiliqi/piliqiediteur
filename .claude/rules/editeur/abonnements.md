@@ -32,6 +32,7 @@ Vue du mois des abonnements, factures et avoirs de PILIQI (« Factures de PILIQI
 | Retirer ma préparation | N25.16 | Retire le geste que l’opérateur a préparé et qui attend : rien ne se fait. | `gestes_a_deux` | ADM33 |
 | Préparer | N25.16 | Prépare l’avoir d’une facture de PILIQI ; à l’approbation d’un second opérateur, il est émis, diminue le reste dû ou laisse un crédit, ou constate le remboursement d’une commission. | `gestes_a_deux`, `factures_editeur`, `lignes_facture_editeur`, `series_factures_editeur`, `paiements_factures_editeur`, `remboursements_commissions` | ABO50, ABO85, ADM30 |
 | Noter le virement | N25.16 | Enregistre, sans second opérateur, le virement reçu sur la facture ; une suspension pour impayé se lève au paiement du reste dû des factures échues. | `paiements_factures_editeur`, `factures_editeur`, `suspensions_societe`, `societes` | ABO85, ADM31, ADM59 |
+| Noter le virement rendu | N25.16 | Enregistre, sans second opérateur, le virement par lequel l’éditeur rend l’excédent d’un virement reçu. | `paiements_factures_editeur` | ABO61, ADM31 |
 | Préparer le remboursement | N25.16 | Prépare le remboursement du crédit d’un avoir ; il se fait à l’approbation d’un second opérateur. | `gestes_a_deux`, `paiements_factures_editeur`, `factures_editeur` | ABO50, ADM30 |
 | Préparer la résolution | N25.8 | Prépare la résolution du contrat pour impayé ; elle se fait à l’approbation d’un second opérateur. | `gestes_a_deux`, `abonnements`, `societes` | ADM30 |
 

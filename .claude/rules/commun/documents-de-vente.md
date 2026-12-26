@@ -18,7 +18,7 @@ Documents de vente communs au ticket, à la facture, à l’avoir et au devis : 
 ### Documents de vente
 
 - [DOC16] Documents de vente : une facture émise ne change plus jamais et se corrige par un avoir.
-  - [DOC17] Le client (nom, adresse, identifiants) et son type sont figés à l'émission.
+  - [DOC17] Le client (nom, adresse, identifiants) et son type sont figés à l'émission ; le SIREN d'un client professionnel établi en France s'imprime sous son nom (art. 242 nonies A, I, 1° de l'annexe II au CGI).
     - [DOC18] À l'émission d'une facture ou d'un avoir sur facture, un client sans nom, voie, code postal (facultatif pour un client établi hors de France) et ville est refusé : « Ajoutez l'adresse du client sur sa fiche : une facture la porte toujours. » ; le brouillon reste (art. 242 nonies A, I, 1° de l'annexe II au CGI) (décision de Claude).
     - [DOC19] Le document reprend de la fiche l'adresse de livraison et l'adresse de facturation, modifiables jusqu'à l'émission ; le PDF les imprime sous le bloc du client, chacune seulement quand elle diffère de son adresse (art. 242 nonies A, I, 7° bis de l'annexe II au CGI ; code de commerce, L. 441-9) (décision de Claude).
     - [DOC20] Le champ facultatif « Votre référence (n° de commande) » s'imprime et se transmet dans la facture électronique (code de commerce, L. 441-9) (décision de Claude).
@@ -78,7 +78,7 @@ Documents de vente communs au ticket, à la facture, à l’avoir et au devis : 
       - [DOC84] livraison vers un autre territoire français (métropole, Guadeloupe et Martinique, Guyane, La Réunion, Mayotte), assimilé à un territoire tiers : « Exonération de TVA, art. L. 112-5, L. 213-12, 2° et L. 213-14 du CIBS » ;
       - [DOC85] prestation à un professionnel établi dans un territoire tiers : « TVA non applicable, art. L. 211-92 du CIBS » ;
       - [DOC86] prestation à un professionnel de l'UE : « Autoliquidation » ;
-      - [DOC87] ligne exonérée par un motif déclaré par la société : « Exonération de TVA, article … du CIBS », l'article de son motif (« Exonération de TVA, article L. 213-98 du CIBS ») ;
+      - [DOC87] ligne exonérée par un motif déclaré par la société : « Exonération de TVA, article … du CIBS », l'article de son motif (« Exonération de TVA, articles L. 213-87 à L. 213-89 du CIBS ») ;
       - [DOC88] établissement hors des territoires de la TVA (Guyane, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon), sur chaque document, à Saint-Martin à côté des lignes de TGCA : « TVA non applicable, article L. 211-7 du CIBS » ;
       - [DOC89] prestation à un professionnel établi dans un territoire de la TVA, depuis un établissement de ces trois collectivités dont la société a son siège hors des territoires de la TVA : « Autoliquidation », sans TVA (voir « Territoires et ventes hors de France ») ;
       - [DOC90] sous-traitance de travaux de construction en autoliquidation, dans un établissement « Chantiers » : « Autoliquidation » (art. 242 nonies A de l'annexe II au CGI), sans TVA.

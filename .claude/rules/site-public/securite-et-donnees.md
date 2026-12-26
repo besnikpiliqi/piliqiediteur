@@ -8,7 +8,7 @@ paths:
 
 # Sécurité et données
 
-Page publique SP7 « Sécurité et données » (en-cours/site-public/SP7-securite-et-donnees.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; la carte « Après une panne » dit la reprise (OUT78) sans le lien « État du service » que l’image montre encore (OUT79-80, L110). Aucune ligne de règle à elle : ses règles sont dans commun/site-public (NOU27, 37-40) et commun/outillage (OUT74, phrase de Scaleway).
+Page publique SP7 « Sécurité et données » (en-cours/site-public/SP7-securite-et-donnees.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; la carte « Après une panne » dit la reprise (OUT78). Aucune ligne de règle à elle : ses règles sont dans commun/site-public (NOU27, 37-40) et commun/outillage (OUT74, phrase de Scaleway).
 
 ## Boutons qui l’ouvrent
 

@@ -39,8 +39,6 @@ Suite de `societe/parametres-fiscaux`.
 - « Motifs d’exonération » (E3.1) : N3.4 · Motifs d’exonération
 - « Ouvrir l’historique » (N3.1) : N3.7 · Historique des réglages fiscaux
 - « Avocat, auteur ou artiste-interprète ? » (N3.1) : N3.5 · Franchise en base
-- « Gestes du motif « Soins à finalité thérapeutique des professions de santé » » (N3.4)
-- « Gestes du motif « Prothèses dentaires » » (N3.4)
 - « Ma profession » (N3.5) : N3.5 · Ma profession
 - « Voir l’historique des réglages » (N3.5) : N3.7 · Historique des réglages fiscaux
 - « Tout » (N3.7)

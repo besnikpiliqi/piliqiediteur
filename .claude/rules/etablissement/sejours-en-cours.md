@@ -23,7 +23,7 @@ Séjours ouverts d’un établissement « Hébergement » : ouvrir un séjour, m
 | Facturer le séjour | N8.11 | Émet un seul ticket ou une seule facture du séjour et ferme le séjour. | `factures`, `lignes_facture`, `sequences_documents`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `totaux_ventes_jour`, `totaux_ventes_taux_jour`, `totaux_clients_jour`, `totaux_produits_jour`, `totaux_factures_jour`, `totaux_a_encaisser`, `totaux_micro_jour`, `totaux_ventes_union_mois`, `repartitions_encaissements`, `mouvements_stock`, `produits`, `totaux_stock_jour`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour`, `lignes_a_lettrer`, `transmissions_pdp`, `sejours`, `totaux_pieces_jour`, `totaux_depots_jour`, `clotures_caisse_personnelles_paiements`, `periodes_taxe_sejour` | `HCL57` |
 | Ajouter | N8.11 | La fenêtre ajoute une ligne à la note du séjour, avec son origine. | `lignes_sejour` | `HCL55` |
 | Annuler la ligne | N8.11 | Ajoute une ligne négative tracée, avec son motif, et l’inscrit au journal des événements. | `lignes_sejour`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements` | `HCL55` |
-| Ouvrir le séjour | N8.11 | Ouvre le séjour d’un client sur un hébergement, avec ses dates et ses personnes. | `sejours`, `lignes_sejour` | `HCL54` |
+| Ouvrir le séjour | N8.11 | Ouvre le séjour d’un client sur un hébergement, avec ses dates, ses personnes et le prix de la nuitée. | `sejours`, `lignes_sejour` | `HCL54` |
 | Ajouter à la note | N8.11 | Dans la fenêtre d’« Ajouter », inscrit la ligne sur la note du séjour. | `lignes_sejour` | `HCL55` |
 | Enregistrer le séjour | N8.11 | Enregistre les dates, les personnes et le prix du séjour ouvert ; ses nuitées suivent le départ prévu. | `sejours`, `lignes_sejour` | HCL54 |
 
@@ -70,7 +70,7 @@ Séjours ouverts d’un établissement « Hébergement » : ouvrir un séjour, m
 
 - Hébergement (établissement « Hébergement ») (HCL23) :
   - [HCL53] Séjour en cours (décision de Claude, option recommandée) :
-    - [HCL54] Un séjour s'ouvre à l'arrivée du client, sur un hébergement, avec ses dates prévues et ses personnes ; tant qu'il est en cours, il n'a aucune valeur fiscale : ni ticket, ni facture, ni TVA, ni chiffre d'affaires. « Modifier le séjour » change jusqu'à sa facturation le départ prévu, les personnes et la chambre ; les nuitées et la taxe de séjour suivent (décision de Claude).
+    - [HCL54] Un séjour s'ouvre à l'arrivée du client, sur un hébergement, avec ses dates prévues, ses personnes et le prix TTC de la nuitée, saisi comme à la caisse ; tant qu'il est en cours, il n'a aucune valeur fiscale : ni ticket, ni facture, ni TVA, ni chiffre d'affaires. « Modifier le séjour » change jusqu'à sa facturation le départ prévu, les personnes, la chambre et le prix de la nuitée ; les nuitées et la taxe de séjour suivent (décision de Claude).
     - [HCL55] La caisse de l'établissement y ajoute une consommation par « Mettre sur la chambre », au lieu de l'encaisser ; une ligne ajoutée ne s'efface jamais : elle s'annule par une ligne tracée, inscrite au journal des événements (voir « Caisse et clôtures »).
     - [HCL56] « Imprimer la note provisoire » imprime les lignes du séjour, sans valeur de ticket ni de facture.
     - [HCL57] Au départ, « Facturer le séjour » émet un seul ticket ou une seule facture, aux prix notés sur le séjour : les nuitées, les consommations et la taxe de séjour, chaque ligne calculée une seule fois à l'émission, comme toute vente ; le séjour se ferme alors.

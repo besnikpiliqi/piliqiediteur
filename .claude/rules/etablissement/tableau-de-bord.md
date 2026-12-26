@@ -25,6 +25,7 @@ Page d’accueil du panneau de l’établissement (route `/app/{uuid}`) : tuiles
 | Bouton | Écrans | Ce qu’il fait | Tables écrites | Règles |
 | --- | --- | --- | --- | --- |
 | Anonymiser les fiches cochées | N4.6 | Confirmé, remplace l’identité de chaque fiche cochée par des valeurs neutres, sans la supprimer. | `clients` | CAT33, CAT34 |
+| Garder | N4.6 | Garde les fiches cochées : chacune compte comme modifiée et ne revient que 3 ans plus tard. | `clients` | CAT33 |
 | Type du graphique | E11.1, E11.2 | Montre le graphique en barres ou en lignes et retient ce choix. | `users` | TDB88 |
 | Descendre | E11.1 | Descend une carte de graphique et garde le choix du compte. | `users` | TDB79 |
 | Monter | E11.1 | Monte une carte de graphique et garde le choix du compte. | `users` | TDB79 |
@@ -43,7 +44,6 @@ Page d’accueil du panneau de l’établissement (route `/app/{uuid}`) : tuiles
 - Compter
 - Noter
 - Répondre
-- Garder
 
 ## Tâches
 

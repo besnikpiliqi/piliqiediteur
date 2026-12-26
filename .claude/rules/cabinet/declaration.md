@@ -38,7 +38,7 @@ Déclaration 2035 d'un dossier BNC : préparation et dépôt noté.
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
 | R17.1 | `images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee` | SAS Atelier Morel ; TVA de novembre 2027 · CA3 ; TVA de la période, calculée par PILIQI sur les ventes et les charges enregistrées ; Comment ce montant est calculé ; Règles appliquées ; Le crédit de… |
-| R17.3 | `images-module-17/R17.3-declaration-2035-a-preparer`, `images-module-17/R17.3-declaration-2035-deposee-et-notee`, `images-module-17/R17.3-declaration-2035-noter-le-depot`, `images-module-17/R17.3-declaration-2035-preparee` | Dr A. K., médecin ; Déclaration 2035 des revenus 2027 ; Rubriques de la 2035 et de ses annexes |
+| R17.3 | `images-module-17/R17.3-declaration-2035-a-preparer`, `images-module-17/R17.3-declaration-2035-deposee-et-notee`, `images-module-17/R17.3-declaration-2035-noter-le-depot`, `images-module-17/R17.3-declaration-2035-preparee` | EI A. K., professeur de musique ; Déclaration 2035 des revenus 2027 ; Rubriques de la 2035 et de ses annexes |
 
 ## Boutons qui ouvrent
 

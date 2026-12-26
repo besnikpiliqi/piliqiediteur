@@ -15,7 +15,7 @@ Page « Impôts et taxes » : échéances notées par la société ou remises pa
 
 ## Boutons qui l’ouvrent
 
-- « Impôts et taxes » (entrée de menu) : Propriétaire et administrateur de tous les établissements ; le comptable, cabinet lié ou expert-comptable déclaré, l’ouvre aussi
+- « Impôts et taxes » (entrée de menu) : Propriétaire et administrateur de tous les établissements
 
 ## Boutons qui enregistrent
 

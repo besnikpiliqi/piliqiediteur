@@ -8,11 +8,11 @@ paths:
 
 # Paie et DSN
 
-Paie et DSN du dossier : journaux de paie déposés, écriture de paie, DSN à déposer et dépôts notés. La société lit et dépose les mêmes données dans « Échanges » et « Mon expert-comptable ».
+Paie et DSN du dossier : journaux de paie déposés, écriture de paie, DSN à déposer et dépôts notés. La société lit et dépose les mêmes données dans « Échanges » et « Rémunérations ».
 
 ## Boutons qui l’ouvrent
 
-- « Paie et DSN » (onglet du dossier) : Gestionnaire de paie et signataire du dossier dont la lettre de mission prévoit la paie
+- « Paie et DSN » (onglet du dossier) : Gestionnaire de paie et signataire du dossier dont la lettre de mission prévoit la paie ; le propriétaire du cabinet, les seuls totaux du mois et l’état des DSN ; chez l’expert-comptable déclaré, sans lettre de mission, sous le partage « paie »
 
 ## Boutons qui enregistrent
 

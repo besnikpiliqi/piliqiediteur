@@ -41,7 +41,7 @@ Inventaire d’ouverture de l’établissement (route `inventaire-ouverture`) : 
 | --- | --- | --- |
 | E19.4 | `images-module-19/E19.4-apres-premiere-vente`, `images-module-19/E19.4-inventaire-saisie`, `images-module-1d/images-module-19-E19.4-liste-inventaires-apres-vente`, `images-module-1d/images-module-19-E19.4-liste-inventaires-avant-vente` | Nouvel inventaire d’ouverture ; Inventaire d’ouverture ; En-tête ; Produits comptés |
 | E26.5 | `images-module-1d/images-module-26-E26.5-liste-inventaire-telephone` | Inventaire d’ouverture |
-| E5.8 | `images-module-1d/images-module-05-E5.8-fiche-inventaire`, `images-module-1d/images-module-05-E5.8-liste-inventaires` | Inventaire INV-MTR-2027-0001 ; Inventaire d’ouverture ; Lignes |
+| E5.8 | `images-module-1d/images-module-05-E5.8-fiche-inventaire`, `images-module-1d/images-module-05-E5.8-liste-inventaires` | Inventaire INV-MTR-2027-000001 ; Inventaire d’ouverture ; Lignes |
 | F19.2 | `images-module-19/F19.2-bandeau-inventaire` | Inventaire d’ouverture |
 | F19.4 | `images-module-19/F19.4-liste-inventaires-raison-du-bouton` | Inventaire d’ouverture |
 | F5.11 | `images-module-05/F5.11-inventaire-bouton-actif` | Inventaire d’ouverture |
@@ -57,7 +57,7 @@ Inventaire d’ouverture de l’établissement (route `inventaire-ouverture`) : 
 - « Retour à l’inventaire » (E19.4) : E19.4 · Inventaire d’ouverture · après la première vente
 - « i » (E19.4)
 - « Inventaires d’ouverture » (E19.4)
-- « Afficher » (E19.4) : E5.8 · Inventaire INV-MTR-2027-0001
+- « Afficher » (E19.4) : E5.8 · Inventaire INV-MTR-2027-000001
 - « Nouvel inventaire d’ouverture » (E19.4) : E19.4 · Inventaire d’ouverture · saisie
 - « Ouvrir le brouillon » (N19.7) : E19.4 · Inventaire d’ouverture · saisie
 

@@ -17,7 +17,7 @@ Travaux d'inventaire, arrêté des comptes, comptes annuels et liasse, déclarat
 ## Boutons qui l’ouvrent
 
 - « Clôture de l’exercice » (entrée de menu) : Propriétaire et administrateur de tous les établissements, gestes pour qui tient la comptabilité
-- « Arrêter les comptes » (page hors menu) : Qui tient la comptabilité
+- « Arrêter les comptes » (page hors menu) : Propriétaire et expert-comptable qui tiennent la comptabilité
 - « Travaux d’inventaire, Clôture, Comptes annuels et liasse (sous-onglets de « Comptabilité » du dossier en « Tenue dans PILIQI ») » (onglet du dossier) : Équipe du dossier qui tient la comptabilité de la société
 
 ## Boutons qui enregistrent

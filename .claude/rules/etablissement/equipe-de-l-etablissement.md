@@ -89,7 +89,7 @@ Comptes de l’établissement (route `equipe`) : vendeurs et observateurs, leurs
 
 - Comptes et équipe (CEQ16) :
   - [CEQ49] Responsables : un établissement peut en avoir plusieurs, et une même personne peut être responsable de plusieurs établissements, avec un compte et un identifiant dans chacun ; c'est le propriétaire qui les nomme, ou un administrateur ainsi autorisé dans un établissement de sa portée.
-    - [CEQ50] Un responsable a tous les droits dans son établissement, sans case (ventes, remises et prix, avoirs, achats, stock, caisse et clôtures, paramètres de l'établissement, équipe de l'établissement), sauf le téléchargement des documents par période et les graphiques du tableau de bord, que seul le propriétaire lui coche.
+    - [CEQ50] Un responsable a tous les droits dans son établissement, sans case (ventes, remises et prix, avoirs, achats, stock, caisse et clôtures, paramètres de l'établissement, équipe de l'établissement), sauf le téléchargement des documents par période, les graphiques du tableau de bord et l'ajout des charges, que seul le propriétaire lui coche.
     - [CEQ51] Il n'a jamais les droits de la société (identité et réglages fiscaux, création, fermeture, réouverture et cession d'établissements, plateforme agréée, journal d'audit, administrateurs, responsables, cabinet lié et expert-comptable de la société).
     - [CEQ52] Il ne crée, ne nomme ni ne retire jamais un responsable et ne touche jamais au compte d'un responsable, d'un administrateur ni du propriétaire.
   - [CEQ53] Vendeurs et observateurs : seuls le propriétaire et un responsable de l'établissement les créent pour cet établissement et leur cochent des autorisations valables pour cet établissement.

@@ -10,11 +10,12 @@ paths:
 
 # Juridique
 
-Juridique des sociétés : approbation des comptes, décisions des associés, dépôt au greffe noté, portefeuille juridique du comptable et onglet « Juridique » du dossier ; la société lit les mêmes données dans « Mon expert-comptable ».
+Juridique des sociétés : approbation des comptes, décisions des associés, dépôt au greffe noté, portefeuille juridique du comptable et onglet « Juridique » du dossier ; la société lit les mêmes données dans « Associés et dividendes ».
 
 ## Boutons qui l’ouvrent
 
-- « Juridique » (entrée de menu) : Propriétaire du cabinet et membres qui ont un rôle juridique dans au moins un dossier
+- « Juridique » (entrée de menu) : Propriétaire du cabinet et chaque membre
+- « Juridique » (onglet du dossier) : Juriste et signataire du dossier ; le propriétaire du cabinet en lecture ; chez l’expert-comptable déclaré, sans lettre de mission, sous le partage « juridique »
 
 ## Boutons qui enregistrent
 

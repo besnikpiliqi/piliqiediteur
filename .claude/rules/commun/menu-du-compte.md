@@ -8,7 +8,7 @@ paths:
 
 # Menu du compte
 
-Le menu du compte des trois espaces et de l’espace de l’éditeur (E14.1, E26.1, E26.2, F26.20, N26.2, N26.8, N26.21, R26.1) : changement d’espace, d’établissement, profil, « Aide et contact » (nouvel onglet : commun/aide-du-logiciel dans l’espace de la société et le panneau d’un établissement, site-public/aide-et-contact dans l’espace du cabinet), informations légales, « Écrire à l’éditeur » (messagerie de l’appareil vers l’adresse de la page publique « Aide et contact », sujet réduit au nom de la société, sans appel au serveur, absente du menu de l’éditeur), thème, déconnexion. Règles : ECR74-79, dans commun/ecrans-et-gestes ; chaque entrée mène à sa partie.
+Le menu du compte des trois espaces et de l’espace de l’éditeur (E14.1, E26.1, E26.2, F26.20, N26.2, N26.8, N26.21, R26.1) : changement d’espace, d’établissement, profil, « Aide et contact » (nouvel onglet : commun/aide-du-logiciel), informations légales, « Écrire à l’éditeur » (messagerie de l’appareil vers l’adresse de la page publique « Aide et contact », sujet réduit au nom de la société, sans appel au serveur, absente du menu de l’éditeur), thème, déconnexion. Règles : ECR74-79, dans commun/ecrans-et-gestes ; chaque entrée mène à sa partie.
 
 ## Boutons qui l’ouvrent
 

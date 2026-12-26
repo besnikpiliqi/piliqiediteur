@@ -46,7 +46,7 @@ PILIQI est rangé en parties : chaque bouton d'un menu et chaque onglet a son fi
 | Coquille des écrans : menu de côté de chaque rôle, pages du serveur, impression | `commun/coquille-des-ecrans` |
 | Cloche et cartes de notification | `commun/cloche` |
 | Menu du compte | `commun/menu-du-compte` |
-| Aide du logiciel : questions et réponses de chaque page, dans l'espace de la société et le panneau d'un établissement | `commun/aide-du-logiciel` |
+| Aide du logiciel : questions et réponses de chaque page, dans l'espace de la société et le panneau d'un établissement ; guide de la comptabilité, aussi dans l'espace comptable | `commun/aide-du-logiciel` |
 | Recherche Ctrl K | `commun/recherche` |
 | Demandes répétées : jeton unique lié au contenu de la demande, gestes qui le portent | `commun/demandes-repetees` |
 | Double authentification : mise en service, gestes qui la redemandent, clés d'accès, appareil de confiance | `commun/double-authentification` |

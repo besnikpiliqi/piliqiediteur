@@ -15,7 +15,7 @@ Devis de l’établissement (route `devis`) : création, états, envoi et lien, 
 
 ## Boutons qui l’ouvrent
 
-- « Devis » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire d’office, dans chaque établissement de sa société, administrateur ou observateur seulement avec les autorisations de vente cochées (« Comptes et équipe », `tableau-de-bord…
+- « Devis » (entrée de menu) : Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur. Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire d’office, dans chaque établissement de sa société, administrateur ou observateur seulement avec les autorisations de vente cochées (« Comptes et équipe », `tableau-de-bord…
 
 ## Boutons qui enregistrent
 

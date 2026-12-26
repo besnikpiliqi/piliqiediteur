@@ -83,7 +83,7 @@ paths:
 | N15.1 | `images-module-15/N15.1-messagerie-cabinet-vue-marc`, `images-module-15/N15.1-messagerie-cabinet-vue-paul-r-chef-mission` | Messagerie ; Fils ; Fil ouvert ; Tickets de novembre |
 | N15.2 | `images-module-15/N15.2-nouvelle-demande`, `images-module-15/N15.2-nouvelle-demande-plusieurs-pieces`, `images-module-15/N15.2-nouvelle-demande-refus` | SAS Atelier Morel ; Demandes au client ; Avenant au crédit-bail du fourgon ; Lettre de mission 2028 à signer ; Absence de M. Perrin du 15 au 19 novembre ; Relevé de novembre du compte Crédit Mutuel ;… |
 | N15.3 | `images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd`, `images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje`, `images-module-15/N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres`, `images-module-15/N15.3-repondre`, `images-module-15/N15.3-repondre-controle`, `images-module-15/N15.3-repondre-envoyee`, `images-module-15/N15.3-repondre-fichiers`, `images-module-15/N15.3-repondre-photos`, `images-module-15/N15.3-repondre-refus-fichiers`, `images-module-15/N15.3-repondre-sans-document` | Échanges ; Avenant au crédit-bail du fourgon ; Lettre de mission 2028 à signer ; Vos fils ; Conversation avec le Cabinet Exemple |
-| N15.4 | `images-module-15/N15.4-anciens-echanges`, `images-module-15/N15.4-mon-expert-comptable-a-faire`, `images-module-15/N15.4-mon-expert-comptable-documents`, `images-module-15/N15.4-mon-expert-comptable-messages` | Messages ; Anciens échanges avec votre expert-comptable ; À faire ; Rachat n° RB-NTE-2027-0415 ; Écart de caisse du 12/11 ; Déjà traité ; Documents ; Vos dépôts |
+| N15.4 | `images-module-15/N15.4-anciens-echanges`, `images-module-15/N15.4-mon-expert-comptable-a-faire`, `images-module-15/N15.4-mon-expert-comptable-documents`, `images-module-15/N15.4-mon-expert-comptable-messages` | Échanges ; Anciens échanges avec votre expert-comptable ; Rachat n° RB-NTE-2027-0415 ; Écart de caisse du 12/11 ; Déjà traité ; Vos dépôts |
 | N15.7 | `images-module-15/N15.7-messages-mon-cabinet-vus-r-lambert-administrateu` | Échanges ; Vos fils ; Conversation avec le Cabinet Exemple |
 | N16.1 | `images-module-16/N16.1-justificatifs-expert-comptable-declare` | SARL Troc Multimédia ; Justificatifs ; Dépôts de novembre 2027 |
 | N16.10 | `images-module-26b/N16.10-refus-demande-lien-dr-k`, `images-module-26b/N16.10-refus-demande-lien-dr-k-apres` | Invitations et demandes ; Demandes reçues ; Invitations envoyées ; Demandes de rattachement envoyées |
@@ -107,9 +107,9 @@ paths:
 - « 24/11 photo-ticket-carburant-doublon.jpg Station du Pont · 126,00 € Retiré par J. Morel l… » (E15.4)
 - « Demandes 2 » (F15.7)
 - « Fils » (F15.7)
-- « Demandes » (F15.7)
-- « Questions » (F15.7)
-- « Vos dépôts » (F15.7)
+- « Demandes » (F15.7, N15.4)
+- « Questions » (F15.7, N15.4)
+- « Vos dépôts » (F15.7, N15.4)
 - « Tous 6 » (N15.1)
 - « Non lus 4 » (N15.1)
 - « Mes dossiers 6 » (N15.1)

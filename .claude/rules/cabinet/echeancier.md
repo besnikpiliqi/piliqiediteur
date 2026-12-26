@@ -13,12 +13,14 @@ paths:
 
 ## Boutons qui l’ouvrent
 
-- « Échéancier » (entrée de menu) : Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; chacun pour les dossiers où il a un rôle
+- « Échéancier » (entrée de menu) : Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; chacun pour les dossiers où il a un rôle ; l’expert-comptable déclaré et ses membres, pour le seul dossier de leur société
 
 ## Boutons qui enregistrent
 
 | Bouton | Écrans | Ce qu’il fait | Tables écrites | Règles |
 | --- | --- | --- | --- | --- |
+| Enregistrer le dépôt | R17.5 | Note sur l’échéance le dépôt fait hors de PILIQI, avec son accusé : elle devient « faite ». | `echeances`, `fichiers_en_controle_societe` | CCB52, PRO39 |
+| Noter l’échéance | R17.5 | Ajoute une échéance de la société que le comptable suit, avec son titre, sa date, son montant s’il est connu et sa pièce. | `echeances`, `fichiers_en_controle_societe` | CCB52 |
 
 ### Sans effet
 
@@ -36,7 +38,7 @@ paths:
 | --- | --- | --- |
 | E3.13 | `images-module-03/E3.13-echeancier-sans-jour-de-depot` | Échéancier ; Décembre 2027 ; Janvier 2028 ; Mai 2028 ; Juin 2028 |
 | F3.15 | `images-module-03/F3.15-echeancier-vers-le` | Échéancier ; Décembre 2027 ; Janvier 2028 ; Mai 2028 ; Juin 2028 |
-| R17.5 | `images-module-26b/F26.22-R17.5-echeancier-chef-de-mission`, `images-module-17/R17.5-echeancier-chef-de-mission`, `images-module-17/R17.5-echeancier-dates-2028-a-confirmer`, `images-module-17/R17.5-echeancier-etats-et-natures`, `images-module-17/R17.5-echeancier-gestionnaire-de-paie`, `images-module-17/R17.5-echeancier-juriste` | Échéancier ; Mes échéances |
+| R17.5 | `images-module-26b/F26.22-R17.5-echeancier-chef-de-mission`, `images-module-17/R17.5-echeancier-chef-de-mission`, `images-module-17/R17.5-echeancier-dates-2028-a-confirmer`, `images-module-17/R17.5-echeancier-etats-et-natures`, `images-module-17/R17.5-echeancier-gestionnaire-de-paie`, `images-module-17/R17.5-echeancier-juriste`, `images-module-1d/images-module-17-R17.5-echeancier-noter-un-depot`, `images-module-1d/images-module-17-R17.5-echeancier-noter-une-echeance` | Échéancier ; Mes échéances |
 
 ## Boutons qui ouvrent
 
@@ -53,6 +55,8 @@ paths:
 - « Vingt jours précédents » (R17.5) : R17.5 · Échéancier · chef de mission
 - « Vingt jours suivants » (R17.5) : R17.5 · Échéancier · chef de mission
 - « Social 8 » (R17.5)
+- « Noter le dépôt », sur une échéance à faire (R17.5) : la fenêtre « Noter un dépôt »
+- « Noter une échéance » (R17.5) : la fenêtre « Noter une échéance »
 - « Juridique 3 » (R17.5)
 
 ## Mène à

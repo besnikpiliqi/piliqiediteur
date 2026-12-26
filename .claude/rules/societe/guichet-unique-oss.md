@@ -26,6 +26,7 @@ Ventes à distance dans l'Union et leur seuil, inscription au guichet unique not
 | Noter le dépôt | N7.15 | La fenêtre, avec la double authentification, note le dépôt avec sa date, sa référence, son attestation et son total, et fige la déclaration. | `declarations_fiscales`, `valeurs_declaration`, `fichiers_en_controle_societe`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour`, `lignes_a_lettrer` | GUO67, GUO68, GUO69, CPT39 |
 | Noter l’inscription | N7.8 | La fenêtre, avec la double authentification, note l’inscription au guichet unique et sa date d’effet. | `inscriptions_oss`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements` | GUO19, GUO20, GUO28 |
 | Noter la fin | N7.8 | Note la fin de l’inscription, avec son dernier jour et sa nature, avec la double authentification. | `inscriptions_oss`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements` | GUO27, GUO20, GUO28 |
+| Annuler cette note | N7.8 | La fenêtre, avec son motif et la double authentification, annule la note faite par erreur, tant qu’aucune ligne n’a été taxée au guichet ; la note reste gardée. | `inscriptions_oss`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements` | GUO25, GUO20 |
 | Cocher la case | N7.8 | Note que le seuil de 10 000 € HT des ventes à distance est dépassé hors de PILIQI. | `regimes_tva_societe` | TER71 |
 
 ### Sans effet
@@ -36,7 +37,6 @@ Ventes à distance dans l'Union et leur seuil, inscription au guichet unique not
 - Télécharger le registre (CSV)
 - Télécharger le registre (XLSX)
 - Noter la fin de l’inscription
-- Annuler cette note
 
 ## Écrans
 

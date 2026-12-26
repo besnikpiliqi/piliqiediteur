@@ -14,8 +14,7 @@ Suite de `societe/etablissements`.
 
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
-| A | `images-module-1d/images-module-1-A-creation`, `images-module-1d/images-module-1-A-creation-bulle`, `images-module-1d/images-module-1-A-creation-etape-1`, `images-module-1d/images-module-1-A-creation-etape-4`, `images-module-1d/images-module-1-A-creation-guyane`, `images-module-1d/images-module-1-A-etablissements`, `images-module-1d/images-module-1-A-modification`, `images-module-1d/images-module-1-A-modification-decocher-occasion`, `images-module-1d/images-module-1-A-modification-decocher-revente` | Créer un établissement ; Activités de l’établissement ; Dans tout établissement ; Répertoire Sirene ; Territoire ; Nom et code ; Établissement ; Activités |
-| C19.12 | `images-module-1d/images-module-19-C19.12-documents-de-la-cession-deux-documents` | Établissements ; Paris 11e · Oberkampf ; Montreuil · Croix-de-Chavaux ; Vincennes · Château |
+| A | `images-module-1d/images-module-1-A-creation`, `images-module-1d/images-module-1-A-creation-bulle`, `images-module-1d/images-module-1-A-creation-etape-1`, `images-module-1d/images-module-1-A-creation-etape-4`, `images-module-1d/images-module-1-A-creation-guyane`, `images-module-1d/images-module-1-A-creation-metier-de-la-sante`, `images-module-1d/images-module-1-A-etablissements`, `images-module-1d/images-module-1-A-modification`, `images-module-1d/images-module-1-A-modification-decocher-occasion`, `images-module-1d/images-module-1-A-modification-decocher-revente` | Créer un établissement ; Activités de l’établissement ; Dans tout établissement ; Répertoire Sirene ; Territoire ; Nom et code ; Établissement ; Activités |
 | C3 | `images-module-1d/images-module-1-C3-refus-activite-utilisee` | Lyon · Les Halles ; Répertoire Sirene ; Établissement ; Activités de l’établissement |
 | C4 | `images-module-1d/images-module-1-C4-refus-occasion-sans-revente` | Créer un établissement ; Activités de l’établissement ; Dans tout établissement |
 | C5 | `images-module-1/C5-refus-activites-administrateur` | Fort-de-France · Martinique ; Répertoire Sirene ; Établissement ; Activités de l’établissement |
@@ -61,12 +60,6 @@ Suite de `societe/etablissements`.
 - « Autres gestes : Gustavia · Hôtel » (A)
 - « Autres gestes : Saint-Pierre · Gîte » (A)
 - « Autres gestes : Vincennes · Château » (A)
-- « Tout 3 » (C19.12)
-- « Ouverts 3 » (C19.12)
-- « Fermés 0 » (C19.12)
-- « Métropole 3 » (C19.12)
-- « Autres gestes : Paris 11e · Oberkampf » (C19.12)
-- « Autres gestes : Montreuil · Croix-de-Chavaux » (C19.12)
 - « Ne plus l’indiquer comme établissement principal » (E1.3) : N1.3 · Ne plus indiquer comme établissement principal · PILIQI
 - « Documents de la cession » (E19.10) : N19.10 · Documents de la cession
 - « Ne plus l’indiquer comme principal » (N1.3) : N1.3 · Établissement principal retiré · PILIQI

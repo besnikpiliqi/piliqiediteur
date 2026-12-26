@@ -175,10 +175,10 @@ Livre de police de l’établissement (route `livre-de-police`) : rachats et bon
     - [LDP65] Un lot hétérogène, dont la nature des objets était inconnue à l'achat (une cave, un local vidé), peut donner à chaque objet trié et revendu, à la place d'une part du prix, un prix d'achat réputé égal à son prix de vente TTC ÷ (2 + taux), arrondi au centime le plus proche (en centimes : vendu 15 000 TTC à 20 %, 15 000 ÷ 2,2 = 6 818,18, soit 6 818 de prix d'achat, 8 182 de marge et 1 364 de TVA).
   - [LDP66] Le régime de revente :
     - [LDP67] un objet acheté à un particulier, ou sur la facture sans TVA d'un professionnel (assujetti-revendeur sous le régime de la marge ou non redevable de la TVA), se revend sur la marge ; l'objet d'un lot facturé avec TVA se revend au régime général, sa TVA d'achat déductible et son coût hors taxe ;
-    - [LDP68] tout objet d'occasion revendu sur la marge passe par le livre, même acheté à un commerçant, seul ou en lot : une ligne de produit d'une facture d'achat ne donne jamais un produit sur la marge, qui ne naît que du livre, d'un objet de l'inventaire d'ouverture ou, avec la partie 7 de la base de données, d'un dépôt ;
+    - [LDP68] tout objet d'occasion revendu sur la marge passe par le livre, même acheté à un commerçant, seul ou en lot : une ligne de produit d'une facture d'achat ne donne jamais un produit sur la marge, qui ne naît que du livre, d'un objet de l'inventaire d'ouverture ou d'un dépôt ;
     - [LDP69] le prix d'achat d'un objet, base de sa marge, est sa part du prix payé (ou son prix à l'inventaire d'ouverture), transport compris s'il est stipulé franco ; ni les frais de remise en état, qui portent leur propre TVA déductible, ni les commissions ou frais financiers de l'achat n'y entrent ;
     - [LDP70] un objet dont le prix d'achat n'a aucune pièce justificative se revend avec la TVA sur le prix total ; le calcul de la marge et de sa TVA est celui de « Prix et TVA des ventes ».
-  - [LDP88] L'ordre de construction : le livre de police, les objets d'occasion et leur vente sur la marge objet par objet se construisent avec la partie 4 de la base de données ; le registre des objets, le dépôt-vente, la globalisation et l'option pour le régime général, avec sa partie 7.
+  - [LDP88] L'ordre de construction : le livre de police, les objets d'occasion et leur vente sur la marge objet par objet se construisent en L42 et L43 ; le registre des objets, le dépôt-vente, la globalisation et l'option pour le régime général, en L44.
 
 ### Lois à relire avant leur lot · [LOI127] L42 · Livre de police et rachats
 
@@ -191,5 +191,5 @@ Livre de police de l’établissement (route `livre-de-police`) : rachats et bon
 
 ### Achats et stock
 
-- [ACS20] Rachat à un particulier payé en espèces (livre de police) : l'argent sort de la caisse ouverte de la personne qui inscrit le rachat, par une sortie justifiée par ce rachat et comptée à la fermeture ; sans caisse ouverte, le rachat ne se paie pas en espèces.
+- [ACS20] Rachat à un particulier payé en espèces (livre de police) : l'argent sort de la caisse ouverte de la personne qui inscrit le rachat, par une sortie justifiée par ce rachat et comptée à la fermeture ; ce rachat ouvre la caisse quand elle ne l'est pas.
 - [ACS114] Livre de police et objets d'occasion (déclaration préalable, rachats, dépôt-vente, produit d'occasion) : voir « Livre de police et objets d'occasion ».

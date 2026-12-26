@@ -12,7 +12,7 @@ Pièces de la comptabilité qui attendent un geste du propriétaire qui la tient
 
 ## Boutons qui l’ouvrent
 
-- « Pièces » (entrée de menu) : Propriétaire qui tient la comptabilité de la société (« Tenue dans PILIQI »)
+- « Pièces » (entrée de menu) : Propriétaire et administrateur coché « Tenir la comptabilité », qui tiennent la comptabilité de la société (« Tenue dans PILIQI »)
 
 ## Boutons qui enregistrent
 

@@ -15,7 +15,7 @@ Page publique « Aide et contact » (SP10 : en-cours/site-public/SP10-aide-et-co
 ## Boutons qui l’ouvrent
 
 - « Aide et contact (pied du site public, lien « Aide » des pages de connexion et des e-mails) » (page publique) : visiteur, propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet
-- « Aide et contact (menu du compte de l’espace du cabinet, nouvel onglet ; chaque « Contacter l’éditeur ») » (entrée de menu) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet
+- « Contacter l’éditeur » (écrans du logiciel, nouvel onglet) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet
 - « Faire la demande (formulaire de la récupération ou du transfert) » (page hors menu) : visiteur, propriétaire, représentant légal
 
 ## Boutons qui enregistrent

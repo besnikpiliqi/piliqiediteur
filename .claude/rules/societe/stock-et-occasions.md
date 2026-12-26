@@ -85,7 +85,7 @@ Stock de la société lu établissement par établissement : état du stock à u
 
 ## Boutons qui ouvrent
 
-- « Registre des objets 18 » (C12.7) : E12.3 · Stock et occasions
+- « Registre des objets 15 » (C12.7) : E12.3 · Stock et occasions
 - « Livre de police » (C12.7) : E12.2 · Stock et occasions
 - « TVA sur marge » (C12.7)
 - « Paris 11e · Oberkampf 6 lignes » (E12.2)
@@ -126,8 +126,8 @@ Stock de la société lu établissement par établissement : état du stock à u
 - « Particuliers 24 » (F21b.3)
 - « Vendus 26 » (F21b.4)
 - « En atelier 1 » (N12.3)
-- « CAS-MTR-2027-0005 » (N19.1) : N19.1 · Casse validée lue par le cabinet · PILIQI
-- « CMP-MTR-2027-0002 » (N19.1) : N19.1 · Casse validée lue par le cabinet · PILIQI
+- « CAS-MTR-2027-000005 » (N19.1) : N19.1 · Casse validée lue par le cabinet · PILIQI
+- « CMP-MTR-2027-000002 » (N19.1) : N19.1 · Casse validée lue par le cabinet · PILIQI
 - « Récépissé de la déclaration préalable recepisse-declaration-69-2027-00418.pdf Joint le 08… » (N21b.3)
 
 ## Mène à

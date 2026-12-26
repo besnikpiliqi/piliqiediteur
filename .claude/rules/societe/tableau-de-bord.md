@@ -147,7 +147,7 @@ Page d'arrivée de l'espace de la société : « À faire » de chaque compte (a
 - `societe/achats-et-depenses` : « Ouvrir »
 - `societe/assistance` : « Fermer l’accès », « Voir l’accès »
 - `societe/banque` : « Affecter », « Voir »
-- `societe/cabinet-comptable` : « Cabinet Exemple », « Cabinet comptable : Cabinet Exemple », « Refuser l’invitation »
+- `societe/cabinet-comptable` : « Cabinet Exemple », « Refuser l’invitation »
 - `societe/charges` : « Corriger »
 - `societe/cloture-de-l-exercice` : « Clôturer »
 - `societe/comptes` : « Ajouter votre équipe », « Annuler la nomination », « Comptes », « Garder », « Voir »

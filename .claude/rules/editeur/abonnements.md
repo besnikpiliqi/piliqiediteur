@@ -19,7 +19,7 @@ paths:
 
 # Abonnements et factures de PILIQI
 
-Vue du mois des abonnements, factures et avoirs de PILIQI (« Factures de PILIQI », N25.16), virement reçu noté. Tables : factures_editeur, lignes_facture_editeur, paiements_factures_editeur, series_factures_editeur, relances_factures_editeur (le reste des abonnements est dans les parties de la société). Qui lit ces factures : ADM97, dans commun/espace-de-l-editeur ; le prestataire d’encaissement de l’éditeur reste ouvert (Q24.4). Prix datés de la carte : tarifs_abonnement, table du site où seul l’éditeur ajoute un prix daté (TAB226).
+Vue du mois des abonnements, factures et avoirs de PILIQI (« Factures de PILIQI », N25.16), virement reçu noté. Tables : factures_editeur, lignes_facture_editeur, paiements_factures_editeur, series_factures_editeur, relances_factures_editeur (le reste des abonnements est dans les parties de la société). Qui lit ces factures : ADM97, dans commun/espace-de-l-editeur. Prix datés de la carte : tarifs_abonnement, table du site où seul l’éditeur ajoute un prix daté (TAB226).
 
 ## Boutons qui l’ouvrent
 

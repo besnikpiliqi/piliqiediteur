@@ -14,7 +14,7 @@ paths:
 
 # Mission
 
-Mission du dossier d'un cabinet lié : lettre de mission et ses versions, signature, dépôt hors de PILIQI, missions qui ouvrent les onglets, temps passé et budget, attestation particulière. La société lit la lettre, la signe et voit ses factures d'honoraires dans « Mon expert-comptable ».
+Mission du dossier d'un cabinet lié : lettre de mission et ses versions, signature, dépôt hors de PILIQI, missions qui ouvrent les onglets, temps passé et budget, attestation particulière. La société lit la lettre et la signe dans « Mon expert-comptable ».
 
 ## Boutons qui l’ouvrent
 
@@ -63,7 +63,7 @@ Mission du dossier d'un cabinet lié : lettre de mission et ses versions, signat
 | N15.2 | `images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec` | Échanges ; Avenant au crédit-bail du fourgon ; Lettre de mission 2028 à signer ; Relevé de novembre du compte Crédit Mutuel ; Pièce n° 2027-1184 · Martel Bois ; Absence de M. Perrin du 15 au 19 novem… |
 | N17.16 | `images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission`, `images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres`, `images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre`, `images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-refus`, `images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-sans-modele` | SAS Atelier Morel ; Lettre de mission 2028 ; D’après le modèle « Présentation et paie » du 01/12/2027 ; Préalables du dossier |
 | N17.4 | `images-module-17/N17.4-temps-passe-du-dossier-par-membre` | SAS Atelier Morel ; Temps passé · dossier 0427 ; Par membre, par mission et par mois |
-| N17.6 | `images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet`, `images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi`, `images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions`, `images-module-1d/images-module-17-N17.6-lettre-de-mission-mandat-special-de-paiement`, `images-module-17/N17.6-lettre-de-mission-modele-et-rubriques` | SAS Atelier Morel ; Lettre de mission 2028 ; Le modèle du cabinet ; Préalables du dossier ; Dr A. K., médecin ; Lettre de mission ; Ancienne lettre papier ; Lettre signée par le cabinet |
+| N17.6 | `images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet`, `images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi`, `images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions`, `images-module-1d/images-module-17-N17.6-lettre-de-mission-mandat-special-de-paiement`, `images-module-17/N17.6-lettre-de-mission-modele-et-rubriques` | SAS Atelier Morel ; Lettre de mission 2028 ; Le modèle du cabinet ; Préalables du dossier ; EI A. K., professeur de musique ; Lettre de mission ; Ancienne lettre papier ; Lettre signée par le cabinet |
 | N17.7 | `images-module-17/N17.7-lecture-pdf-lettre-mission-version-2`, `images-module-1d/images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur`, `images-module-17/N17.7-lettre-de-mission-signature-du-client` | Mon expert-comptable ; Votre cabinet : Cabinet Exemple ; Votre lettre de mission ; Lettre de mission 2028 ; Qui fait quoi ; Le cabinet ; Vous |
 | R17.4 | `images-module-1d/images-module-17-R17.4-fenetre-changer-l-etablissement-de-facturation`, `images-module-1d/images-module-17-R17.4-fenetre-noter-un-paiement-sous-mandat`, `images-module-17/R17.4-mission-chef-de-mission`, `images-module-17/R17.4-mission-collaboratrice-son-temps`, `images-module-17/R17.4-mission-lettre-non-signee`, `images-module-17/R17.4-mission-signataire-lettre-a-signer`, `images-module-17/R17.4-mission-temps-au-dela-du-budget` | SAS Atelier Morel ; Lettre de mission ; Lettre de mission 2028 ; Temps passé en 2027 ; Établissement de facturation ; Honoraires facturés ; Paiements sous mandat spécial ; SAS Mobile Express |
 
@@ -104,7 +104,7 @@ Mission du dossier d'un cabinet lié : lettre de mission et ses versions, signat
 ## Tables
 
 - `etablissements_facturation_dossier` : l'historique des établissements de facturation d'un dossier et de sa fiche client dans chacun, par lequel l'onglet « Mission » trouve toutes ses factures d'honoraires ; une ligne naît avec la fiche, ou avec sa reprise à un changement d'établissement.
-- `honoraires_dossier` : un honoraire que fixe une lettre de mission, hors taxe : forfait de chaque période, provision, temps passé, travail en plus ou honoraire lié à un résultat.
+- `honoraires_dossier` : un honoraire que fixe une lettre de mission, au prix TTC : forfait de chaque période, provision, temps passé, travail en plus ou honoraire lié à un résultat.
 - `lettres_mission` : une lettre de mission d'un dossier, une ligne par version, que le signataire signe d'abord, puis le propriétaire du client ; la société la lit et la signe par les seules fonctions de la base faites pour cela, filtrées par `client_societe_id` et son lien actif.
 - `missions_dossier` : une mission d'une lettre de mission, une ligne par type, avec ses textes copiés du modèle.
 - `paiements_sous_mandat` : la note d'un paiement de cotisations ou d'impôt que le cabinet a fait hors de PILIQI au nom du client, sous le mandat spécial de sa lettre de mission.

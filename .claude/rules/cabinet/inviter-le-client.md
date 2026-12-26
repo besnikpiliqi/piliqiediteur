@@ -56,7 +56,7 @@ Invitation d'un client par son SIREN et une adresse e-mail, avec les établissem
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
 | F9.4 | `images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation` | SARL Boulangerie des Quais ; Mise en place du dossier ; Étapes ; Paramétré automatiquement ; Prochaines obligations |
-| R13.3 | `images-module-1d/images-module-13-R13.3-inviter-limite-du-jour`, `images-module-1d/images-module-13-R13.3-inviter-sur-piliqi` | Invitations et demandes ; Demandes reçues ; Invitations envoyées ; Demandes de rattachement envoyées |
+| R13.3 | `images-module-1d/images-module-13-R13.3-inviter-limite-du-jour`, `images-module-1d/images-module-13-R13.3-inviter-metier-de-la-sante`, `images-module-1d/images-module-13-R13.3-inviter-sur-piliqi` | Invitations et demandes ; Demandes reçues ; Invitations envoyées ; Demandes de rattachement envoyées |
 | WC12 | `images-module-1d/images-module-24-WC12-date-du-depart-la-ou-un-lien-naitrait` | Cabinet Exemple vous invite sur PILIQI ; Cabinet Exemple vous demande de rattacher votre société ; Ajouter « Votre comptable » ; Cabinet Exemple ; Accepter la demande du Dr A. K. ; Établissement de f… |
 
 ## Boutons qui ouvrent

@@ -78,7 +78,7 @@ Clôtures du jour (ticket Z), du mois et de l’exercice (route `clotures`) : «
 - « Archives » (N26.20) : E6.7 · Clôtures de caisse
 - « Clôtures 54 Dernière : 02/12/2027 » (N26.20)
 - « Clôtures automatiques 11 Faites à minuit, sans personne » (N26.20)
-- « Voir Z-MTR-2027-0258 » (N26.20)
+- « Voir Z-MTR-2027-000258 » (N26.20)
 - « Suivant » (N26.20)
 - « CLM-MTR-2027-000009 » (N6.5) : N6.5 · Clôture du mois
 - « Afficher les 5 autres » (N6.5)
@@ -86,7 +86,7 @@ Clôtures du jour (ticket Z), du mois et de l’exercice (route `clotures`) : «
 ## Mène à
 
 - `etablissement/caisse-securisee` : « Archives »
-- `etablissement/e-reporting` : « ER-MTR-2027-0051 »
+- `etablissement/e-reporting` : « ER-MTR-2027-000051 »
 - `etablissement/factures` : « Télécharger le PDF »
 
 ## Tables

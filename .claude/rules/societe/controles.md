@@ -12,7 +12,7 @@ Page « Contrôles » de la comptabilité de la société, pour qui la tient (é
 
 ## Boutons qui l’ouvrent
 
-- « Contrôles » (entrée de menu) : Propriétaire, pour qui tient la comptabilité de la société (absent du menu de l’administrateur)
+- « Contrôles » (entrée de menu) : Propriétaire et administrateur coché « Tenir la comptabilité », pour qui tient la comptabilité de la société (absent du menu de tout autre administrateur)
 
 ## Boutons qui enregistrent
 

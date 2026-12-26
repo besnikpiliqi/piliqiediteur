@@ -38,7 +38,6 @@ Page des versions des règles fiscales (en vigueur, à venir, rétroactives), do
 | F3.13 | `images-module-03/F3.13-veille-du-cabinet-taux-des-dom` | Veille et mises à jour ; Règles appliquées aujourd’hui ; Journal des mises à jour ; Ce qui se met à jour tout seul |
 | N3.4 | `images-module-03/N3.4-documents-verifier-dossier-vue-cabinet` | Veille et mises à jour ; Règles appliquées aujourd’hui ; Journal des mises à jour ; Ce qui se met à jour tout seul |
 | N3.9 | `images-module-03/N3.9-veille-et-mises-a-jour`, `images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive`, `images-module-03/N3.9-veille-et-mises-a-jour-sans-version-a-venir` | Veille et mises à jour ; À venir ; Ce qui vaut pour votre société ; Journal des versions |
-| SP12 | `site-public/SP12-etat-du-service` | Tous les services fonctionnent. ; Les 90 derniers jours, service par service ; Connexion et espace ; Caisse ; Facture électronique par la plateforme agréée ; E-mails ; L’historique des incidents ; E-… |
 
 ## Boutons qui ouvrent
 

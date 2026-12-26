@@ -9828,6 +9828,38 @@
    ]
   },
   {
+   "id": "comptable-demande-un-compte",
+   "espace": "societe",
+   "page": "tableau-de-bord",
+   "partie": "societe/tableau-de-bord",
+   "question": "Mon comptable demande un compte pour son équipe : que faire ?",
+   "reponse": [
+    "Votre expert-comptable veut faire travailler un membre de son équipe sur votre dossier. C’est vous qui choisissez le nombre de comptes ouverts à son équipe.",
+    "« Ajouter un compte » ouvre « Changer vos fonctions et vos options », où vous augmentez le nombre. Un compte ne se paie que du jour où un membre le prend. « Refuser » retire la demande, et rien ne change."
+   ],
+   "etapes": [
+    "Ouvrez « À faire », sur votre tableau de bord.",
+    "Choisissez « Ajouter un compte » ou « Refuser ».",
+    "Pour ajouter, montez le nombre à la ligne « Membres de votre cabinet comptable », puis « Enregistrer le changement »."
+   ],
+   "mots": [
+    "collaborateur",
+    "équipe",
+    "membre",
+    "expert-comptable",
+    "accès",
+    "demande"
+   ],
+   "boutons": [
+    "Refuser (demande d’un compte)"
+   ],
+   "fonction": "Votre comptable",
+   "regles": [
+    "EQC82",
+    "EQC83"
+   ]
+  },
+  {
    "id": "essai-gratuit",
    "espace": "societe",
    "page": "inscription",

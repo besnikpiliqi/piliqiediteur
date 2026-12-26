@@ -11347,7 +11347,8 @@
    "partie": "societe/etablissements",
    "question": "Comment rouvrir un établissement fermé ?",
    "reponse": [
-    "Vous le rouvrez s’il est actif au répertoire Sirene, le fichier officiel des entreprises. Sa caisse reprend avec les mêmes numéros, et il compte de nouveau dans l’abonnement. Un établissement cédé ne se rouvre jamais. Il faut être propriétaire, ou avoir l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir »."
+    "Vous le rouvrez s’il est actif au répertoire Sirene, le fichier officiel des entreprises. Sa caisse reprend avec les mêmes numéros, et il compte de nouveau dans l’abonnement. Il faut être propriétaire, ou avoir l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir ».",
+    "Un établissement cédé ne se rouvre pas. S’il a été cédé par erreur, écrivez vite à l’éditeur, avant toute autre opération dans cet établissement."
    ],
    "etapes": [
     "Ouvrez « Établissements ».",
@@ -11367,6 +11368,7 @@
    "regles": [
     "SOC22",
     "SOC26",
+    "ADM99",
     "CAC108",
     "AFO36",
     "CEQ45",
@@ -11380,7 +11382,8 @@
    "partie": "societe/etablissements",
    "question": "Je vends un de mes établissements : comment faire ?",
    "reponse": [
-    "Seul le propriétaire le cède, une fois la société validée. L’établissement ferme pour toujours, son stock sort à son coût moyen et vos factures restent chez vous. La fenêtre rappelle vos obligations. L’acheteur utilise son propre compte."
+    "Seul le propriétaire le cède, une fois la société validée. L’établissement ferme, son stock sort à son coût moyen et vos factures restent chez vous. L’acheteur utilise son propre compte.",
+    "Cédé par erreur ? Écrivez vite à l’éditeur : il peut annuler la cession tant que rien d’autre n’a été fait dans cet établissement."
    ],
    "etapes": [
     "Ouvrez « Établissements ».",
@@ -11404,7 +11407,8 @@
     "SOC107",
     "ACS90",
     "ACS91",
-    "ACS92"
+    "ACS92",
+    "ADM99"
    ]
   },
   {
@@ -15090,7 +15094,7 @@
    "partie": "societe/tenue-de-l-exercice",
    "question": "Puis-je tenir ma comptabilité sans comptable ?",
    "reponse": [
-    "Oui, avec la fonction « Comptabilité ». PILIQI passe de lui-même les écritures de vos ventes, achats et paiements ; vous saisissez les autres, validez vos charges et clôturez l’exercice. Les comptes annuels et la liasse fiscale (vos résultats pour les impôts) se déposent hors de PILIQI ; au réel normal, la liasse passe par un partenaire EDI (un intermédiaire).",
+    "Oui, avec la fonction « Comptabilité ». PILIQI passe de lui-même les écritures de vos ventes, achats et paiements ; vous saisissez les autres, validez vos charges et clôturez l’exercice. Les comptes annuels, la liasse ou la 2035 (vos résultats pour les impôts) se préparent dans PILIQI et se déposent hors de PILIQI. Le guide « Faire sa comptabilité pas à pas » vous accompagne.",
     "Au régime micro, une entreprise individuelle est dispensée de cette comptabilité : ses livres sont compris dans le forfait."
    ],
    "etapes": [],
@@ -15112,8 +15116,10 @@
     "CPT19",
     "CPT39",
     "CCB22",
+    "CCB62",
     "CCB17",
-    "RMR12"
+    "RMR12",
+    "ECR119"
    ]
   },
   {
@@ -15144,6 +15150,37 @@
     "CPT18",
     "CPT19",
     "CPT20"
+   ]
+  },
+  {
+   "id": "ecart-de-comptage-ecriture",
+   "espace": "societe",
+   "page": "pieces",
+   "partie": "societe/pieces",
+   "question": "Il manque des espèces dans une caisse : quelle écriture faire ?",
+   "reponse": [
+    "PILIQI ne passe pas seul l’écriture d’un écart de comptage. S’il manque de l’argent, le compte 658 va au débit et le compte 530 au crédit ; s’il y en a trop, le 530 au débit et le 758 au crédit."
+   ],
+   "etapes": [
+    "Ouvrez « Pièces ».",
+    "Sur l’écart, choisissez « Saisir l’écriture ».",
+    "Vérifiez les montants, puis « Enregistrer au brouillard » et « Valider »."
+   ],
+   "mots": [
+    "caisse fausse",
+    "erreur de caisse",
+    "manque",
+    "espèces en trop",
+    "658",
+    "758"
+   ],
+   "boutons": [
+    "Enregistrer au brouillard"
+   ],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CPT59",
+    "CPT27"
    ]
   },
   {
@@ -15247,6 +15284,36 @@
    ]
   },
   {
+   "id": "traiter-pieces",
+   "espace": "societe",
+   "page": "pieces",
+   "partie": "societe/pieces",
+   "question": "À quoi sert la page « Pièces » ?",
+   "reponse": [
+    "Elle montre ce qui attend un geste de vous : les factures électroniques de frais reçues et les écarts de comptage de caisse. Vos factures, tickets et paiements n’y sont pas : leur écriture est déjà faite.",
+    "« Créer une charge » fait la charge et son écriture. « Joindre la pièce » l’attache à une écriture ou à une opération de banque. « Classer » la range sans écriture, avec un motif."
+   ],
+   "etapes": [],
+   "mots": [
+    "justificatif",
+    "facture reçue",
+    "à traiter",
+    "classer",
+    "comptabiliser"
+   ],
+   "boutons": [
+    "Créer une charge",
+    "Joindre la pièce",
+    "Classer"
+   ],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CPT23",
+    "FEL45",
+    "CCB36"
+   ]
+  },
+  {
    "id": "dou-viennent-ecritures-comptables",
    "espace": "societe",
    "page": "ecritures",
@@ -15311,6 +15378,44 @@
    ]
   },
   {
+   "id": "creer-modele-ecriture",
+   "espace": "societe",
+   "page": "ecritures",
+   "partie": "societe/ecritures",
+   "question": "Comment créer un modèle pour une écriture qui revient ?",
+   "reponse": [
+    "Un modèle garde les comptes et le libellé d’une écriture que vous refaites souvent, comme les salaires ou le loyer. Il se crée une fois ; aucune écriture ne naît toute seule. C’est au propriétaire qui tient la comptabilité.",
+    "« Désactiver » le retire des choix, « Réactiver » l’y remet. Le changer ne touche pas les écritures déjà faites."
+   ],
+   "etapes": [
+    "Ouvrez « Écritures », puis « Modèles d’écritures ».",
+    "Choisissez « Nouveau modèle ».",
+    "Donnez un nom, un journal et chaque ligne : son compte, débit ou crédit, et son montant, fixe, à saisir ou d’équilibre.",
+    "Choisissez « Enregistrer le modèle »."
+   ],
+   "mots": [
+    "répéter",
+    "chaque mois",
+    "salaires",
+    "loyer",
+    "abonnement",
+    "automatique"
+   ],
+   "boutons": [
+    "Enregistrer le modèle",
+    "Désactiver (modèle)",
+    "Réactiver (modèle)"
+   ],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CPT81",
+    "MET18",
+    "MET19",
+    "MET23",
+    "MET25"
+   ]
+  },
+  {
    "id": "brouillard-ecriture-validee-quelle-difference",
    "espace": "societe",
    "page": "ecritures",
@@ -15341,6 +15446,38 @@
     "CPT30",
     "CPT31",
     "CPT32"
+   ]
+  },
+  {
+   "id": "utiliser-modele-ecriture",
+   "espace": "societe",
+   "page": "ecritures",
+   "partie": "societe/ecritures",
+   "question": "Comment faire une écriture depuis un modèle ?",
+   "reponse": [
+    "PILIQI remplit les comptes et calcule la ligne d’équilibre. L’écriture naît au brouillard : elle se valide ensuite avec sa pièce."
+   ],
+   "etapes": [
+    "Ouvrez « Écritures », puis « Depuis un modèle ».",
+    "Choisissez le modèle et la date.",
+    "Saisissez les montants demandés.",
+    "Choisissez « Créer le brouillard », joignez la pièce, puis « Valider »."
+   ],
+   "mots": [
+    "modèle",
+    "recopier",
+    "même écriture",
+    "gagner du temps"
+   ],
+   "boutons": [
+    "Créer le brouillard"
+   ],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CPT81",
+    "MET24",
+    "MET25",
+    "CPT30"
    ]
   },
   {
@@ -15452,6 +15589,32 @@
     "CPT35",
     "CPT36",
     "CPT19"
+   ]
+  },
+  {
+   "id": "editions-balance-agee",
+   "espace": "societe",
+   "page": "grand-livre-et-balance",
+   "partie": "societe/grand-livre-et-balance",
+   "question": "Où trouver le livre-journal, le centralisateur et la balance âgée ?",
+   "reponse": [
+    "Dans « Balance », ouvrez « Éditions », choisissez la période, puis « PDF » ou « Tableur ».",
+    "La balance âgée montre ce que chaque client vous doit et ce que vous devez à chaque fournisseur, rangé par jours de retard."
+   ],
+   "etapes": [],
+   "mots": [
+    "imprimer",
+    "impayés",
+    "retard",
+    "édition",
+    "journal",
+    "télécharger"
+   ],
+   "boutons": [],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CPT82",
+    "CPT35"
    ]
   },
   {
@@ -15665,6 +15828,45 @@
    ]
   },
   {
+   "id": "regle-de-banque",
+   "espace": "societe",
+   "page": "banque",
+   "partie": "societe/banque",
+   "question": "Comment classer tout seul les frais de banque ou l’Urssaf ?",
+   "reponse": [
+    "Avec une règle : quand le libellé d’une opération contient le mot choisi, PILIQI propose le compte. Vous validez toujours. Une facture ou une charge qui correspond passe avant la règle.",
+    "La première règle qui convient l’emporte : « Monter » et « Descendre » changent leur ordre. « Désactiver » arrête une règle, « Réactiver » la reprend. Une dépense avec TVA passe par sa charge."
+   ],
+   "etapes": [
+    "Ouvrez « Banque », puis « Règles d’affectation ».",
+    "Choisissez « Nouvelle règle » : son nom, débit ou crédit, le mot cherché et le compte.",
+    "Choisissez « Enregistrer la règle »."
+   ],
+   "mots": [
+    "automatique",
+    "Urssaf",
+    "frais bancaires",
+    "salaires",
+    "compte proposé",
+    "libellé"
+   ],
+   "boutons": [
+    "Enregistrer la règle",
+    "Monter",
+    "Descendre",
+    "Désactiver (règle)",
+    "Réactiver (règle)"
+   ],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CCB72",
+    "MET18",
+    "MET27",
+    "MET28",
+    "MET29"
+   ]
+  },
+  {
    "id": "ne-sais-pas-correspond-operation",
    "espace": "societe",
    "page": "banque",
@@ -15692,6 +15894,32 @@
    "regles": [
     "CCB40",
     "CCB47"
+   ]
+  },
+  {
+   "id": "valider-proposition-regle",
+   "espace": "societe",
+   "page": "banque",
+   "partie": "societe/banque",
+   "question": "PILIQI propose un compte pour une opération : que faire ?",
+   "reponse": [
+    "Le compte vient d’une de vos règles. « Valider » crée l’écriture ; « Affecter » ouvre le choix d’un autre compte ou d’un document. Sans votre validation, rien ne s’enregistre."
+   ],
+   "etapes": [],
+   "mots": [
+    "proposition",
+    "règle",
+    "accepter",
+    "compte proposé"
+   ],
+   "boutons": [
+    "Valider (proposition)"
+   ],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CCB72",
+    "MET29",
+    "MET30"
    ]
   },
   {
@@ -16275,7 +16503,7 @@
    "partie": "societe/cloture-de-l-exercice",
    "question": "Comment clôturer mon exercice ?",
    "reponse": [
-    "Suivez les six étapes de « Clôture de l’exercice » : mois figés sans brouillard, opérations de banque affectées, travaux d’inventaire validés, balance contrôlée, comptes annuels arrêtés, puis clôture. C’est à celui qui tient la comptabilité, et c’est définitif : les écritures, le FEC et les comptes de l’exercice ne changent plus. Il faut la fonction « Comptabilité »."
+    "Suivez les six étapes de « Clôture de l’exercice » : mois figés sans brouillard, opérations de banque affectées, travaux d’inventaire validés, balance contrôlée, comptes annuels arrêtés (ou 2035 préparée), puis clôture. C’est à celui qui tient la comptabilité, et c’est définitif : les écritures, le FEC et les comptes de l’exercice ne changent plus. Il faut la fonction « Comptabilité »."
    ],
    "etapes": [
     "Terminez les cinq premières étapes.",
@@ -16300,6 +16528,7 @@
     "CCB47",
     "CCB15",
     "CCB30",
+    "CCB62",
     "CPT33"
    ]
   },
@@ -16403,6 +16632,43 @@
    ]
   },
   {
+   "id": "preparer-2035",
+   "espace": "societe",
+   "page": "cloture-de-l-exercice",
+   "partie": "societe/cloture-de-l-exercice",
+   "question": "Comment préparer ma déclaration 2035 ?",
+   "reponse": [
+    "Pour une profession libérale à la déclaration contrôlée, PILIQI la prépare depuis vos écritures validées : recettes, dépenses, amortissements et bénéfice. Vous complétez les cases qu’il ne connaît pas.",
+    "PILIQI ne l’envoie jamais : déposez-la dans votre espace professionnel des impôts ou par un partenaire. Une fois le dépôt noté, elle ne se prépare plus."
+   ],
+   "etapes": [
+    "Ouvrez « Clôture de l’exercice », puis « Voir les comptes annuels ».",
+    "Choisissez « Préparer la 2035 ».",
+    "Complétez les cases, puis « Enregistrer les cases ».",
+    "Déposez-la, puis « Noter le dépôt » avec son accusé."
+   ],
+   "mots": [
+    "BNC",
+    "profession libérale",
+    "bénéfice",
+    "médecin",
+    "avocat",
+    "impôt sur le revenu",
+    "barème kilométrique"
+   ],
+   "boutons": [
+    "Préparer la 2035",
+    "Enregistrer les cases",
+    "Enregistrer le dépôt (2035)"
+   ],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CCB62",
+    "CCB22",
+    "CCB23"
+   ]
+  },
+  {
    "id": "pourquoi-cloture-elle-refusee",
    "espace": "societe",
    "page": "cloture-de-l-exercice",
@@ -16410,7 +16676,7 @@
    "question": "Pourquoi la clôture est-elle refusée ?",
    "reponse": [
     "Une étape n’est pas finie : mois non figé ou brouillard restant, compte d’attente 4711 non soldé, travaux d’inventaire non validés ou comptes non arrêtés. La page marque l’étape bloquée ; « Voir la banque » mène aux opérations à classer.",
-    "Une banque sans état de rapprochement justifié demande seulement une confirmation écrite. Il faut la fonction « Comptabilité »."
+    "Quand votre cabinet présente vos comptes, elle attend aussi qu’il ait terminé : demandez-lui où il en est. Il faut la fonction « Comptabilité »."
    ],
    "etapes": [],
    "mots": [
@@ -16428,7 +16694,8 @@
     "CCB47",
     "CCB15",
     "CCB30",
-    "CPT33"
+    "CPT33",
+    "MET54"
    ]
   },
   {

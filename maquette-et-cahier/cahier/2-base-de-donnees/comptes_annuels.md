@@ -4,7 +4,7 @@
 - Partie : societe/cloture-de-l-exercice
 - Reprend : nouvelle
 - Rôle : les comptes annuels d'un exercice et sa liasse fiscale, leur catégorie, leur arrêté et leur PDF ; leurs cases sont dans `valeurs_declaration`.
-- Règles : CCB12-23, PRO27,35-39, CPT19,21, DRE20, CSE18, TBS27
+- Règles : CCB12-23,62, PRO27,35-39, CPT19,21, DRE20, CSE18, TBS27
 - Droits : ajouter, modifier (categorie, effectif_moyen, statut, arrete_le, arrete_par_nom, arrete_par_qualite, pdf_chemin, pdf_empreinte, lien_id, cabinet_id, arrete_par_id, arrete_par_cabinet_id)
 - Formulaire : categorie, effectif_moyen
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

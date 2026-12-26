@@ -141,7 +141,7 @@ rang	table	lot	vise	cles_posees_apres
 140	livres_police	L42	declarations_prealables etablissements users	
 141	membres_foyer	L48	foyers_fiscaux societes users	
 142	messages	L52	fils_messages liens_cabinet societes users	
-143	modeles_ecriture	L55	societes users	
+143	modeles_ecriture	L102	societes users	
 144	modeles_lettre_mission	L69	societes users	
 145	lettres_mission	L48	dossiers_cabinet liens_cabinet modeles_lettre_mission societes users	
 146	attestations	L67	dossiers_cabinet lettres_mission liens_cabinet societes users	
@@ -173,7 +173,7 @@ rang	table	lot	vise	cles_posees_apres
 172	reglages_cabinet	L55	societes users	
 173	reglages_dates	L22	etablissements users	
 174	reglages_missions_societe	L72	liens_cabinet societes users	
-175	regles_affectation	L55	dossiers_cabinet liens_cabinet societes users	
+175	regles_affectation	L103	dossiers_cabinet liens_cabinet societes users	
 176	relations_dossier	L48	dossiers_cabinet liens_cabinet societes users	
 177	beneficiaires_effectifs	L48	dossiers_cabinet relations_dossier societes users	
 178	releves_bancaires	L103	comptes_bancaires_societe liens_cabinet societes users	

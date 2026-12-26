@@ -93,7 +93,7 @@ PILIQI est rangé en parties : chaque bouton d'un menu et chaque onglet a son fi
 | Vérification de la société par courrier | `commun/verification-par-courrier` |
 | Fonctions de la société et leur garde | `commun/fonctions-de-la-societe` |
 | Conditions générales | `commun/conditions-generales` |
-| Espace de l'éditeur : accord préalable, opérateurs, gestes à deux, procédures, statistiques | `commun/espace-de-l-editeur` |
+| Espace de l'éditeur : opérateurs, gestes à deux, procédures, statistiques | `commun/espace-de-l-editeur` |
 | Accès de l'éditeur aux données d'une société | `commun/ouvertures-de-l-editeur` |
 | Site public | `commun/site-public` |
 
@@ -112,7 +112,7 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 ### Rappels qui valent partout (le texte de la partie ou du commun prime)
 
 - Vocabulaire : PILIQI parle d'établissements, jamais de magasins (SOC31).
-- Le propriétaire vend, facture et encaisse d'office dans chaque établissement de sa société, sans rien cocher (dans un cabinet, il y facture, sans caisse personnelle, son registre sécurisé et ses clôtures restant), et coche les autorisations des autres comptes (`societe/comptes`, `commun/ce-que-voit-un-cabinet`) ; un cabinet ne travaille et ne facture dans PILIQI qu'avec ses clients liés par « Votre comptable » : aucun dossier, aucune fiche ni aucune facture ne naît pour un client hors de PILIQI (CBS15, `commun/dossiers-du-cabinet`).
+- Le propriétaire vend, facture et encaisse d'office dans chaque établissement de sa société, sans rien cocher (dans un cabinet, il y facture, sans caisse personnelle, son registre sécurisé et ses clôtures restant), et coche les autorisations des autres comptes (`societe/comptes`, `commun/ce-que-voit-un-cabinet`) ; un cabinet ne travaille et ne facture dans PILIQI qu'avec ses clients liés par « Votre comptable » : aucun dossier, aucune fiche ni aucune facture ne naît pour un client hors de PILIQI, hors une seule dernière facture après la fin du lien (CBS15, PRO42, `commun/dossiers-du-cabinet`).
 - Une facture émise ne change plus jamais et se corrige par un avoir, que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit, PILIQI notant le remboursement sans faire aucune opération de banque ; ni une société, ni un établissement, ni une fiche ne se suppriment (`commun/documents-de-vente`, `commun/encaissements`, `etablissement/avoirs`, SOC28, CAT31).
 - Toute vente (ticket, facture, avoir ou devis) se calcule une seule fois, ligne par ligne (`commun/calcul-des-ventes`, `commun/tva-sur-la-marge`, `commun/hebergement`, `commun/chantiers`, `commun/ventes-hors-de-france`).
 - Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions écrites dans leur partie (`societe/charges`, `societe/tva`, `societe/declaration-ca3`, `societe/parametres-fiscaux`, `etablissement/factures-d-achat`, `commun/calcul-des-ventes`, `commun/tva-sur-la-marge`, `commun/hebergement`, `commun/chantiers`, `commun/ventes-hors-de-france`).

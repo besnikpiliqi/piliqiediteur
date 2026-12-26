@@ -24,7 +24,7 @@ Travaux d'inventaire, arrêté des comptes, comptes annuels et liasse, clôture 
 
 | Bouton | Écrans | Ce qu’il fait | Tables écrites | Règles |
 | --- | --- | --- | --- | --- |
-| Clôturer l’exercice | N11.10 | Clôt l’exercice et génère les à-nouveaux de l’exercice suivant ; refusé tant que `4711` n’est pas soldé. | `exercices`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour` | CCB29, CCB40, CCB46 |
+| Clôturer l’exercice | N11.10 | Clôt l’exercice et génère les à-nouveaux de l’exercice suivant ; refusé tant que `4711` n’est pas soldé et, avec un cabinet lié chargé de la présentation des comptes, tant qu’il n’a pas terminé. | `exercices`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour` | CCB29, CCB40, CCB46, MET54 |
 | Préparer la liasse | N11.11 | Prépare la liasse depuis la balance de clôture, chaque case avec ses comptes. | `comptes_annuels`, `valeurs_declaration` | CCB21 |
 | Arrêter les comptes | N11.11 | La fenêtre fige les comptes annuels, leur catégorie et leur PDF. | `comptes_annuels`, `valeurs_declaration` | CCB13, CCB14, CCB15, CCB16 |
 | Valider | N11.9 | Valide un travail d’inventaire, ou la dotation proposée, et son écriture au journal `IN`. | `travaux_inventaire`, `annuites_amortissement`, `ecritures`, `lignes_ecriture`, `soldes_comptes_jour`, `lignes_a_lettrer`, `pieces_internes` | CCB30, CCB31, CCB33, CPT30 |

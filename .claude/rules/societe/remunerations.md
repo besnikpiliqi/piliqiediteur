@@ -76,5 +76,5 @@ Paie de la société : pièces de paie déposées, salariés, variables, sans ja
 ### Comptes et équipe
 
 - Comptes et équipe (CEQ16) :
-  - [CEQ70] Paie : côté société, elle se lit par le propriétaire et par les comptes à qui il coche l'autorisation de société « Paie » ; côté cabinet, par les rôles du dossier que désigne « Cabinets d'expertise comptable ». Le foyer fiscal d'un dirigeant n'est jamais une donnée de la société et ne se lit jamais depuis une société (voir « Autres missions du cabinet ») (décision de Claude, option recommandée).
+  - [CEQ70] Paie : côté société, elle se lit par le propriétaire et par les comptes à qui il coche l'autorisation de société « Paie » ; côté cabinet, par les rôles du dossier que désigne « Cabinets d'expertise comptable ». Le foyer fiscal d'un dirigeant n'est jamais une donnée de la société et ne se lit jamais depuis une société (voir « Autres missions du cabinet ») (décision de l'éditeur).
     - [CEQ71] Chaque compte qui a l'autorisation « Paie » ne lit la paie (pièces, montants des salariés, totaux, DSN, variables, « À faire » compris) que des établissements employeurs de sa portée, jamais d'un autre établissement de la société (isolation des établissements) (décision de Claude).

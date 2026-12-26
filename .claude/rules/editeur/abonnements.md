@@ -32,7 +32,7 @@ Vue du mois des abonnements, factures et avoirs de PILIQI (« Factures de PILIQI
 | Retirer ma préparation | N25.16 | Retire le geste que l’opérateur a préparé et qui attend : rien ne se fait. | `gestes_a_deux` | ADM33 |
 | Préparer | N25.16 | Prépare l’avoir d’une facture de PILIQI ; à l’approbation d’un second opérateur, il est émis, diminue le reste dû ou laisse un crédit, ou constate le remboursement d’une commission. | `gestes_a_deux`, `factures_editeur`, `lignes_facture_editeur`, `series_factures_editeur`, `paiements_factures_editeur`, `remboursements_commissions` | ABO50, ABO85, ADM30 |
 | Noter le virement | N25.16 | Enregistre, sans second opérateur, le virement reçu sur la facture ; une suspension pour impayé se lève au paiement du reste dû des factures échues. | `paiements_factures_editeur`, `factures_editeur`, `suspensions_societe`, `societes` | ABO85, ADM31, ADM59 |
-| Préparer le remboursement | N25.16 | Prépare le remboursement d’un crédit de la société ; il se fait à l’approbation d’un second opérateur. | `gestes_a_deux`, `paiements_factures_editeur`, `factures_editeur` | ABO50, ADM30 |
+| Préparer le remboursement | N25.16 | Prépare le remboursement du crédit d’un avoir ; il se fait à l’approbation d’un second opérateur. | `gestes_a_deux`, `paiements_factures_editeur`, `factures_editeur` | ABO50, ADM30 |
 | Préparer la résolution | N25.8 | Prépare la résolution du contrat pour impayé ; elle se fait à l’approbation d’un second opérateur. | `gestes_a_deux`, `abonnements`, `societes` | ADM30 |
 
 ### Sans effet
@@ -75,7 +75,7 @@ Vue du mois des abonnements, factures et avoirs de PILIQI (« Factures de PILIQI
 - `commissions_mois` : nombre et somme des commissions d'une société en un mois, écrits dans la transaction de chaque commission et recomptés chaque nuit.
 - `factures_editeur` : chaque facture et chaque avoir que PILIQI émet à une société : premier mois ou année payés en s'abonnant, abonnement du mois ou de l'année, hausse en cours d'année, factures au-delà, commissions des paiements en ligne ; une pièce émise ne change plus et se corrige par un avoir.
 - `lignes_facture_editeur` : lignes d'une facture ou d'un avoir de PILIQI, calculées une seule fois ; la TVA d'un taux est la somme de celles de ses lignes.
-- `paiements_factures_editeur` : chaque mouvement d'une facture ou d'un avoir de PILIQI : paiement, retour d'un paiement, crédit d'un avoir, ou excédent d'une facture payée en trop, imputé ou remboursé ; un avoir s'impute d'abord, dans la transaction qui l'émet, sur ce qui reste dû de la facture qu'il corrige ; un retour ne retire jamais le paiement.
+- `paiements_factures_editeur` : chaque mouvement d'une facture ou d'un avoir de PILIQI : paiement, retour d'un paiement, crédit d'un avoir, imputé ou remboursé, ou excédent d'un paiement, toujours remboursé ; un avoir s'impute d'abord, dans la transaction qui l'émet, sur ce qui reste dû de la facture qu'il corrige ; un retour ne retire jamais le paiement.
 - `relances_factures_editeur` : chaque avis envoyé pour une facture de PILIQI en retard, de la première relance à la résolution du contrat, une seule fois chacun.
 - `remboursements_commissions` : remboursement d'une commission que l'éditeur a fait à la main chez Stripe, vu par une notification ou par le rapprochement de la nuit, puis constaté par un avoir de PILIQI.
 - `series_factures_editeur` : série de numéros des factures et avoirs de PILIQI d'une société : son code tiré au hasard et son dernier numéro.

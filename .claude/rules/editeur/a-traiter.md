@@ -82,7 +82,6 @@ File « À traiter », gestes à deux personnes (liste, préparation, approbatio
 ## Points ouverts
 
 - N25.8 montre « un seul opérateur » pour clore une inscription, corriger un territoire, libérer le SIRET d’un établissement fermé et refuser après les pièces ; ADM30 met ces gestes à deux.
-- L’annulation d’une cession (Q25.10, ADM30) a son écran N25.8 sans action à son nom dans `gestes_a_deux`.
 
 ## Règles
 

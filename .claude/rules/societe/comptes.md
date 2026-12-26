@@ -62,7 +62,7 @@ Comptes de la société : création, rôles, autorisations, suspension, retrait 
 
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
-| E21.2 | `images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie`, `images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection`, `images-module-1d/images-module-21-E21.2-comptes-suspendus-et-retires`, `images-module-1d/images-module-21-E21.2-fiche-compte-dirigeant-non-salarie` | Comptes ; J. Masson ; Notes de frais |
+| E21.2 | `images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie`, `images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection`, `images-module-1d/images-module-21-E21.2-comptes-suspendus-et-retires`, `images-module-1d/images-module-21-E21.2-fiche-compte-dirigeant-non-salarie`, `images-module-1d/images-module-21-E21.2-fenetre-reactiver-un-compte`, `images-module-1d/images-module-21-E21.2-fenetre-reintegrer-un-compte` | Comptes ; J. Masson ; Notes de frais |
 | E4.13 | `images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe` | L. Fontaine ; Établissements ; Autorisations de société |
 | E9.10 | `images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique` | Comptes |
 | E9.8 | `images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee` | MOBILE EXPRESS ; Bonjour S. Haddad ; À faire ; Chiffre d’affaires HT par mois ; TVA à payer par mois (estimation) ; Chiffre d’affaires par établissement ; Vérification de la société ; Mon expert-comp… |

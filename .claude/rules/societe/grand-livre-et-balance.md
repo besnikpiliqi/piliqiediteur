@@ -36,6 +36,9 @@ Grand livre et balance de la société, lus des mêmes lignes d'écritures par c
 ### Sans effet
 
 - Télécharger (PDF)
+- Éditions
+- PDF
+- Tableur
 - Désigner une subdivision
 - Télécharger
 
@@ -49,6 +52,7 @@ Grand livre et balance de la société, lus des mêmes lignes d'écritures par c
 | --- | --- | --- |
 | N11.12 | `images-module-11/N11.12-balance-lue-administrateur-fontaine-sas-mobile-e` | Balance ; Période et niveau ; Balance au 03/12/2027 |
 | N11.17 | `images-module-11/N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma`, `images-module-11/N11.17-page-grand-livre-menu-entrepreneur-individuel-bn` | Balance ; Période et niveau ; Balance au 03/12/2027 ; Grand livre ; Compte et période ; 411 · Clients |
+| N11.25 | `images-module-1d/images-module-11-N11.25-editions` | Éditions de la société ; Balance âgée au 03/12/2027 ; Clients (411) ; Fournisseurs (401) |
 | N11.4 | `images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger`, `images-module-11/N11.4-fenetre-designer-une-subdivision`, `images-module-11/N11.4-fenetre-designer-une-subdivision-apres`, `images-module-11/N11.4-fenetre-ouvrir-une-subdivision`, `images-module-11/N11.4-fenetre-ouvrir-une-subdivision-apres`, `images-module-11/N11.4-grand-livre`, `images-module-1d/images-module-11-N11.4-grand-livre-administrateur`, `images-module-11/N11.4-grand-livre-aucun-mouvement`, `images-module-11/N11.4-grand-livre-telecharger`, `images-module-11/N11.4-grand-livre-un-etablissement`, `images-module-11/N11.4-plan-de-comptes-de-la-societe`, `images-module-1c/images-module-11-N11.4-grand-livre-administrateur` | Grand livre ; Compte et période ; 411 · Clients ; Plan de comptes ; Subdivisions archivées ; 512 · Banque ; 6037 · Variation des stocks de marchandises ; 707 · Ventes de marchandises |
 | N11.5 | `images-module-11/N11.5-balance`, `images-module-11/N11.5-balance-comptes-auxiliaires`, `images-module-11/N11.5-balance-correction-en-cours`, `images-module-11/N11.5-balance-ecart`, `images-module-11/N11.5-balance-un-etablissement`, `images-module-11/N11.5-fenetre-telecharger-balance-pdf-csv-xlsx`, `images-module-11/N11.5-fenetre-telecharger-balance-pdf-csv-xlsx-apres` | Balance ; Période et niveau ; Balance au 03/12/2027 ; Balance des clients (411) au 03/12/2027 ; Balance de Montreuil · Croix-de-Chavaux au 03/12/2027 |
 
@@ -92,4 +96,6 @@ Grand livre et balance de la société, lus des mêmes lignes d'écritures par c
 
 ## Règles
 
-Cette partie n’a aucune règle à elle seule : elle suit celles de ses fichiers communs et celles que citent ses boutons.
+### Comptabilité de la société
+
+- [CPT82] « Éditions », ouverte depuis « Balance » (décision de l'éditeur) : livre-journal, centralisateur mensuel, grand livre, balance et balance âgée des clients et des fournisseurs, sur une période de l'exercice, en PDF et en tableur, à qui lit la balance. La balance âgée range le restant dû de chaque tiers par jours de retard depuis l'échéance (à échoir, 1 à 30, 31 à 60, 61 à 90, plus de 90 jours), ses totaux égaux aux soldes de `411` et de `401` de la balance ; chaque édition s'inscrit au journal d'audit de la société et ne crée aucune écriture (détails : décision de Claude).

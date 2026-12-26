@@ -17,7 +17,7 @@ paths:
 
 # Écritures
 
-Écritures de la société : liste par journal et par mois, saisie au brouillard, pièce, validation, suppression d'un brouillard, aperçu du livre-journal en PDF et livre-journal des recettes et des dépenses d'un BNC ; c'est aussi la page d'arrivée de l'onglet « Comptabilité » du dossier en « Tenue dans PILIQI ». Les règles des écritures sont dans commun/ecritures-comptables, qui ne tient aucune table ; la partie tient les écritures, leurs lignes et les soldes de la société ; les gestes du dossier sur ces écritures sont aussi à cabinet/ecritures.
+Écritures de la société : liste par journal et par mois, saisie au brouillard, pièce, validation, suppression d'un brouillard, modèles d'écritures, aperçu du livre-journal en PDF et livre-journal des recettes et des dépenses d'un BNC ; c'est aussi la page d'arrivée de l'onglet « Comptabilité » du dossier en « Tenue dans PILIQI ». Les règles des écritures sont dans commun/ecritures-comptables, qui ne tient aucune table ; la partie tient les écritures, leurs lignes et les soldes de la société ; les gestes du dossier sur ces écritures sont aussi à cabinet/ecritures.
 
 ## Boutons qui l’ouvrent
 
@@ -38,10 +38,19 @@ paths:
 | Supprimer le brouillard | N11.2 | Efface le brouillard avec ses lignes. | `ecritures`, `lignes_ecriture` | CPT27 |
 | Extourner | N11.2 | Crée l’écriture d’extourne, liée à l’écriture validée, qui ne change pas. | `ecritures`, `lignes_ecriture`, `soldes_comptes_jour`, `lignes_a_lettrer` | CPT25, CPT27 |
 | Ouvrir ce compte | N11.3 | La fenêtre ouvre une subdivision du plan de la société depuis une écriture. | `comptes` | CCB56, CCB57, CCB61 |
+| Enregistrer le modèle | N11.23 | Crée ou change un modèle d’écriture de la société, dans une nouvelle version. | `modeles_ecriture` | CPT81, MET23 |
+| Désactiver (modèle) | N11.23 | Retire le modèle des choix, sans le supprimer. | `modeles_ecriture` | CPT81, MET18 |
+| Réactiver (modèle) | N11.23 | Remet le modèle dans les choix. | `modeles_ecriture` | CPT81, MET18 |
+| Créer le brouillard | N11.23 | Crée le brouillard d’après le modèle choisi. | `ecritures`, `lignes_ecriture`, `comptes` | CPT81, MET24, CPT27 |
 
 ### Sans effet
 
 - Saisir une écriture
+- Depuis un modèle
+- Modèles d’écritures
+- Nouveau modèle
+- Utiliser
+- Changer
 - Affecter une opération
 - Télécharger le livre-journal
 - Télécharger (tableur)
@@ -62,6 +71,7 @@ paths:
 | N11.17 | `images-module-11/N11.17-page-ecritures-menu-entrepreneur-individuel-bnc` | Écritures ; Mois de l’exercice 2027 |
 | N11.2 | `images-module-11/N11.2-apercu-pdf-livre-journal-societe`, `images-module-11/N11.2-autre-tenue`, `images-module-11/N11.2-brouillards-a-valider`, `images-module-11/N11.2-confirmation-suppression-brouillard`, `images-module-11/N11.2-confirmation-suppression-brouillard-apres`, `images-module-11/N11.2-ecritures`, `images-module-11/N11.2-ecritures-vide`, `images-module-11/N11.2-extourner`, `images-module-11/N11.2-figer-un-mois`, `images-module-1d/images-module-11-N11.2-lecture-seule`, `images-module-11/N11.2-mois-fige-de-lui-meme`, `images-module-11/N11.2-societe-suspendue`, `images-module-1c/images-module-11-N11.2-lecture-seule` | Écritures ; Mois de l’exercice 2027 ; Brouillards de novembre ; Écritures · opérations diverses |
 | N11.3 | `images-module-11/N11.3-saisie-compte-hors-plan`, `images-module-11/N11.3-saisie-compte-nouvelle-subdivision`, `images-module-11/N11.3-saisie-compte-nouvelle-subdivision-apres`, `images-module-11/N11.3-saisie-equilibree`, `images-module-11/N11.3-saisie-mois-fige`, `images-module-11/N11.3-saisie-non-equilibree`, `images-module-11/N11.3-saisie-validee`, `images-module-11/N11.3-saisie-vide` | Écritures ; Mois de l’exercice 2027 |
+| N11.23 | `images-module-1d/images-module-11-N11.23-modeles-d-ecritures`, `images-module-1d/images-module-11-N11.23-ecriture-depuis-un-modele` | Modèles d’écritures ; Les modèles de la société ; Écriture depuis un modèle |
 | N13.4 | `images-module-17/F17.12-N13.4-comptabilite-tenue-dans-piliqi`, `images-module-13/N13.4-comptabilite-exercice-clos`, `images-module-13/N13.4-comptabilite-lien-insuffisant`, `images-module-13/N13.4-comptabilite-tenue-dans-piliqi` | SAS Lebrun Mobile ; Écritures ; SARL Hôtel des Tilleuls |
 | N17.12 | `images-module-17/N17.12-mois-novembre-fige-confirmation-etat-fige`, `images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture`, `images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres` | SAS Lebrun Mobile ; Écritures |
 
@@ -138,6 +148,10 @@ paths:
 - `commun/isolation`, `commun/isolation-espace-de-la-societe`, `commun/developpement-et-securite`, `commun/ecrans-et-gestes`, `commun/emails-audit-et-fichiers`, `commun/conservation`, `commun/vitesse-et-tables-de-totaux`, `commun/outillage`, `commun/demandes-repetees`, `commun/isolation-cabinets`, `commun/ecritures-comptables`, `commun/plan-de-comptes-et-editions`, `commun/organisation`, `commun/tables-de-la-base`, `commun/securite-de-la-base`, `commun/fichiers-recus-et-place`, `commun/fonctions-de-la-societe`, `commun/ce-que-voit-un-cabinet`
 
 ## Règles
+
+### Comptabilité de la société
+
+- [CPT81] Modèles d'écritures de la société (décision de l'éditeur) : sur « Modèles d'écritures », ouverte depuis « Écritures », le propriétaire qui tient la comptabilité crée, change, désactive et réactive ses modèles, et « Depuis un modèle » en fait un brouillard ; ils suivent MET18 à MET20 et MET23 à MET25, avec le plan de comptes et le journal d'audit de la société. Dans un cabinet, ce sont ceux de « Méthodes du cabinet ». L'expert-comptable de la société ne les voit pas (cabinet et comptable : décision de Claude).
 
 ### Régime micro et régime réel
 

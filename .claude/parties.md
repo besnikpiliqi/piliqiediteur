@@ -146,6 +146,7 @@ Chaque partie a son fichier, `.claude/rules/<espace>/<partie>.md` : ses boutons 
 - `societe/lettrage` · Lettrage
 - `societe/livres-du-micro-entrepreneur` · Livres du micro-entrepreneur
 - `societe/parametres-fiscaux` · Paramètres fiscaux
+- `societe/pieces` · Pièces
 - `societe/recettes` · Recettes
 - `societe/remunerations` · Rémunérations
 - `societe/stock-et-occasions` · Stock et occasions

@@ -51,7 +51,7 @@ Connexion par identifiant, mot de passe et code de l’application ou clé de s�
 | --- | --- | --- |
 | F26.21 | `images-module-26/F26.21-deconnexion-espace-de-l-editeur` | Tableau de bord ; À traiter ; Alertes ; Aujourd’hui |
 | N25.1 | `images-module-25/N25.1-connexion-cle-de-securite`, `images-module-25/N25.1-connexion-compte-suspendu`, `images-module-25/N25.1-connexion-echec`, `images-module-25/N25.1-connexion-formulaire`, `images-module-25/N25.1-connexion-mot-de-passe-a-changer`, `images-module-25/N25.1-connexion-premiere-connexion-avis`, `images-module-25/N25.1-connexion-premiere-connexion-invitation`, `images-module-25/N25.1-connexion-session-expiree`, `images-module-25/N25.1-connexion-trop-d-essais` | Clé de sécurité ; Espace de l’éditeur ; Code à six chiffres ; Changer le mot de passe ; Dernière étape ; Bienvenue dans l’espace de l’éditeur |
-| N26.21 | `images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite`, `images-module-1d/images-module-26-N26.21-profil-cles-de-securite` | Votre profil ; Votre compte ; Votre nom ; Adresse e-mail ; Mot de passe ; Double authentification ; Vos appareils et connexions ; Connectés maintenant |
+| N26.21 | `images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite`, `images-module-1d/images-module-26-N26.21-fenetre-retirer-une-cle-de-securite`, `images-module-1d/images-module-26-N26.21-profil-cles-de-securite` | Votre profil ; Votre compte ; Votre nom ; Adresse e-mail ; Mot de passe ; Double authentification ; Vos appareils et connexions ; Connectés maintenant |
 
 ## Boutons qui ouvrent
 

@@ -79,7 +79,7 @@
    "q": "PILIQI convient-il à mon entreprise ?",
    "r": [
     "Oui si elle a un SIREN : société, entreprise individuelle, micro-entreprise, profession libérale ou association assujettie à la TVA. Vous cochez vos activités, et PILIQI ouvre ce qui leur sert.",
-    "Quatre cas ne s’inscrivent pas : un métier de la santé (médecin, infirmier, pharmacie, opticien…), dont les données demandent un hébergeur certifié ; une commune ou un établissement public administratif ; un assujetti unique à la TVA (un groupe déclaré ensemble) ; une entreprise de Nouvelle-Calédonie, de Polynésie française ou de Wallis-et-Futuna."
+    "Quatre cas ne s’inscrivent pas : un métier de la santé (médecin, infirmier, pharmacie, opticien…) ; une commune ou un établissement public administratif ; un assujetti unique à la TVA (un groupe déclaré ensemble) ; une entreprise de Nouvelle-Calédonie, de Polynésie française ou de Wallis-et-Futuna."
    ],
    "pas": [],
    "mots": [
@@ -846,10 +846,11 @@
   {
    "id": "sans-email",
    "rubrique": "acces",
-   "q": "Un vendeur sans adresse e-mail peut-il se connecter ?",
+   "q": "Mon équipe a-t-elle besoin d’une adresse e-mail pour se connecter ?",
    "r": [
-    "Oui. Chaque compte a un identifiant de 8 chiffres, donné par PILIQI, qui ne change jamais. Le vendeur le saisit avec son mot de passe.",
-    "S’il oublie son mot de passe, la personne qui gère son compte lui redonne l’accès."
+    "Non. Chaque compte a un identifiant de 8 chiffres, donné par PILIQI, qui ne change jamais. La personne le saisit avec son mot de passe.",
+    "Vous, le propriétaire, vous vous connectez avec votre adresse e-mail ou votre identifiant.",
+    "Si une personne oublie son mot de passe, celui qui gère son compte lui redonne l’accès."
    ],
    "pas": [],
    "mots": [
@@ -857,10 +858,11 @@
     "numéro",
     "connexion",
     "mail",
-    "salarié"
+    "salarié",
+    "vendeur"
    ],
    "regles": [
-    "CNX15"
+    "CNX21"
    ],
    "lien": null
   },

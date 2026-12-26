@@ -29,7 +29,7 @@
 
 - Le mandat bancaire que la société signe pour sa banque : les guides lus sur impots.gouv.fr datent de 2015 à 2022, et le site était en maintenance le 26/12/2026.
 - Qui peut envoyer pour la société : elle-même, son cabinet, son expert-comptable déclaré.
-- La demande de remboursement d'un crédit de TVA, les acomptes et le solde de l'impôt sur les sociétés, les départements d'outre-mer.
+- La demande de remboursement d'un crédit de TVA (formulaire n° 3519, envoyé avec la déclaration, règle PRR34), les acomptes et le solde de l'impôt sur les sociétés, les départements d'outre-mer.
 - L'environnement d'essai, l'accusé rendu et son délai, l'hébergement des données, la mise à jour des formulaires chaque année.
 
 ## Message à envoyer
@@ -40,7 +40,7 @@
 >
 > Pouvez-vous me dire :
 > 1. si votre service se branche à mon logiciel par une API, avec un environnement d'essai ;
-> 2. quelles déclarations et quels paiements il envoie ;
+> 2. quelles déclarations et quels paiements il envoie, et s'il envoie aussi la demande de remboursement d'un crédit de TVA (formulaire n° 3519) ;
 > 3. votre prix pour un éditeur, avec 100, 1 000 et 5 000 entreprises ;
 > 4. ce que chaque entreprise doit signer ou faire une première fois ;
 > 5. comment l'accusé ou le rejet des impôts revient dans mon logiciel ;

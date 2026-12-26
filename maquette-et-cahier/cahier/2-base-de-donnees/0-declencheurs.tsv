@@ -115,7 +115,7 @@ documentation_comptable	documentation_comptable_20_exercice_ouvert	refuse un exe
 documents_remis	documents_remis_20_lien_actif	refuse une remise hors d'un lien actif, relu sous verrou
 documents_remis	documents_remis_20_remplace_le_meme	refuse de remplacer un document d'une autre nature ou d'un autre exercice
 dossiers_cabinet	dossiers_cabinet_20_etat_du_lien	refuse un dossier lié dont le lien n'est pas actif, un dossier au lien terminé dont le lien est actif, et tout changement de lien autre que la reliaison d'un dossier au lien terminé à un lien actif d'une société du même SIREN
-dossiers_cabinet	dossiers_cabinet_20_lien_termine	au lien terminé, refuse tout changement autre que la reliaison et le montant à régler
+dossiers_cabinet	dossiers_cabinet_20_lien_termine	au lien terminé, refuse tout changement autre que la reliaison, le montant à régler et, quand il est fermé, l'établissement de facturation
 dossiers_cabinet	dossiers_cabinet_20_siren_du_client	refuse un SIREN qui n'est pas celui de la société du lien actif, et celui du cabinet lui-même
 dossiers_cabinet	dossiers_cabinet_20_etablissement_ouvert	refuse de choisir un établissement de facturation fermé, sauf, au rattachement d'une déclaration, le dernier fermé d'un cabinet sans établissement ouvert
 dsn_societe	dsn_societe_20_etats_suivis	refuse un retour à « à déposer », le rejet d'une DSN déjà rejetée, et un compte rendu qui n'en est pas un

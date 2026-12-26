@@ -6592,6 +6592,13 @@
         "a": "Une DSN rejetée redevient à déposer."
        },
        {
+        "c": "Motif du rejet",
+        "q": "Seulement quand l’état est « Rejetée » : ce que dit la réponse.",
+        "o": "Le compte rendu.",
+        "e": "Vide",
+        "a": "Corrigez la DSN, déposez-la de nouveau, puis notez ce dépôt."
+       },
+       {
         "c": "Code de votre application d’authentification",
         "libre": true,
         "q": "Le code à 6 chiffres affiché sur votre téléphone. Il confirme l’enregistrement.",
@@ -7504,6 +7511,13 @@
         "a": "Vérifiez tout avant d’arrêter les comptes."
        },
        {
+        "c": "Montant de 2026",
+        "q": "Le chiffre de l’année d’avant, ligne par ligne : la loi demande les deux années côte à côte. Puis « Enregistrer les cases ».",
+        "o": "Le bilan et le compte de résultat de l’année précédente.",
+        "e": "Capital et réserves : 76 431,21 €",
+        "a": "Pour une première année d’activité, laissez vide."
+       },
+       {
         "c": "Arrêter les comptes",
         "libre": true,
         "q": "Fige le bilan (ce que la société possède et doit), le compte de résultat (gains et pertes) et l’annexe.",
@@ -7826,6 +7840,27 @@
         "o": "Vos statuts.",
         "e": "Cochée",
         "a": "Sans cette case, ces deux formes de décision ne sont pas proposées."
+       },
+       {
+        "c": "Nom",
+        "q": "Le nom de chaque associé. « Ajouter un associé » ouvre une ligne de plus.",
+        "o": "Vos statuts, ou votre registre des mouvements de titres.",
+        "e": "J. Morel",
+        "a": ""
+       },
+       {
+        "c": "Part",
+        "q": "La part du capital de cet associé, en pourcentage.",
+        "o": "Vos statuts.",
+        "e": "85 %",
+        "a": "Le total des parts des associés présents fait 100 %."
+       },
+       {
+        "c": "Sorti le",
+        "q": "Seulement quand l’associé a vendu ou cédé toutes ses parts : la date. Sinon, laissez vide.",
+        "o": "L’acte de cession.",
+        "e": "Vide",
+        "a": "Ne supprimez pas la ligne : la date suffit."
        },
        {
         "c": "Délai d’approbation des statuts (autre SAS)",

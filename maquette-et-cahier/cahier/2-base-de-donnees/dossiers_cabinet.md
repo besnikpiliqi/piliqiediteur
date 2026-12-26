@@ -34,6 +34,6 @@
 - Index : (societe_id, denomination_cle) trigrammes — recherche d'un dossier par son nom
 - Index : (societe_id) où `a_regler > 0` — « À faire » : provision ou crédit qui reste à régler depuis la fin du lien
 - Déclencheur : `dossiers_cabinet_20_etat_du_lien` : refuse un dossier lié dont le lien n'est pas actif, un dossier au lien terminé dont le lien est actif, et tout changement de lien autre que la reliaison d'un dossier au lien terminé à un lien actif d'une société du même SIREN
-- Déclencheur : `dossiers_cabinet_20_lien_termine` : au lien terminé, refuse tout changement autre que la reliaison et le montant à régler
+- Déclencheur : `dossiers_cabinet_20_lien_termine` : au lien terminé, refuse tout changement autre que la reliaison, le montant à régler et, quand il est fermé, l'établissement de facturation
 - Déclencheur : `dossiers_cabinet_20_siren_du_client` : refuse un SIREN qui n'est pas celui de la société du lien actif, et celui du cabinet lui-même
 - Déclencheur : `dossiers_cabinet_20_etablissement_ouvert` : refuse de choisir un établissement de facturation fermé, sauf, au rattachement d'une déclaration, le dernier fermé d'un cabinet sans établissement ouvert

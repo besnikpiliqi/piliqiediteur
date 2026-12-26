@@ -813,7 +813,7 @@
    "partie": "etablissement/caisse",
    "question": "Comment vendre à une entreprise depuis la caisse ?",
    "reponse": [
-    "Choisissez l’entreprise comme client, ou créez-la avec « Nouveau client » ; en France, son SIREN est demandé. Vous lui devez une facture.",
+    "Choisissez l’entreprise comme client, ou créez-la avec « Nouveau client » ; en France, son SIREN est demandé. « Encaisser » émet alors sa facture, à la place du ticket.",
     "Si la caisse a donné un ticket, ouvrez « Retrouver un ticket » puis « Transformer en facture ». Vous pouvez aussi faire la facture depuis « Factures »."
    ],
    "etapes": [],
@@ -1039,10 +1039,10 @@
    ],
    "etapes": [
     "Ouvrez « Ma caisse » ou « Les caisses ».",
-    "Pour compter, touchez « Compter ».",
+    "Touchez « Fermer ma caisse » : la fenêtre « Compter la caisse » s’ouvre.",
     "Saisissez les espèces comptées et, si besoin, une note.",
     "Touchez « Enregistrer le comptage » : la caisse se ferme.",
-    "Sans compter, touchez « Fermer ma caisse » et confirmez, ou « Fermer sans compter »."
+    "Sans compter, touchez « Fermer sans compter »."
    ],
    "mots": [
     "fin de service",
@@ -1075,7 +1075,7 @@
    ],
    "etapes": [
     "Ouvrez « Ma caisse » ou « Les caisses ».",
-    "Touchez « Compter », avant de fermer la caisse.",
+    "Touchez « Fermer ma caisse » : la fenêtre « Compter la caisse » s’ouvre.",
     "Saisissez les espèces comptées et une note.",
     "Touchez « Enregistrer le comptage » : la caisse se ferme."
    ],
@@ -3204,7 +3204,7 @@
    "partie": "etablissement/factures",
    "question": "Comment annuler une facture et la refaire ?",
    "reponse": [
-    "« Annuler et refaire » sert à une facture électronique rejetée ou refusée : PILIQI crée un avoir interne, jamais envoyé, et un brouillon à corriger puis émettre. Il demande le code de votre application d’authentification.",
+    "« Annuler et refaire » sert à une facture électronique rejetée ou refusée : PILIQI crée un avoir interne, jamais envoyé, et un brouillon à corriger puis émettre.",
     "Pour toute autre facture émise, faites un avoir dans « Avoirs », puis une nouvelle facture."
    ],
    "etapes": [],
@@ -4097,7 +4097,7 @@
    "partie": "etablissement/avoirs",
    "question": "Puis-je annuler un avoir ?",
    "reponse": [
-    "Non, PILIQI ne propose pas de modifier ou de supprimer un avoir émis. Vérifiez bien l’aperçu avant de cliquer sur « Émettre l’avoir ».",
+    "Non, PILIQI ne propose pas de modifier ou de supprimer un avoir émis. Vérifiez bien l’aperçu avant de cliquer sur « Émettre l’avoir ». S’il est émis par erreur, refaites la vente : ce qui reste du crédit de l’avoir la règle.",
     "Seul un remboursement noté par erreur se corrige, par une contre-passation (une écriture inverse) qui rend le crédit au client."
    ],
    "etapes": [],
@@ -5586,7 +5586,7 @@
    "question": "Comment ajouter un service ou une prestation ?",
    "reponse": [
     "Un service se crée dans « Services » et n’a pas de stock. Son prix de référence, facultatif, est celui que la vente reprend ; sans lui, un vendeur autorisé fixe le prix à la vente.",
-    "Il faut l’autorisation « Services : modifier ». Fixer ce prix demande « Accorder des remises et fixer le prix d’un service »."
+    "Il faut l’autorisation « Services : créer ». Fixer ce prix demande « Remises et prix d’un service »."
    ],
    "etapes": [
     "Ouvrez « Services », puis « Nouveau service ».",
@@ -5702,7 +5702,7 @@
    "question": "Comment changer le prix d’un service ou ne plus le vendre ?",
    "reponse": [
     "Ouvrez « Services » et le service, puis « Modifier le service », changez le prix et « Enregistrer ». Pour ne plus le vendre, décochez « Proposé à la caisse ».",
-    "Changer ce prix demande aussi « Accorder des remises et fixer le prix d’un service ». La fiche demande « Services : modifier »."
+    "Changer ce prix demande aussi « Remises et prix d’un service ». La fiche demande « Services : modifier »."
    ],
    "etapes": [],
    "mots": [
@@ -5728,7 +5728,7 @@
    "question": "Comment PILIQI fait-il mes prix de vente ?",
    "reponse": [
     "PILIQI propose le prix d’un nouveau produit d’après son prix d’achat : il ajoute le bénéfice de votre barème et la TVA, puis arrondit si vous l’avez demandé. Un prix déjà fixé ne change jamais tout seul.",
-    "Réglez cela dans « Prix de vente », avec « Calculer automatiquement le prix de vente » coché, puis « Enregistrer ». Il vous faut l’autorisation « Prix de vente : régler »."
+    "Réglez cela dans « Prix de vente », avec « Calculer automatiquement le prix de vente » coché, puis « Enregistrer ». Il vous faut l’autorisation « Barème des prix de vente »."
    ],
    "etapes": [],
    "mots": [
@@ -6299,7 +6299,7 @@
    "question": "Mon fournisseur est en franchise de TVA : que saisir ?",
    "reponse": [
     "Saisissez les montants écrits sur sa facture. Elle ne porte pas de TVA, vous n’en déduisez donc aucune : remplacez la TVA proposée par celle de la facture, c’est-à-dire zéro.",
-    "Si l’écart dépasse la tolérance, PILIQI vous demande de confirmer et marque l’achat « TVA à vérifier »."
+    "PILIQI l’accepte sans confirmation : vous ne déduisez rien."
    ],
    "etapes": [],
    "mots": [
@@ -6481,7 +6481,7 @@
    "question": "Que devient le montant de l’avoir du fournisseur ?",
    "reponse": [
     "Il diminue ce qu’il vous reste à payer sur la facture d’achat. Cette facture ne change pas : sa fiche montre en orange, sous chaque ligne, ce qui a été retourné et par quel avoir.",
-    "La TVA à déduire baisse quand la note d’avoir du fournisseur est saisie."
+    "La TVA à déduire baisse quand la note d’avoir du fournisseur est saisie. Si l’achat était déjà payé, le fournisseur vous rembourse ou déduit la somme d’une autre facture : PILIQI ne suit pas cette somme."
    ],
    "etapes": [],
    "mots": [
@@ -6596,7 +6596,7 @@
    "partie": "etablissement/commandes-aux-fournisseurs",
    "question": "Comment annuler une commande ?",
    "reponse": [
-    "Une commande s’annule tant que rien n’en a été reçu. Comme la commande elle-même, l’annulation ne change ni le stock ni la TVA."
+    "Une commande s’annule tant que rien n’en a été reçu. Comme la commande elle-même, l’annulation ne change ni le stock ni la TVA. PILIQI ne prévient pas le fournisseur : écrivez-lui."
    ],
    "etapes": [
     "Ouvrez « Factures d’achat », puis « Commandes ».",
@@ -7713,7 +7713,7 @@
    "partie": "etablissement/chantiers",
    "question": "Quel taux de TVA pour des travaux chez un particulier ?",
    "reponse": [
-    "Le taux normal est 20 % en métropole. Un taux réduit, 10 % ou 5,5 %, est possible dans un logement achevé depuis plus de deux ans, hors construction neuve, si le service porte « Travaux dans un logement » et si le client confirme les conditions.",
+    "Le taux normal est 20 % en métropole. Un taux réduit, 10 % ou 5,5 %, est possible dans un logement achevé depuis plus de deux ans, hors construction neuve, si le service porte « Travaux dans un logement » et si le client confirme les conditions : 5,5 % pour les travaux de rénovation énergétique, 10 % pour les autres travaux d’amélioration, de transformation, d’aménagement ou d’entretien.",
     "En Guadeloupe, en Martinique et à La Réunion, le taux normal est 8,5 % et le taux réduit 2,1 %. En Corse, les travaux sont à 10 % sans rien demander."
    ],
    "etapes": [],
@@ -12822,7 +12822,7 @@
    ],
    "etapes": [
     "Dans « Votre profil », « Mes véhicules », choisissez « Ajouter un véhicule » avec sa carte grise.",
-    "Si votre menu d’établissement montre « Mes notes de frais », ouvrez-la, puis « Ajouter un trajet ».",
+    "Ouvrez « Mes notes de frais » ou, si vous êtes propriétaire ou administrateur, « Charges » filtrée sur « Indemnités kilométriques », puis « Ajouter un trajet ».",
     "Indiquez date, départ, arrivée, motif et kilomètres. Au premier trajet de l’année, ajoutez les kilomètres déjà indemnisés hors de PILIQI : ils ne changent plus ensuite.",
     "Choisissez « Déposer le trajet »."
    ],
@@ -13450,7 +13450,7 @@
    "partie": "societe/declaration-ca3",
    "question": "Je ne comprends pas un montant : comment poser une question à mon comptable ?",
    "reponse": [
-    "Au lieu de donner votre accord, cliquez sur « Poser une question ». Seul le propriétaire le peut, avec la fonction « TVA en temps réel ». Vous donnez ensuite votre accord quand la réponse de votre comptable vous convient."
+    "Au lieu de donner votre accord, cliquez sur « Poser une question ». Seul le propriétaire le peut, avec la fonction « TVA en temps réel ». Votre comptable vous répond dans « Échanges » ; donnez ensuite votre accord quand sa réponse vous convient."
    ],
    "etapes": [
     "Ouvrez « TVA ».",
@@ -13597,7 +13597,7 @@
     "Il faut au moins 760 € en cours d’année, ou 150 € en décembre ou au quatrième trimestre."
    ],
    "etapes": [
-    "Sur votre CA3, remplissez la ligne 26, puis déposez-la.",
+    "Sur votre CA3, remplissez la ligne 26, puis déposez-la avec le formulaire n° 3519.",
     "Ouvrez « TVA » et cliquez sur « Noter une CA3 ».",
     "Indiquez le montant demandé et le code, puis « Noter la CA3 »."
    ],
@@ -13814,7 +13814,7 @@
     "Si le dépassement vient de ventes faites hors de PILIQI, le propriétaire le signale, et cette case ne se décoche plus : les ventes à distance sont alors refusées jusqu’à la fin de l’année suivante, sauf inscription."
    ],
    "etapes": [
-    "Ouvrez « Ventes à distance dans l’Union ».",
+    "Dans « Paramètres fiscaux », ouvrez « Ventes à distance dans l’Union ».",
     "Sous « Seuil dépassé hors de PILIQI », cliquez sur « Cocher la case »."
    ],
    "mots": [
@@ -13845,7 +13845,7 @@
     "Notée par erreur, elle s’annule avec « Annuler cette note », un motif et votre code, tant qu’aucune vente n’a été taxée au guichet."
    ],
    "etapes": [
-    "Ouvrez « Ventes à distance dans l’Union ».",
+    "Dans « Paramètres fiscaux », ouvrez « Ventes à distance dans l’Union ».",
     "Cliquez sur « Noter l’inscription ».",
     "Indiquez les dates de demande et d’effet.",
     "Confirmez avec le code à 6 chiffres."
@@ -13882,7 +13882,7 @@
     "PILIQI prépare la déclaration de chaque trimestre, mais ne la transmet pas. Vous la déposez sur impots.gouv.fr avant la fin du mois qui suit, même sans vente, puis payez par virement. Le propriétaire, l’expert-comptable déclaré ou le chef de mission note ensuite le dépôt et le paiement."
    ],
    "etapes": [
-    "Ouvrez « Ventes à distance dans l’Union », puis « Guichet unique (OSS) », et téléchargez la déclaration.",
+    "Dans « Paramètres fiscaux », ouvrez « Ventes à distance dans l’Union », puis « Guichet unique (OSS) », et téléchargez la déclaration.",
     "Déposez-la sur impots.gouv.fr.",
     "Cliquez sur « Noter le dépôt ».",
     "Payez, puis cliquez sur « Noter le paiement »."
@@ -13918,7 +13918,7 @@
     "Demandez d’abord la sortie sur impots.gouv.fr, au moins 15 jours avant la fin du trimestre, puis le propriétaire la note dans PILIQI ; cette note ne s’efface pas. Ensuite, PILIQI refuse les ventes à distance, sauf nouvelle inscription notée. La dernière déclaration reste due."
    ],
    "etapes": [
-    "Ouvrez « Ventes à distance dans l’Union » et cliquez sur « Noter la fin de l’inscription ».",
+    "Dans « Paramètres fiscaux », ouvrez « Ventes à distance dans l’Union » et cliquez sur « Noter la fin de l’inscription ».",
     "Choisissez le motif : sortie demandée ou exclusion.",
     "Cliquez sur « Noter la fin » et confirmez avec le code."
    ],
@@ -14157,7 +14157,7 @@
    "question": "Comment changer la fin de mon exercice ?",
    "reponse": [
     "Choisissez le « Mois de fin d’exercice » dans « Paramètres fiscaux ». Il se verrouille à la première vente ; au régime micro et à la déclaration contrôlée, c’est toujours décembre. PILIQI garde aussi la date de fin de l’exercice en cours, à confirmer.",
-    "Ensuite, seul un changement légal de la date de clôture, sur procès-verbal, le modifie."
+    "Ensuite, seul un changement légal de la date de clôture, sur procès-verbal, le modifie : envoyez-le par « Écrire à l’éditeur », au menu du compte."
    ],
    "etapes": [
     "Choisissez le mois et cliquez sur « Enregistrer ».",
@@ -14688,7 +14688,7 @@
    ],
    "etapes": [
     "Ouvrez « Intégrations », puis « Ouvrir » sur le compte Stripe de la société.",
-    "Cochez l’acceptation de la commission, puis cliquez sur « Connecter votre compte Stripe ».",
+    "Cliquez sur « Connecter votre compte Stripe », puis cochez l’acceptation de la commission.",
     "Cliquez sur « Continuer vers Stripe » et confirmez avec le code à 6 chiffres.",
     "Chez Stripe, choisissez votre compte ou créez-en un.",
     "Au retour, cochez qu’il est à votre société, puis « Confirmer »."
@@ -14701,6 +14701,7 @@
     "lien de paiement"
    ],
    "boutons": [
+    "Continuer vers Stripe",
     "Confirmer (double authentification)",
     "Confirmer (compte Stripe)"
    ],
@@ -14900,7 +14901,7 @@
    ],
    "etapes": [
     "Ouvrez « À faire ».",
-    "Cliquez sur Ajouter « Votre comptable » et accepter, ou sur « Refuser la demande ».",
+    "Avec « Votre comptable » déjà dans votre abonnement, choisissez ce que le cabinet verra, puis « Accepter la demande » ; sans elle, « Ajouter « Votre comptable » et accepter ». Ou « Refuser la demande ».",
     "Confirmez avec la double authentification."
    ],
    "mots": [
@@ -14913,6 +14914,7 @@
    "boutons": [
     "Accepter l’invitation",
     "Refuser l’invitation",
+    "Accepter la demande",
     "Ajouter Votre comptable et accepter",
     "Refuser la demande"
    ],
@@ -16313,7 +16315,7 @@
    "partie": "societe/livres-du-micro-entrepreneur",
    "question": "Que déclarer à l’Urssaf : où trouver mon chiffre d’affaires ?",
    "reponse": [
-    "Ouvrez « Livre des recettes » et choisissez la période voulue avec « Du » et « Au » : il distingue les ventes, les services et les espèces, et se totalise par trimestre et par année. PILIQI ne voit pas les ventes faites hors de PILIQI."
+    "Ouvrez « Livre des recettes » et choisissez la période voulue avec « Du » et « Au » : il distingue les ventes, les services et les espèces, et se totalise par trimestre et par année. Si vous facturez la TVA, déclarez le montant hors taxes, que le livre donne aussi. PILIQI ne voit pas les ventes faites hors de PILIQI."
    ],
    "etapes": [],
    "mots": [
@@ -16486,7 +16488,7 @@
    "partie": "societe/impots-et-taxes",
    "question": "Comment noter un impôt déjà déclaré ou payé ?",
    "reponse": [
-    "Le propriétaire ou votre comptable note un dépôt fait hors de PILIQI (liasse, déclaration de résultats, comptes au greffe) : l’échéance passe à faite et le rappel s’arrête. PILIQI ne transmet rien."
+    "Le propriétaire ou votre comptable note un dépôt fait hors de PILIQI (liasse, déclaration de résultats, impôt sur les sociétés, comptes au greffe) ou un impôt payé, comme la CFE : l’échéance passe à faite et le rappel s’arrête. PILIQI ne transmet rien."
    ],
    "etapes": [
     "Ouvrez « Impôts et taxes », puis « Noter un dépôt ».",
@@ -16956,7 +16958,7 @@
    "partie": "societe/associes-et-dividendes",
    "question": "Comment enregistrer des dividendes ?",
    "reponse": [
-    "Une distribution se note avec sa décision, après l’approbation des comptes ; un acompte demande aussi un bilan. C’est au propriétaire, ou à votre comptable avec le partage juridique. Le paiement se fait au plus tard neuf mois après la clôture. PILIQI ne calcule aucun prélèvement : il note la déclaration 2777, à payer le 15 du mois suivant au plus tard."
+    "Une distribution se note avec sa décision, après l’approbation des comptes ; un acompte demande aussi un bilan certifié par un commissaire aux comptes. C’est au propriétaire, ou à votre comptable avec le partage juridique. Le paiement se fait au plus tard neuf mois après la clôture. PILIQI ne calcule aucun prélèvement : il note la déclaration 2777, à payer le 15 du mois suivant au plus tard."
    ],
    "etapes": [
     "Dans « Associés et dividendes », choisissez « Déposer une décision signée », puis « Déposer la décision ».",
@@ -17025,7 +17027,7 @@
     "Le propriétaire dépose, ou votre comptable, si vous lui avez ouvert le partage de la paie. Un nouveau dépôt du même mois et du même établissement remplace le précédent après confirmation."
    ],
    "etapes": [
-    "Dans « Rémunérations », ouvrez le dépôt du mois.",
+    "Dans « Rémunérations », cliquez sur « Déposer les pièces de paie ».",
     "Joignez les bulletins, le journal de paie, le fichier de la DSN et son compte rendu.",
     "Importez les lignes et saisissez les cotisations patronales.",
     "Choisissez « Déposer »."
@@ -17892,7 +17894,7 @@
    "partie": "societe/fournisseurs",
    "question": "Comment ajouter un fournisseur ?",
    "reponse": [
-    "Il vous faut l’autorisation « Fournisseurs : modifier ». Un fournisseur établi en France exige son SIREN ; ailleurs, son n° de TVA ou un autre identifiant."
+    "Il vous faut l’autorisation « Fournisseurs : créer ». Un fournisseur établi en France exige son SIREN ; ailleurs, son n° de TVA ou un autre identifiant."
    ],
    "etapes": [
     "Ouvrez « Fournisseurs ».",
@@ -18034,7 +18036,7 @@
    "partie": "societe/fournisseurs",
    "question": "Pourquoi n’ai-je pas le bouton « Nouveau fournisseur » ?",
    "reponse": [
-    "Ce bouton demande l’autorisation « Fournisseurs : modifier ». Sans elle, vous lisez les fiches sans pouvoir en créer. La page « Fournisseurs » elle-même n’existe que dans un établissement qui a l’activité « Revente d’articles »."
+    "Ce bouton demande l’autorisation « Fournisseurs : créer ». Sans elle, vous lisez les fiches sans pouvoir en créer. La page « Fournisseurs » elle-même n’existe que dans un établissement qui a l’activité « Revente d’articles »."
    ],
    "etapes": [],
    "mots": [

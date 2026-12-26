@@ -250,7 +250,7 @@ Espace cabinet :
    14. Juridique (E-M20-01 à E-M20-03)
    15. Conseil et pilotage (E-M21-01 à E-M21-04)
    16. Missions particulières (E-M23-01 à E-M23-03)
-3. Foyers fiscaux des dirigeants : un dossier par foyer, à part de la société (E-M22-01 à E-M22-03).
+3. Foyers fiscaux des dirigeants : un dossier par foyer, rattaché au dossier d'un client lié et jamais lu par la société (E-M22-01 à E-M22-03).
 4. Échéancier du portefeuille (E-M17-02).
 5. Temps et honoraires (E-M17-03).
 6. Liaisons : invitations envoyées et reçues, sociétés liées (E-M18-03).
@@ -850,7 +850,7 @@ La clôture définitive est irréversible : elle n'est possible qu'après une li
 ### Règles de gestion
 
 - RG-M12-01 : la clôture définitive demande une confirmation explicite (nom du dossier retapé) et une double authentification.
-- RG-M12-02 : seul l'expert-comptable signataire, ou le rôle délégué (RG-DR-05), peut clôturer définitivement.
+- RG-M12-02 : dans le cabinet, seul l'expert-comptable signataire, ou le rôle délégué (RG-DR-05), peut clôturer définitivement ; quand la lettre de mission prévoit la présentation des comptes, la clôture, celle du propriétaire de la société comprise, attend la révision visée au niveau 3.
 - RG-M12-03 : le total des à-nouveaux au débit égale le total au crédit et reprend les soldes du bilan de N.
 - RG-M12-04 : réserve légale = 5 % du bénéfice, diminué des pertes antérieures, jusqu'à ce qu'elle atteigne 10 % du capital.
 
@@ -1016,7 +1016,7 @@ La gestion interne suit, pour chaque dossier et sur tout le portefeuille, la let
 | EF-M17-02 | Tableau de production du portefeuille, filtrable par collaborateur et par échéance. | P1 | Vue de tous les dossiers du cabinet et de leur avancement. |
 | EF-M17-03 | Échéancier fiscal et juridique calculé par dossier (CA3, IS, CFE, CVAE, liasse, DAS2, assemblée, dépôt), avec alertes. | P1 | Calendrier de toutes les déclarations à faire, avec des alertes. |
 | EF-M17-04 | Saisie des temps par dossier et par mission (chronomètre, saisie, import) ; budget et réalisé ; boni et mali. | P2 | Temps passé sur chaque dossier, comparé au temps prévu. |
-| EF-M17-05 | Honoraires : forfait, abonnement mensuel, temps passé, proposés depuis la lettre de mission signée dans « Honoraires à facturer » ; chaque facture d'honoraires est une facture ordinaire de l'établissement de facturation du cabinet, facture électronique émise par une plateforme agréée, car le cabinet est lui-même soumis à la réforme ; un cabinet qui prélève ses honoraires le fait hors de Piliqi, qui note le paiement reçu au mode « prélèvement ». | P2 | Facturation des honoraires du cabinet à ses clients ; Piliqi ne prélève rien. |
+| EF-M17-05 | Honoraires : forfait, abonnement mensuel, temps passé, proposés depuis la lettre de mission signée dans « Honoraires à facturer » ; chaque facture d'honoraires est une facture ordinaire de l'établissement de facturation du cabinet, facture électronique émise par une plateforme agréée, car le cabinet est lui-même soumis à la réforme ; un cabinet qui prélève ses honoraires le fait hors de Piliqi, qui note le paiement reçu au mode « prélèvement ». Après la fin du lien, une seule dernière facture, pour le travail d'avant la fin. | P2 | Facturation des honoraires du cabinet à ses clients ; Piliqi ne prélève rien. |
 | EF-M17-06 | Rentabilité par dossier, par mission et par collaborateur. | P2 | Ce que chaque dossier rapporte au cabinet. |
 | EF-M17-07 | LCB-FT : questionnaire, niveau de risque, revue périodique, registre, alertes. | P2 | Suivi des obligations anti-blanchiment du cabinet. |
 | EF-M17-08 | Répartition des dossiers et des tâches ; flux « à faire, en cours, à superviser ». | P2 | Répartition du travail dans l'équipe. |
@@ -1184,7 +1184,7 @@ Recette : scénario R33 (section 33).
 
 ## 26. M22 · Fiscalité personnelle du dirigeant
 
-Le cabinet tient, à part de la société, le dossier du foyer fiscal du dirigeant : ses pièces, dont les bulletins, l'IFU et les relevés de dividendes que la société lui remet, ses notes et ses échéances ; Piliqi n'y calcule aucun impôt, n'y fait aucun inventaire du patrimoine, ne télétransmet aucune déclaration de revenus, et rien de la société ne s'y lit.
+Le cabinet tient, à part de la société, le dossier du foyer fiscal du dirigeant, rattaché à celui d'un client lié : ses pièces, dont les bulletins, l'IFU et les relevés de dividendes que la société lui remet, ses notes et ses échéances ; Piliqi n'y calcule aucun impôt, n'y fait aucun inventaire du patrimoine, ne télétransmet aucune déclaration de revenus, et rien de la société ne s'y lit.
 
 ### Écrans
 
@@ -1196,7 +1196,7 @@ Le cabinet tient, à part de la société, le dossier du foyer fiscal du dirigea
 
 | ID | Exigence | Priorité | En clair |
 | --- | --- | --- | --- |
-| EF-M22-01 | Créer un dossier « foyer fiscal » propre au dirigeant, distinct de la société, avec sa lettre de mission et son accord explicite. | P2 | Un dossier à part pour l'impôt sur le revenu du dirigeant, avec son accord. |
+| EF-M22-01 | Créer un dossier « foyer fiscal » propre au dirigeant, rattaché au dossier d'un client lié, jamais lu par la société ; sa lettre de mission et ses honoraires se tiennent hors de Piliqi. | P2 | Un dossier à part pour l'impôt sur le revenu du dirigeant, sans aucune facture dans Piliqi. |
 | EF-M22-02 | Ranger comme pièces du foyer la rémunération, les dividendes et l'IFU (formulaire 2561) que la société remet au dirigeant ; rien n'est repris de la société. | P2 | Les documents remis par la société au dirigeant sont rangés dans son dossier. |
 | EF-M22-03 | Aucun résultat d'un autre dossier n'est repris : Piliqi ne remplit aucune case de la déclaration de revenus. | P2 | Piliqi ne remplit pas la déclaration de revenus. |
 | EF-M22-04 | Revenus fonciers : calcul et déclaration 2044 hors de Piliqi ; leurs pièces se rangent dans le dossier du foyer. | P2 | Revenus des locations non meublées : traités hors de Piliqi. |
@@ -1480,7 +1480,7 @@ Un jalon n'est franchi que si les scénarios de recette de son périmètre passe
 | FAE / FNP | Facture à établir / facture non parvenue, constatée à la clôture |
 | FEC | Fichier des écritures comptables, export normalisé remis à l'administration |
 | Feuille maîtresse | Synthèse d'un cycle de révision : soldes, variations, justifications |
-| Foyer fiscal | Personnes imposées ensemble à l'impôt sur le revenu ; dans Piliqi, un dossier à part de la société (M22) |
+| Foyer fiscal | Personnes imposées ensemble à l'impôt sur le revenu ; dans Piliqi, un dossier à part de la société, rattaché à celui d'un client lié (M22) |
 | GED | Gestion électronique des documents |
 | Guichet unique | Site de l'INPI où se déposent, depuis le 1er janvier 2023, les formalités des entreprises |
 | IFU | Imprimé fiscal unique (2561) : déclaration des dividendes et intérêts versés, au plus tard le 15 février (CGI, ann. III, art. 49 D) |

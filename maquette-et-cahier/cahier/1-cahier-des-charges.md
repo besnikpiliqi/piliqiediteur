@@ -88,27 +88,27 @@ Neuf rôles couvrent les besoins : un droit se donne par rôle et par dossier, e
 
 | Action | Collaborateur | Chef de mission | Expert-comptable | Administrateur | Société liée | En clair |
 | --- | --- | --- | --- | --- | --- | --- |
-| Saisir ou modifier une écriture en brouillard | Oui | Oui | Oui | Non | Voir | Écrire une opération encore modifiable. |
-| Valider des écritures | Oui | Oui | Oui | Non | Voir | Rendre les écritures définitives. |
-| Clôturer une période | Non | Oui | Oui | Non | Voir | Fermer un mois : plus rien ne peut y entrer. |
-| Clôturer définitivement un exercice | Non | Non | Oui | Non | Voir | Fermer l'année pour toujours. |
-| Viser un cycle de révision | Niveau 1 | Niveau 2 | Niveau 3 | Non | Voir | Signer qu'une partie de la vérification est faite. |
+| Saisir ou modifier une écriture en brouillard | Oui | Oui | Oui | Non | Voir ; le propriétaire : oui, en « Tenue dans Piliqi » | Écrire une opération encore modifiable. |
+| Valider des écritures | Oui | Oui | Oui | Non | Voir ; le propriétaire : oui, en « Tenue dans Piliqi » | Rendre les écritures définitives. |
+| Clôturer une période | Non | Oui | Oui | Non | Voir ; le propriétaire : oui, en « Tenue dans Piliqi » | Fermer un mois : plus rien ne peut y entrer. |
+| Clôturer définitivement un exercice | Non | Non | Oui | Non | Voir ; le propriétaire : oui, en « Tenue dans Piliqi » | Fermer l'année pour toujours. |
+| Viser un cycle de révision | Niveau 1 | Niveau 2 | Niveau 3 | Non | Non | Signer qu'une partie de la vérification est faite. |
 | Télétransmettre une déclaration | Préparer | Oui | Oui | Non | Voir | Envoyer une déclaration aux impôts en ligne. |
 | Signer une attestation ou un rapport de mission (M15, M23) | Non | Non | Oui | Non | Voir | Engager la signature de l'expert-comptable. |
 | Exporter le FEC | Non | Oui | Oui | Non | Oui | Sortir le fichier de toute la comptabilité pour le fisc. |
 | Déposer les pièces de paie et noter la DSN (M19) | Avec le rôle paie | Avec le rôle paie | Oui | Non | Propriétaire : envoyer les variables (facultatif), déposer les pièces de paie, noter les DSN ; comptes « Paie » : voir les pièces et les DSN des établissements de leur portée | Ranger les fiches de paie faites hors de Piliqi et noter la déclaration sociale du mois (le chef de mission ne lit la paie qu'avec le rôle paie, « Équipe et dossiers du cabinet »). |
 | Préparer un acte, noter une formalité (M20) | Avec le rôle juridique | Avec le rôle juridique | Oui | Non | Propriétaire : tenir les associés, déposer la décision signée hors de Piliqi, noter la formalité | Rédiger les documents juridiques ; la signature et la formalité se font hors de Piliqi, puis se notent. |
-| Voir le foyer fiscal du dirigeant (M22) | S'il est dans l'équipe du dossier du foyer | S'il est dans l'équipe du dossier du foyer | S'il est dans l'équipe du dossier du foyer ou propriétaire du cabinet | Non | Le dirigeant concerné seul | Accéder au dossier du foyer fiscal du dirigeant, chaque consultation tracée. |
+| Voir le foyer fiscal du dirigeant (M22) | S'il est dans l'équipe du dossier du foyer | S'il est dans l'équipe du dossier du foyer | S'il est dans l'équipe du dossier du foyer ou propriétaire du cabinet | Non | Non | Accéder au dossier du foyer fiscal du dirigeant, chaque consultation tracée. |
 | Paramétrer plans, modèles et règles du cabinet | Non | Non | Oui | Oui | Non | Régler les modèles communs à tous les dossiers du cabinet. |
 | Gérer les utilisateurs et les droits | Non | Non | Non | Oui | Non | Créer les accès et dire qui peut faire quoi. |
-| Voir honoraires et rentabilité | Non | Son portefeuille | Oui | Oui | Ses honoraires et le temps passé | Voir ce que le dossier rapporte au cabinet. |
+| Voir honoraires et rentabilité | Non | Son portefeuille | Oui | Oui | Non : elle reçoit ses factures d'honoraires | Voir ce que le dossier rapporte au cabinet. |
 | Déposer des pièces, y compris à l'endroit où le cabinet les demande ; répondre aux questions | Oui | Oui | Oui | Non | Oui | Envoyer factures et réponses au cabinet. |
-| Proposer une liaison cabinet–société | Non | Oui | Oui | Oui | Oui | Inviter l'autre partie à se relier dans Piliqi. |
-| Accepter une liaison et choisir ce qui est partagé | Non | Non | Non | Non | Oui (administrateur de la société) | Accepter le lien et choisir ce qui est partagé. |
-| Mettre fin à une liaison | Non | Non | Oui | Oui | Oui (administrateur de la société) | Couper le lien entre le cabinet et le client. |
-| Voir tout le travail fait sur un dossier | Oui | Oui | Oui | Non | Oui, son dossier, en lecture | Suivre en direct ce que le cabinet fait sur le dossier. |
+| Proposer une liaison cabinet–société | Non | Non | Non | Oui (propriétaire du cabinet) | Oui (propriétaire de la société) | Inviter l'autre partie à se relier dans Piliqi. |
+| Accepter une liaison et choisir ce qui est partagé | Non | Non | Non | Oui (propriétaire du cabinet) | Oui (propriétaire de la société) | Accepter le lien et choisir ce qui est partagé. |
+| Mettre fin à une liaison | Non | Non | Par le refus de la mission | Oui (propriétaire du cabinet) | Oui (propriétaire de la société) | Couper le lien entre le cabinet et le client. |
+| Voir tout le travail fait sur un dossier | Oui | Oui | Oui | Non | Sa comptabilité, en lecture | Suivre ce que le cabinet fait sur la comptabilité du client. |
 
-« Voir » veut dire lecture seule, sur les mêmes écrans que le cabinet : la société suit en direct tout ce qu'il fait sur son dossier, sans pouvoir le modifier, et dépose chaque document demandé à l'endroit même de la demande. Seules exceptions (RG-M18-05) : la vigilance anti-blanchiment, la rentabilité et les notes internes du cabinet.
+« Voir » veut dire lecture seule : la société lit sa comptabilité à jour sur ses propres pages, sans pouvoir la modifier quand son comptable la tient, et dépose chaque document demandé à l'endroit même de la demande. Elle ne lit ni la révision, ni le temps passé, ni les honoraires suivis, ni la vigilance anti-blanchiment, ni la rentabilité, ni les méthodes, ni les notes internes du cabinet (RG-M18-05).
 
 ### Règles de gestion
 
@@ -118,9 +118,9 @@ Neuf rôles couvrent les besoins : un droit se donne par rôle et par dossier, e
 - RG-DR-04 : un lecteur externe reçoit un accès nominatif, en lecture seule, qui expire à la date fixée.
 - RG-DR-05 : l'administrateur peut déléguer la clôture définitive à un autre rôle, par un paramètre tracé.
 - RG-DR-06 : la société décide de la liaison : elle l'accepte, choisit ce qui est partagé et peut y mettre fin (section 4).
-- RG-DR-07 : un utilisateur du cabinet ne voit que les sociétés liées à son cabinet et affectées à son portefeuille ; un utilisateur de la société voit en lecture tout le travail fait sur son dossier, mais ni les autres dossiers ni l'organisation interne du cabinet.
+- RG-DR-07 : un utilisateur du cabinet ne voit que les sociétés liées à son cabinet et affectées à son portefeuille ; un utilisateur de la société lit la comptabilité de sa société selon son rôle, mais ni la révision, ni les autres dossiers, ni l'organisation interne du cabinet.
 - RG-DR-08 : les rôles Gestionnaire de paie et Juriste s'ajoutent au profil d'un collaborateur ; ils ouvrent la paie (M19) ou le juridique (M20), sans droit de valider des écritures comptables.
-- RG-DR-09 : les données des salariés (M19) et le foyer fiscal du dirigeant (M22) sont réservés aux rôles habilités du cabinet et, côté société, au propriétaire et aux comptes à qui il coche l'autorisation « Paie », chacun pour les seuls établissements de sa portée, ou au dirigeant concerné.
+- RG-DR-09 : les données des salariés (M19) sont réservées aux rôles habilités du cabinet et, côté société, au propriétaire et aux comptes à qui il coche l'autorisation « Paie », chacun pour les seuls établissements de sa portée ; le foyer fiscal du dirigeant (M22) est réservé à l'équipe de son dossier et au propriétaire du cabinet, jamais à la société.
 
 ## 3. Exigences réglementaires
 
@@ -209,18 +209,18 @@ La colonne « Partagé si » dépend du choix fait par la société quand elle a
 | Écritures comptables | Espace cabinet | Les deux | Toujours | Lecture seule côté société ; brouillards marqués « en cours » |
 | Déclarations, accusés, liasse, plaquette | Espace cabinet | Les deux, après publication | Toujours | Versions figées |
 | Lettre de mission ; procès-verbaux et décisions des associés, signés hors de Piliqi puis déposés | Espace cabinet | Les deux | Toujours | Signature électronique pour la lettre de mission seule |
-| Dossier de révision et temps passé sur le dossier | Espace cabinet | Les deux | Toujours | Lecture seule côté société |
+| Dossier de révision et temps passé sur le dossier | Espace cabinet | Espace cabinet seulement | Jamais | Privés au cabinet (RG-M18-05) |
 | Tableau de bord comptable | Calculé par Piliqi | Espace société | Toujours | Mis à jour à chaque période validée |
 | Vigilance anti-blanchiment, rentabilité, notes internes | Espace cabinet | Espace cabinet seulement | Jamais | Privés au cabinet (RG-M18-05) |
 
 ### 4.3 Règles de la liaison et de la synchronisation
 
-- RG-LI-01 : la liaison n'existe qu'après acceptation par un administrateur de la société.
+- RG-LI-01 : la liaison n'existe qu'avec l'accord du propriétaire de la société et de celui du cabinet.
 - RG-LI-02 : une société n'est liée qu'à un seul cabinet à la fois pour sa comptabilité.
 - RG-LI-03 : un document est enregistré une seule fois ; il apparaît dans les deux espaces selon ce que la société partage.
 - RG-LI-04 : une action faite dans un espace apparaît dans l'autre en moins d'une minute.
 - RG-LI-05 : la société ne peut pas supprimer un document déjà comptabilisé ; sa demande devient une question au cabinet.
-- RG-LI-06 : le cabinet ne voit rien en dehors de ce que la société partage ; la société voit en lecture tout le travail fait sur son dossier, brouillards et révision compris (exceptions en RG-M18-05).
+- RG-LI-06 : le cabinet ne voit rien en dehors de ce que la société partage ; la société lit sa comptabilité, brouillards compris, jamais la révision (RG-M18-05).
 - RG-LI-07 : les livrables publiés par le cabinet (déclarations, liasse, plaquette, attestation) apparaissent dans l'espace société en version figée ; le travail en cours y est visible en lecture, marqué « en cours ».
 - RG-LI-09 : quand une société change de cabinet, le nouveau cabinet accède à l'historique partagé par la société, sans import ; le dossier de révision de l'ancien cabinet ne lui est pas transmis.
 - RG-LI-10 : à la fin d'une liaison, la société garde toutes ses données ; le cabinet garde en lecture seule son dossier de révision et les livrables qu'il a produits, pour ses obligations de conservation.
@@ -1060,7 +1060,7 @@ La société cliente n'a pas d'outil à part : elle retrouve le travail du compt
 | EF-M18-15 | Accord de la société sur chaque déclaration de TVA préparée par le cabinet : seul le rôle qui a ce droit le donne (le propriétaire), ou pose une question à la place ; le cabinet télétransmet dès l'accord ; l'accusé de la DGFiP revient dans les deux espaces. | P1 | Le comptable n'envoie la TVA qu'après l'accord du dirigeant. |
 | EF-M18-16 | Rôles par établissement côté société, les mêmes que dans Piliqi : propriétaire, administrateur de tous les établissements, administrateur d'une partie des établissements, responsable d'établissement, vendeur. Chacun ne voit que les ventes, caisses et charges de ses établissements (le vendeur : ses propres charges). TVA, « Mon expert-comptable » et « Échanges » sont réservés au propriétaire et à l'administrateur de tous les établissements. Complète EF-M18-11. | P1 | Dans une chaîne de boutiques, chacun ne voit que son établissement ; la TVA et le lien avec le comptable restent au dirigeant. |
 | EF-M18-17 | Registres tenus dans Piliqi par la société, consultables par le cabinet et contrôlés chaque mois : livre de police (art. 321-7 du Code pénal, section 4.7), registre des téléphones avec IMEI, registre des dépôts, Z de caisse certifiés. Un écart devient une question à la société (EF-M18-04). | P2 | Le comptable vérifie chaque mois les registres obligatoires des établissements, comme celui des objets d'occasion. |
-| EF-M18-18 | Onglet « Ventes et achats » du dossier, côté cabinet : les seules pièces comptables des établissements (factures et tickets de vente, avoirs, encaissements, clôtures Z, achats validés, avoirs fournisseurs) ; un achat et un avoir fournisseur s'y lisent avec chacun des fichiers de leur pièce et leurs documents joints, une fois acceptés par leurs contrôles, jamais le contact, le compte bancaire ni les documents de la fiche du fournisseur (étude de la partie 20, IL20.2, 13/12/2026). Trois vues : Journaux, Mois par mois, Suivi des pièces. Chaque journal suit ce que la société partage ; export CSV par journal ; une pièce se marque traitée ou reçoit une question (EF-M18-04). Le cabinet n'ouvre aucun écran des établissements (RG-M18-07). | P1 | Le comptable voit les ventes et les achats des boutiques pour tenir la comptabilité, sans entrer dans les boutiques ni voir les clients de son client. |
+| EF-M18-18 | Onglet « Ventes et achats » du dossier, côté cabinet : les seules pièces comptables des établissements (factures et tickets de vente, avoirs, encaissements, clôtures Z, achats validés, avoirs fournisseurs) ; un achat et un avoir fournisseur s'y lisent avec chacun des fichiers de leur pièce et leurs documents joints, une fois acceptés par leurs contrôles, jamais le contact, le compte bancaire ni les documents de la fiche du fournisseur. Trois vues : Journaux, Mois par mois, Suivi des pièces. Chaque journal suit ce que la société partage ; export CSV par journal ; une pièce se marque traitée ou reçoit une question (EF-M18-04). Le cabinet n'ouvre aucun écran des établissements (RG-M18-07). | P1 | Le comptable voit les ventes et les achats des boutiques pour tenir la comptabilité, sans entrer dans les boutiques ni voir les clients de son client. |
 
 ### Règles de gestion
 
@@ -1068,9 +1068,9 @@ La société cliente n'a pas d'outil à part : elle retrouve le travail du compt
 - RG-M18-02 : une réponse de la société remonte sur la pièce ou l'opération concernée, dans l'espace cabinet.
 - RG-M18-03 : la double authentification est proposée aux utilisateurs de la société, et obligatoire pour signer ou gérer la liaison.
 - RG-M18-04 : aucun dossier n'existe avant que la société ait accepté le lien.
-- RG-M18-05 : restent privés au cabinet la vigilance anti-blanchiment (le Code monétaire et financier interdit d'informer le client d'une déclaration de soupçon), la rentabilité du dossier et les notes marquées « internes ».
+- RG-M18-05 : restent privés au cabinet la révision, le temps passé, les honoraires suivis, les méthodes, la vigilance anti-blanchiment (le Code monétaire et financier interdit d'informer le client d'une déclaration de soupçon), la rentabilité du dossier et les notes marquées « internes ».
 - RG-M18-06 : une demande de document apparaît sur l'élément qu'elle concerne, dans l'écran où il se trouve. Le document déposé à cet endroit s'y rattache seul ; la demande passe à « reçu », puis à « traité » quand le cabinet l'a utilisé.
-- RG-M18-07 : le cabinet ne voit des établissements que leurs pièces comptables, dans l'onglet « Ventes et achats » du dossier. Il n'ouvre ni leurs écrans, ni la liste de leurs clients, ni celle de leurs fournisseurs ; un nom n'apparaît que tel qu'il est écrit sur la pièce. Il ne saisit rien dans un établissement : la société saisit ses factures d'achat, le cabinet les lit. Sur sa page « Cabinet comptable », la société ne coche que des pièces : factures, paiements, avoirs, clôtures de caisse, factures d'achat, avoirs fournisseurs, charges, et le téléchargement par période. Aucun bouton « Voir comme le client ».
+- RG-M18-07 : le cabinet ne voit des établissements que leurs pièces comptables, dans l'onglet « Ventes et achats » du dossier. Il n'ouvre ni leurs écrans, ni la liste de leurs clients, ni celle de leurs fournisseurs ; un nom n'apparaît que tel qu'il est écrit sur la pièce. Il ne saisit rien dans un établissement : la société saisit ses factures d'achat, le cabinet les lit. Sur sa page « Mon expert-comptable », la société ne coche que des pièces : factures, paiements, avoirs, clôtures de caisse, factures d'achat, avoirs fournisseurs, charges, et le téléchargement par période. Aucun bouton « Voir comme le client ».
 
 Recette : scénarios R25 à R29 (section 33).
 
@@ -1209,7 +1209,7 @@ Le cabinet tient, à part de la société, le dossier du foyer fiscal du dirigea
 
 ### Règles de gestion
 
-- RG-M22-01 : le dossier du foyer n'est visible que du dirigeant concerné et, dans le cabinet, de l'équipe de son dossier selon ses rôles et du propriétaire du cabinet, chaque consultation tracée ; les autres associés de la société n'y ont pas accès.
+- RG-M22-01 : le dossier du foyer n'est visible que dans le cabinet, de l'équipe de son dossier selon ses rôles et du propriétaire du cabinet, chaque consultation tracée ; ni la société ni ses associés n'y ont accès.
 - RG-M22-02 : aucun montant n'est repris d'un autre dossier ni de la société ; une pièce rangée garde sa date et son auteur.
 - RG-M22-03 : Piliqi n'envoie aucune déclaration de revenus.
 
@@ -1427,7 +1427,7 @@ La recette s'appuie sur un dossier fictif dont tous les résultats sont connus a
 | R26 | Synchronisation d'une facture | Facture d'achat de 223,80 TTC reçue dans l'espace société | Dans la file du cabinet en moins d'une minute, badge « espace société », une seule pièce dans Piliqi | Vérifie qu'une facture du client arrive vite chez le cabinet. |
 | R27 | Dépôt à l'endroit de la demande | Le cabinet demande la pièce du virement de 450,00 du 15/11/2027 ; la société la dépose directement sur cette ligne, dans son écran Banque | Pièce rattachée à l'opération, demande passée à « reçu » ; le compte 471 peut être soldé | Vérifie que le client dépose une pièce là où le cabinet la demande. |
 | R28 | Fin de liaison | La société met fin à la liaison | La société garde ses données ; le cabinet garde en lecture son dossier de révision et ses livrables ; plus aucune synchronisation | Vérifie ce que chacun garde quand le lien s'arrête. |
-| R29 | Transparence pour la société | La société ouvre son dossier pendant la saisie de novembre 2027 | Elle voit les mêmes écrans que le cabinet : écritures en brouillard marquées « en cours », la révision et le temps passé, sans rien pouvoir modifier ; elle ne voit ni la vigilance anti-blanchiment ni la rentabilité | Vérifie que le client voit tout, sauf ce qui reste privé au cabinet. |
+| R29 | Transparence pour la société | La société ouvre son dossier pendant la saisie de novembre 2027 | Elle lit sa comptabilité sur ses propres pages, écritures en brouillard marquées « en cours », sans rien pouvoir modifier ; elle ne voit ni la révision, ni le temps passé, ni la vigilance anti-blanchiment, ni la rentabilité | Vérifie que le client lit sa comptabilité, et rien de ce qui reste privé au cabinet. |
 | R30 | Paie de novembre 2027 | Journal de paie et 8 bulletins (7 salariés et le président) établis hors de Piliqi et déposés pour l'établissement employeur ; brut total 28 050,00 ; cotisations patronales 7 293,00 | Totaux du dépôt égaux à ses 8 lignes ; nets à payer 21 460,00, égaux au virement du 26/11/2027 rapproché en banque ; écriture du journal PA saisie au brouillard depuis le journal de paie, équilibrée à 35 343,00 ; DSN « à déposer », échéance 15/12/2027 | Vérifie le dépôt de la paie du mois et son accord avec la banque. |
 | R31 | Variables et sortie d'un salarié | Variables envoyées par la société le 25/11 par un échange « Paie » : absence « maladie » de K. Diallo du 18 au 20/11, sans motif ni certificat ; prime de chantier de 150,00 pour T. Bernard ; 6 heures supplémentaires de E. Masson ; sortie de E. Masson le 30/11, fin de son CDD | Variables lues dans le cabinet par le gestionnaire de paie et le signataire seuls ; un certificat joint à l'absence est refusé ; bulletins, documents de sortie et DSN de fin de contrat faits hors de Piliqi, puis déposés et notés | Vérifie l'envoi des absences et des primes sans donnée de santé, et le départ d'un salarié. |
 | R32 | Transfert du siège | Décision signée par les deux associés le 29/10/2027, hors de Piliqi, puis déposée ; annonce publiée le 05/11 ; formalité faite sur le guichet unique le 08/11, hors de Piliqi, puis notée avec son récépissé | Opération « en cours » tant que le Kbis n'est pas noté ; à son retour, nouvelle adresse dans la fiche dossier et sur les factures | Vérifie le suivi d'une formalité jusqu'au Kbis. |

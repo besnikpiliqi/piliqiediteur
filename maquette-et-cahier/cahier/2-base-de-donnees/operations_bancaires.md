@@ -5,8 +5,8 @@
 - Reprend : nouvelle
 - Rôle : une opération d'un relevé importé, son affectation ou sa mise en attente, et son classement dans « Recettes et dépenses ».
 - Règles : CCB35-42, CPT30,64, GUO69,82, ECH28, ISS51, ISC37, PRO27, TDB47, DRE20, VIT71, CSE18, TBS27
-- Droits : ajouter, modifier (etat, motif_attente, ecriture_id, paiement_oss_id, recette, piece_deposee_id, transmission_id, poste, classee_le, classee_par_nom, lien_id, cabinet_id, classee_par_id, classee_par_cabinet_id)
-- Formulaire : motif_attente, recette, poste
+- Droits : ajouter, modifier (etat, motif_attente, ecriture_id, paiement_oss_id, recette, origine_recette, piece_deposee_id, transmission_id, poste, classee_le, classee_par_nom, lien_id, cabinet_id, classee_par_id, classee_par_cabinet_id)
+- Formulaire : motif_attente, recette, origine_recette, poste
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement
 - Lecture : comptable
 - Auteurs : classee_par facultatif
@@ -28,6 +28,7 @@
 | ecriture_id | → ecritures | oui | — | écriture qui l'affecte ou la met en attente, ou son brouillard ; revient à celle d'avant quand l'affectation se défait |
 | paiement_oss_id | → paiements_oss | oui | — | paiement noté du guichet unique (OSS) que l'opération solde ; vidé quand l'affectation se défait |
 | recette | booléen | non | false | recette sans document de PILIQI, montrée dans « Recettes » |
+| origine_recette | liste(assurance_maladie, plateforme_reservation, autre) | oui | — | origine d'une recette sans document de PILIQI |
 | piece_deposee_id | → pieces_deposees | oui | — | justificatif joint à l'opération |
 | transmission_id | → transmissions_pdp | oui | — | facture électronique reçue jointe à l'opération |
 | poste | texte(1,100) | oui | — | poste de la déclaration de résultats, validé dans « Recettes et dépenses » ; la proposition de PILIQI se calcule à la lecture |
@@ -45,6 +46,7 @@
 - Contrôle : `operations_bancaires_hors_de_la_banque` : `usage = 'banque' OR (etat = 'a_affecter' AND num_nonnulls(ecriture_id, paiement_oss_id, piece_deposee_id, transmission_id) = 0 AND NOT recette)` — une ligne importée pour « Recettes et dépenses » ne s'affecte jamais
 - Contrôle : `operations_bancaires_une_piece_au_plus` : `num_nonnulls(piece_deposee_id, transmission_id) <= 1`
 - Contrôle : `operations_bancaires_recette_entrante` : `NOT recette OR montant > 0`
+- Contrôle : `operations_bancaires_origine_d_une_recette` : `recette = (origine_recette IS NOT NULL)` — une recette sans document dit son origine
 - Contrôle : `operations_bancaires_classement_entier` : `num_nonnulls(poste, classee_le, classee_par_nom) IN (0, 3) AND num_nonnulls(classee_par_id, classee_par_cabinet_id) = CASE WHEN poste IS NULL THEN 0 ELSE 1 END`
 - Index : (societe_id, usage, date_operation DESC, id DESC) — opérations de la page « Banque » et lignes de « Recettes et dépenses »
 - Index : (societe_id, compte_bancaire_id, date_operation DESC, id DESC) — opérations d'un compte, et état de rapprochement

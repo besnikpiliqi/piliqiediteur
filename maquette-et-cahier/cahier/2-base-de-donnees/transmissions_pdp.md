@@ -6,7 +6,7 @@
 - Rôle : un dépôt à la plateforme agréée (document, opération internationale, journée ou période d'e-reporting), dont l'uuid est la référence, ou une facture reçue d'elle.
 - Règles : FEL14,29-51,70-73,86,100-118,120-123, ISS47, TDB44, VIT64, DRE18,29, ACS48,101, CSE16, TAB58,94, CHT46
 - Droits : ajouter, modifier (statut, statut_maj_le, motif_code, motif_texte, transmission_externe_id, format, chemin, taille, empreinte, periode_id, close_le, motif_classement, facture_achat_id, avoir_fournisseur_id, charge_id, compte_verifie_le, compte_verifie_par_id)
-- Formulaire : motif_code, motif_texte, motif_classement
+- Formulaire : code_routage_client, motif_code, motif_texte, motif_classement
 - Conservation : dix ans, sans effacement, même après la déconnexion
 
 | Colonne | Type | Nul | Défaut | Sens |
@@ -23,6 +23,7 @@
 | echeance_le | jour | oui | — | échéance de la période, d'après le régime en vigueur à son premier jour |
 | periode_id | → transmissions_pdp | oui | — | période du SIREN qui a pris la journée |
 | reprend_id | → transmissions_pdp | oui | — | dépôt que celui-ci reprend : refus de la conversion, erreur de routage, ou période qu'il rectifie |
+| code_routage_client | texte(1,100) | oui | — | code de routage du client, saisi en redéposant une facture, hors du document signé ; vide : l'adresse que donne l'annuaire |
 | statut | liste(a_rattraper, en_preparation, refusee_conversion, envoyee, deposee, transmise, rejetee, refusee, en_litige, approuvee, encaissee_partiellement, encaissee, incident, recue) | non | — | état ; « a_rattraper » attend « Tout transmettre » ou « Tout rattraper », « envoyee » attend la réponse, « transmise » est une journée dont la période est acceptée |
 | statut_maj_le | instant | non | — | instant de cet état |
 | motif_code | texte(1,60) | oui | — | code du refus, du rejet ou du litige |
@@ -70,6 +71,7 @@
 - Contrôle : `transmissions_pdp_facture_recue_entiere` : `num_nonnulls(type_recu, numero, date_facture, vendeur_nom, vendeur_siren, total_ht, total_tva, total_ttc, destinataire_adresse) = CASE WHEN nature = 'recue' THEN 9 ELSE 0 END AND (nature = 'recue' OR num_nonnulls(vendeur_siret, destinataire_siret, incertitude, rib_fournisseur_id, compte_recu_fin) = 0) AND (nature <> 'recue' OR (reprend_id IS NULL AND close_le IS NULL AND transmission_externe_id IS NOT NULL AND chemin IS NOT NULL))`
 - Contrôle : `transmissions_pdp_statut_de_sa_nature` : `CASE nature WHEN 'recue' THEN statut IN ('recue', 'en_litige', 'refusee') WHEN 'journee' THEN statut IN ('a_rattraper', 'en_preparation', 'envoyee', 'deposee', 'transmise', 'incident') WHEN 'periode' THEN statut IN ('a_rattraper', 'en_preparation', 'envoyee', 'deposee', 'rejetee', 'incident') ELSE statut NOT IN ('transmise', 'recue') END`
 - Contrôle : `transmissions_pdp_classement_motive` : `motif_classement IS NULL OR (nature = 'recue' AND close_le IS NOT NULL AND motif_classement ~ '\S')`
+- Contrôle : `transmissions_pdp_routage_d_une_facture_emise` : `code_routage_client IS NULL OR (nature = 'document' AND facture_id IS NOT NULL AND code_routage_client ~ '^[A-Za-z0-9_/+-]+$')`
 - Contrôle : `transmissions_pdp_transmise_par_sa_periode` : `statut <> 'transmise' OR periode_id IS NOT NULL`
 - Contrôle : `transmissions_pdp_refus_motive` : `(statut NOT IN ('refusee', 'rejetee', 'refusee_conversion') OR motif_code IS NOT NULL) AND (motif_texte IS NULL OR motif_texte ~ '\S')`
 - Contrôle : `transmissions_pdp_fichier_entier` : `num_nonnulls(format, chemin, taille, empreinte) IN (0, 4) AND (empreinte IS NULL OR empreinte ~ '^[0-9a-f]{64}$')`
@@ -85,7 +87,7 @@
 - Index : (societe_id, flux, du) où `nature = 'journee' AND close_le IS NULL` — journées d'une période, tâche qui la forme ou la suit
 - Index : (societe_id, statut_maj_le) où `statut IN ('en_preparation', 'envoyee', 'incident') AND close_le IS NULL` — tâche qui reprend un dépôt interrompu ou relit sa réponse
 - Index : (societe_id, etablissement_id, created_at, id) où `compte_recu_different AND compte_verifie_le IS NULL` — carte « Comptes bancaires à vérifier »
-- Figé : toujours : nature, facture_id, avoir_id, flux, du, au, echeance_le, reprend_id, type_recu, numero, date_facture, vendeur_nom, vendeur_siren, vendeur_siret, total_ht, total_tva, total_ttc, destinataire_adresse, destinataire_siret, incertitude, rib_fournisseur_id, compte_recu_fin, compte_recu_different
+- Figé : toujours : nature, facture_id, avoir_id, flux, du, au, echeance_le, reprend_id, code_routage_client, type_recu, numero, date_facture, vendeur_nom, vendeur_siren, vendeur_siret, total_ht, total_tva, total_ttc, destinataire_adresse, destinataire_siret, incertitude, rib_fournisseur_id, compte_recu_fin, compte_recu_different
 - Figé : quand `chemin IS NOT NULL` : format, chemin, taille, empreinte — un fichier déposé ou reçu ne change plus
 - Figé : quand `transmission_externe_id IS NOT NULL` : transmission_externe_id
 - Figé : quand `close_le IS NOT NULL` : close_le, statut, motif_code, motif_texte — un dépôt repris garde son dernier état

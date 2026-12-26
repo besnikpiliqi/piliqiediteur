@@ -5,8 +5,8 @@
 - Reprend : nouvelle
 - Rôle : le dossier d'un client dans son cabinet, un par SIREN, né dans la transaction du lien et gardé après sa fin.
 - Règles : EQC59-65,72,74, TBS14,16-18,20,24, CBS15,16,29,43,48,50, ISC19,33,39,40,77, VIT40,41, CSE34, DRE25
-- Droits : ajouter, modifier (siren, denomination, etat, lien_id, client_societe_id, etablissement_facturation_id, a_regler)
-- Formulaire : etablissement_facturation_id
+- Droits : ajouter, modifier (siren, denomination, etat, lien_id, client_societe_id, etablissement_facturation_id, acces_espace_pro_le, mandat_sepa_honoraires_le, a_regler)
+- Formulaire : etablissement_facturation_id, acces_espace_pro_le, mandat_sepa_honoraires_le
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements
 
 | Colonne | Type | Nul | Défaut | Sens |
@@ -18,6 +18,8 @@
 | lien_id | → liens_cabinet | non | — | lien du dossier, ou son dernier lien |
 | client_societe_id | → societes | non | — | société cliente de ce lien |
 | etablissement_facturation_id | → etablissements | non | — | établissement du cabinet où se font la fiche client et les factures d'honoraires |
+| acces_espace_pro_le | jour | oui | — | case « Accès à l'espace professionnel (avis de CFE, compte fiscal) » : jour où elle est cochée ; vide : elle ne l'est pas |
+| mandat_sepa_honoraires_le | jour | oui | — | case « Mandat SEPA pour les honoraires » : jour où elle est cochée ; vide : elle ne l'est pas |
 | a_regler | centimes(0,999999999999) | non | 0 | provisions et crédits qui restent à régler depuis la fin du lien ; dossier lié : parts rendues notées qui attendent leur avoir d'acompte |
 
 - Unique : (societe_id, siren)

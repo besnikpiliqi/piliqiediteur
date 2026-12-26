@@ -391,7 +391,7 @@
    "id": "courrier-absent",
    "rubrique": "inscription",
    "q": "Le courrier n’arrive pas",
-   "html": "<p>Un nouveau courrier se demande 15 jours après le premier. Ensuite, l’éditeur traite votre cas sur pièces.</p>",
+   "html": "<p>Un nouveau courrier se demande 15 jours après le premier. S’il n’arrive toujours pas, écrivez à l’éditeur, qui suit votre courrier avec vous. Ce que vous avez payé n’est pas remboursé.</p>",
    "regles": [
     "INS33"
    ],

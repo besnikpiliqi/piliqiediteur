@@ -18,7 +18,7 @@
 | couverts | petit(1,500) | oui | — | nombre de couverts d'une table |
 | remise_fidelite | booléen | non | false | remise de fidélité appliquée au panier ; son montant se calcule à l'encaissement |
 | mis_en_attente_le | instant | oui | — | instant de la mise en attente |
-| lignes | json | non | — | lignes saisies : uuid de chaque fiche, quantité, mode et remise, et pour un séjour vendu à la caisse son hébergement, son arrivée, ses nuits et leur prix, ses personnes, ses exonérations et sa plateforme ; le prix d'une fiche se relit sur elle |
+| lignes | json | non | — | lignes saisies : uuid de chaque fiche, quantité, mode, remise, prix que le vendeur a saisi à la main et choix « TVA sur le prix total » d'un article d'occasion, et pour un séjour vendu à la caisse son hébergement, son arrivée, ses nuits et leur prix, ses personnes, ses exonérations et sa plateforme ; le prix d'une fiche que personne n'a changé se relit sur elle |
 
 - Unique : `paniers_caisse_un_en_cours_par_vendeur` : (etablissement_id, vendeur_id) où `mis_en_attente_le IS NULL`
 - Unique : (etablissement_id, jeton)

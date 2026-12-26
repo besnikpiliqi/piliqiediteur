@@ -24,7 +24,7 @@
 | tva_deduite_apres | grand(0,99999999999999) | non | 0 | TVA déduite moyenne d'une unité après le mouvement, en dix-millièmes d'euro, tenue comme le coût moyen |
 | facture_id | → factures | oui | — | ticket ou facture d'une vente |
 | avoir_id | → avoirs | oui | — | avoir d'un retour du client |
-| facture_achat_id | → factures_achat | oui | — | facture d'achat qui entre le stock ; pour une correction de coût, l'achat dont la facture ou la déclaration en douane arrive, ou la facture de frais qui lui est rattachée |
+| facture_achat_id | → factures_achat | oui | — | facture d'achat qui entre le stock ; pour une correction de coût, l'achat dont la facture ou la déclaration en douane arrive, ou la facture de frais qui lui est rattachée, ou l'achat dont un avoir sans retour baisse le coût de ce qui reste en stock |
 | avoir_fournisseur_id | → avoirs_fournisseur | oui | — | avoir d'un retour au fournisseur |
 | inventaire_ouverture_id | → inventaires_ouverture | oui | — | inventaire d'ouverture validé |
 | objet_rachete_id | → objets_rachetes | oui | — | objet inscrit au livre de police |

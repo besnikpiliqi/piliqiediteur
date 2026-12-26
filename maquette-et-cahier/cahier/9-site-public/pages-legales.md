@@ -271,7 +271,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 - Vient de : « Inscription et vérification de la société » (« Propriétaire »).
 
 **CG10 · La clôture sans code**
-- Phrase : « Sans saisie du code dans les 30 jours qui suivent le dernier courrier, l'inscription est close et le SIREN libéré. L'adresse du propriétaire cesse alors d'être une adresse de connexion. »
+- Phrase : « Sans saisie du code dans les 30 jours qui suivent le dernier courrier, l'inscription est close et le SIREN libéré ; ce que vous avez payé n'est pas remboursé. Si le courrier n'arrive pas, vous en demandez un nouveau à partir du quinzième jour, puis vous écrivez à l'éditeur, qui suit votre courrier avec vous. Si PILIQI refuse lui-même votre inscription, il vous rend ce paiement en entier. L'adresse du propriétaire cesse alors d'être une adresse de connexion. »
 - Source : —.
 - Vient de : « Inscription et vérification de la société » (« Clôture de l'inscription »).
 

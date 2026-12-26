@@ -3,8 +3,8 @@
 - Niveau : Établissement
 - Partie : etablissement/sejours-en-cours
 - Reprend : nouvelle
-- Rôle : ligne de la note d'un séjour : des nuitées, une consommation, ou l'annulation d'une ligne.
-- Règles : HCL29,31-33,51,55-57, CAC87, PTV62
+- Rôle : ligne de la note d'un séjour : des nuitées, une consommation, ou l'annulation d'une ligne ; celles du séjour d'une facture au brouillon s'écrivent à son émission.
+- Règles : HCL116, HCL29,31-33,51,55-57, CAC87, PTV62
 - Droits : ajout seul
 - Formulaire : produit_id, service_id, description, quantite, prix_unitaire_ttc, taux_tva, consommation, premiere_nuit, personnes, mineurs, saisonniers, hebergement_urgence, loyer_sous_seuil, domicilies, motif_annulation
 - Conservation : dix ans, sans effacement
@@ -39,4 +39,4 @@
 - Contrôle : `lignes_sejour_mode_d_une_consommation` : `consommation IS NULL OR sorte = 'consommation'`
 - Contrôle : `lignes_sejour_nuitees_completes` : `num_nonnulls(premiere_nuit, personnes) = CASE WHEN sorte = 'nuitees' THEN 2 ELSE 0 END`
 - Contrôle : `lignes_sejour_exonerees_parmi_les_occupants` : `mineurs + saisonniers + hebergement_urgence + loyer_sous_seuil + domicilies <= coalesce(personnes, 0)`
-- Déclencheur : `lignes_sejour_20_sejour_en_cours` : le séjour verrouillé en partage, refuse une ligne d'un séjour fermé, et l'annulation d'une annulation
+- Déclencheur : `lignes_sejour_20_sejour_en_cours` : le séjour verrouillé en partage, refuse une ligne d'un séjour fermé ou dont la facture est au brouillon, et l'annulation d'une annulation

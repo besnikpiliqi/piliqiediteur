@@ -4027,6 +4027,37 @@
    ]
   },
   {
+   "id": "payer-avec-un-avoir",
+   "espace": "etablissement",
+   "page": "caisse",
+   "partie": "etablissement/caisse",
+   "question": "Mon client veut payer avec son avoir : comment faire ?",
+   "reponse": [
+    "Un client qui a une fiche : le crédit de son avoir se retire tout seul de ce qu’il doit. Le client comptoir présente son bon d’avoir.",
+    "Si l’avoir ne suffit pas, ajoutez un second mode pour le reste."
+   ],
+   "etapes": [
+    "Dans le règlement, choisissez le mode « Avoir (bon d’avoir) ».",
+    "Saisissez le numéro du bon et son code de contrôle.",
+    "Touchez « Ajouter un mode de paiement » s’il reste à payer, puis « Encaisser »."
+   ],
+   "mots": [
+    "bon d’avoir",
+    "crédit",
+    "avoir",
+    "utiliser un avoir",
+    "déduire"
+   ],
+   "boutons": [
+    "Encaisser"
+   ],
+   "fonction": null,
+   "regles": [
+    "PAI18",
+    "PAI50"
+   ]
+  },
+  {
    "id": "noter-remboursement-dun-avoir",
    "espace": "etablissement",
    "page": "avoirs",
@@ -9993,7 +10024,7 @@
    "partie": "societe/verification",
    "question": "Où saisir le code du courrier ?",
    "reponse": [
-    "Dans la page « Vérification » de votre espace. Le code vaut 30 jours ; sans lui, l’inscription est ensuite close.",
+    "Dans la page « Vérification » de votre espace. Le code vaut 30 jours ; sans lui, l’inscription est ensuite close, sans remboursement.",
     "La personne qui le saisit devient le propriétaire de la société. Si elle n’est pas la personne inscrite, les comptes créés avant sont retirés.",
     "Les ventes s’ouvrent ensuite, une fois votre régime de TVA choisi, là où il se choisit."
    ],
@@ -10019,9 +10050,9 @@
     "INS43",
     "INS44",
     "INS51",
+    "INS93",
     "SOC59",
-    "TER16",
-    "INS48"
+    "TER16"
    ]
   },
   {
@@ -10032,7 +10063,7 @@
    "question": "Le courrier n’arrive pas",
    "reponse": [
     "Le propriétaire peut demander un seul nouveau courrier, au plus tôt 15 jours après le premier ; l’ancien code ne vaut plus.",
-    "S’il n’arrive toujours pas, l’éditeur traite votre cas sur pièces : un extrait Kbis ou du registre national des entreprises de moins de trois mois et la pièce d’identité du représentant légal."
+    "S’il n’arrive toujours pas, écrivez à l’éditeur et déposez vos pièces : un extrait Kbis ou du registre national des entreprises de moins de trois mois et la pièce d’identité du représentant légal. Ce que vous avez payé n’est pas remboursé si le code n’est pas saisi : n’attendez pas la fin des 30 jours."
    ],
    "etapes": [
     "Dans « Vérification », « Demander un nouveau courrier », puis « Envoyer un nouveau courrier ».",
@@ -10052,7 +10083,8 @@
    ],
    "fonction": null,
    "regles": [
-    "INS33"
+    "INS33",
+    "INS93"
    ]
   },
   {
